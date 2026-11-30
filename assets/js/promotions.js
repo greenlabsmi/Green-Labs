@@ -239,7 +239,7 @@ const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thir
     updateBanner(blackFridayWeekend ? {
       headline: cyberMonday ? "CYBER MONDAY" : "BLACK FRIDAY DEALS ALL WEEKEND",
       products: "NEW DELI DROP · " + DELI_DROP,
-      offer: "20% OFF ONLINE ORDERS · MONDAY ONLY"
+      offer: "20% OFF ONLINE ORDERS · CYBER MONDAY ONLY!"
     } : {
       ...campaign.banner,
       products: campaign.banner.products + " · NEW DELI DROP · " + DELI_DROP
