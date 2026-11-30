@@ -210,10 +210,21 @@ const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thir
       const response = await fetch("./deals.json", { cache: "no-store" });
       if (!response.ok) throw new Error(`Deals request failed (${response.status})`);
       const { deals } = await response.json();
-      popup.items = deals
-        .filter(({ category }) => /Flower|Edibles|Vapes/.test(category))
-        .map(({ groups }) => groups[0]?.items[0])
-        .filter(Boolean);
+      const allItems = deals.flatMap(({ groups = [] }) => groups.flatMap(({ items = [] }) => items));
+      const featured = [
+        "Hash D — $10/oz",
+        "DTG Indoor Shake — $25/oz",
+        "269 1g Full Flower Pre-Rolls — $1 each",
+        "Choice Gummies — $4 each or 5/$18",
+        "Mix & Match Carts — 5/$35",
+        "True North One Hitters — 10/$35",
+        "Redbud Roots Full Spectrum — $10 or 3/$25"
+      ];
+      popup.items = featured.map(label => allItems.find(item => item.startsWith(label))).filter(Boolean);
+      if (localStamp() >= 202611300000 && localStamp() < 202612010000) {
+        popup.headline = "CYBER MONDAY TOP DEALS";
+        popup.items.unshift("20% OFF ONLINE ORDERS — CYBER MONDAY ONLY!");
+      }
     } catch (error) {
       console.warn("[Green Labs Promotions] Unable to load featured deals", error);
     }
@@ -232,7 +243,7 @@ const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thir
     const now = localStamp();
     const blackFridayWeekend = now >= 202611280000 && now < 202612010000;
     const cyberMonday = now >= 202611300000 && now < 202612010000;
-    const popup = blackFridayWeekend ? null : PROMOTIONS.default.popup;
+    const popup = null;
 
     window.GreenLabsPromotion = { name, campaign, popup, promotions: PROMOTIONS };
     updateBrandHeroCopy();
@@ -246,12 +257,7 @@ const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thir
     });
     updateHero(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
     initPopupControls();
-    if (blackFridayWeekend) {
-      showBlackFridayDeals(name);
-    } else {
-      updatePopup(popup);
-      showPopup(popup, name);
-    }
+    showBlackFridayDeals(name);
   }
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", init, {once:true}) : init();
 })();
