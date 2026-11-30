@@ -5,11 +5,11 @@
   const MANUAL_CAMPAIGN = null;
 
   const BRAND_HERO = {
-    image: "assets/img/flower-of-life-hero.jpg",
+    image: "assets/img/dutch-deli-oct.jpg",
     position: "center",
     size: "contain",
     href: "#deals",
-    ariaLabel: "Flower of Life exclusive drop at Green Labs: Purple Haze and Detroit Runtz"
+    ariaLabel: "Green Labs Dutch Deli flower selection"
   };
 
   const PROMOTIONS = {
@@ -189,8 +189,8 @@ const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thir
 
   const BLACK_FRIDAY_HERO = {
     ...BRAND_HERO,
-    image: "assets/img/BLACK-FRIDAY-MONDAY.jpg",
-    ariaLabel: "Green Labs Black Friday weekend and Cyber Monday deals"
+    image: "assets/img/dutch-deli-oct.jpg",
+    ariaLabel: "Green Labs Dutch Deli flower selection"
   };
 
   const DELI_DROP = "SKY LOTUS & HASH D #16 NOW AVAILABLE";
