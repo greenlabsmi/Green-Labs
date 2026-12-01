@@ -33,32 +33,6 @@
         ariaLabel: "View the Flower of Life exclusive drop and Green Labs deals"
       }
     },
-    keepItDutchTuesday: {
-      enabled: true,
-      banner: {
-        headline: "KEEP IT DUTCH TUESDAY",
-        products: "AWARD-WINNING MR. CLEAN & LILAC DIESEL",
-        offer: "10% OFF CORE & PREMIUM DELI"
-      },
-      popup: {
-        id: "dutch-tuesday-weekly-v2",
-        enabled: false,
-        frequency: "daily",
-        delay: 8000,
-        type: "deals",
-        tabText: "DUTCH TUESDAY",
-        headline: "KEEP IT DUTCH TUESDAY",
-        subhead: "10% OFF CORE & PREMIUM DELI · TAX NOT INCLUDED",
-        items: [
-          "🌿 CORE & PREMIUM DELI FLOWER — 10% OFF",
-          "🌿 Death By Funk Shake — $10 OUNCE",
-          "🌿 Small Buds Sour Chem Banger — $55/oz",
-          "🌿 Lilac Diesel & Sky Lotus — BACK IN STOCK"
-        ],
-        href: "#deals",
-        ariaLabel: "View Keep It Dutch Tuesday and current deals"
-      }
-    },
     batchWednesday: {
       enabled: true,
       banner: {
@@ -112,7 +86,7 @@
   };
 
   
-const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thirstyThursday" };
+const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
   const dateParts = () => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit", weekday: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date()).filter(p => p.type !== "literal").map(p => [p.type, p.value]));
   const weekday = () => ({Sunday:0, Monday:1, Tuesday:2, Wednesday:3, Thursday:4, Friday:5, Saturday:6})[dateParts().weekday];
   const localStamp = () => { const p = dateParts(); return Number(`${p.year}${p.month}${p.day}${p.hour}${p.minute}`); };
@@ -247,13 +221,10 @@ const WEEKLY_SCHEDULE = { 2: "keepItDutchTuesday", 3: "batchWednesday", 4: "thir
 
     window.GreenLabsPromotion = { name, campaign, popup, promotions: PROMOTIONS };
     updateBrandHeroCopy();
-    updateBanner(blackFridayWeekend ? {
-      headline: cyberMonday ? "CYBER MONDAY" : "BLACK FRIDAY DEALS ALL WEEKEND",
-      products: "NEW DELI DROP · " + DELI_DROP,
-      offer: "20% OFF ONLINE ORDERS · CYBER MONDAY ONLY!"
-    } : {
-      ...campaign.banner,
-      products: campaign.banner.products + " · NEW DELI DROP · " + DELI_DROP
+    updateBanner({
+      headline: "WINTER IS COMING…",
+      products: "AND SO ARE THE DEALS…",
+      offer: "STAY TUNED."
     });
     updateHero(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
     initPopupControls();
