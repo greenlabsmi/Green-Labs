@@ -1611,15 +1611,30 @@ const curatedBrandData = {
     intro: "Fresh Glacier flower, hand-picked for the Dutch Deli.",
     strains: [
       {
-        name: "Funk From Mars!",
-        thc: "25.25%",
-        image: "./assets/img/brands/glacier/funk-from-mars-deli.png"
+        name: "Tagalongz",
+        image: "./assets/img/brands/glacier/deli-tagalongz.webp"
       },
       {
-        name: "Lemon Alien Dawg",
-        thc: "22.71%",
-        image: "./assets/img/brands/glacier/lemon-alien-dawg-deli.png"
-      }
+        name: "Blueberry Muffin",
+        image: "./assets/img/brands/glacier/deli-blueberry-muffin.webp"
+      },
+      {
+        name: "Blast Chiller",
+        image: "./assets/img/brands/glacier/deli-blast-chiller.webp"
+      },
+      {
+        name: "Apple Tartz",
+        image: "./assets/img/brands/glacier/deli-apple-tartz.webp"
+      },
+      {
+        name: "Maui Wowie 2.0",
+        image: "./assets/img/brands/glacier/deli-maui-wowie-2.webp"
+      },
+      {
+        name: "Super Boof",
+        image: "./assets/img/brands/glacier/deli-super-boof.webp"
+      },
+      { name: "Funk by Mars" }
     ]
   },
 

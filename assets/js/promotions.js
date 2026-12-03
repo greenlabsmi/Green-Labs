@@ -5,11 +5,12 @@
   const MANUAL_CAMPAIGN = null;
 
   const BRAND_HERO = {
-    image: "assets/img/dutch-deli-oct.jpg",
+    image: "assets/img/glacier-deli-drop.webp",
+    fallback: "assets/img/dutch-deli-oct.jpg",
     position: "center",
     size: "contain",
-    href: "#deals",
-    ariaLabel: "Green Labs Dutch Deli flower selection"
+    href: "#deli",
+    ariaLabel: "Explore the Glacier deli drop at Green Labs"
   };
 
   const PROMOTIONS = {
