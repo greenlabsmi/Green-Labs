@@ -5,12 +5,12 @@
   const MANUAL_CAMPAIGN = null;
 
   const BRAND_HERO = {
-    image: "assets/img/glacier-deli-drop.webp",
+    image: "assets/img/glacier-eighths.webp",
     fallback: "assets/img/dutch-deli-oct.jpg",
     position: "center",
     size: "contain",
     href: "#deli",
-    ariaLabel: "Explore the Glacier deli drop at Green Labs"
+    ariaLabel: "Glacier $20 eighths at the Dutch Deli. Featured strains include Blueberry Muffin, Super Boof, and Maui Wowie 2.0."
   };
 
   const PROMOTIONS = {
