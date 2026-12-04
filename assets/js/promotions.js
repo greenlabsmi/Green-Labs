@@ -162,6 +162,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       size: "contain",
       href: "#deals",
       ariaLabel: "Flower of Life exclusive drop at Green Labs. Purple Haze and Detroit Runtz available while supplies last."
+    }, {
+      image: "assets/img/lemon-wookie-dutch-deli-hero.jpg",
+      size: "contain",
+      href: "#deli",
+      ariaLabel: "Lemon Wookie is now at the Dutch Deli. Premium flower from Dutch Touch Genetics."
     }];
     const carousel = controls.parentElement;
     const toggle = document.getElementById("promoHeroToggle");
