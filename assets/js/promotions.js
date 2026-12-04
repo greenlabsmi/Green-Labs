@@ -165,8 +165,46 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     let current = 0;
     let timer;
 
+    const heroImage = document.getElementById("promoHeroImage");
+    const outgoing = document.createElement("div");
+    outgoing.setAttribute("aria-hidden", "true");
+    outgoing.hidden = true;
+    Object.assign(outgoing.style, {
+      position: "absolute",
+      inset: "0",
+      borderRadius: "inherit",
+      pointerEvents: "none"
+    });
+    if (getComputedStyle(heroImage).position === "static") {
+      heroImage.style.position = "relative";
+    }
+    heroImage.append(outgoing);
+    const nextArtwork = new Image();
+    nextArtwork.src = slides[1].image;
+    let transition;
+
     function showSlide(index) {
-      current = (index + slides.length) % slides.length;
+      const next = (index + slides.length) % slides.length;
+      transition?.cancel();
+      outgoing.hidden = true;
+
+      if (next !== current && !motion.matches && typeof outgoing.animate === "function") {
+        const previous = heroImage.style;
+        Object.assign(outgoing.style, {
+          backgroundImage: previous.backgroundImage,
+          backgroundPosition: previous.backgroundPosition,
+          backgroundSize: previous.backgroundSize,
+          backgroundRepeat: previous.backgroundRepeat
+        });
+        outgoing.hidden = false;
+        transition = outgoing.animate([{ opacity: 1 }, { opacity: 0 }], {
+          duration: 520,
+          easing: "ease-in-out"
+        });
+        transition.onfinish = () => { outgoing.hidden = true; };
+      }
+
+      current = next;
       updateHero(slides[current]);
     }
 
@@ -194,7 +232,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     carousel.addEventListener("focusout", () => window.setTimeout(scheduleRotation, 0));
     document.addEventListener("visibilitychange", scheduleRotation);
     motion.addEventListener("change", () => {
-      if (motion.matches) playing = false;
+      if (motion.matches) {
+        playing = false;
+        transition?.cancel();
+        outgoing.hidden = true;
+      }
       scheduleRotation();
     });
     showSlide(0);
