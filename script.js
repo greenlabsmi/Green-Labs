@@ -1283,9 +1283,9 @@ const deliStrainData = {
     tier: "premium",
     seedSource: "Dutch Touch Genetics",
     type: "Hybrid • 2nd Place Best in Grass",
-    thc: "25.38% THC",
+    thc: "26.24% THC",
     budImage: "assets/img/strains/lemon-wookie-bud.jpg",
-    artImage: "https://dutchtouchgenetics.com/assets/img/strains/lemon-wookie-art.jpg",
+    artImage: "assets/img/strains/lemon-wookie-deli-art.jpg",
     genetics: "Lemon G × Wookie",
     terpenes: [
       { name: "Myrcene", percent: "0.587%", mg: "5.87 mg/g" },
@@ -2204,6 +2204,7 @@ function initCuratedBrandDeli() {
 
     // Keep the newest DTG drops at the very front of the deli on every page load.
     const newDropOrder = [
+      "lemon-wookie",
       "sky-lotus",
       "hash-d",
       "angelica",
