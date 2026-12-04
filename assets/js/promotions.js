@@ -5,12 +5,12 @@
   const MANUAL_CAMPAIGN = null;
 
   const BRAND_HERO = {
-    image: "assets/img/glacier-eighths.webp",
+    image: "assets/img/doghouse-farms-limited-deli-drop.webp",
     fallback: "assets/img/dutch-deli-oct.jpg",
     position: "center",
-    size: "contain",
+    size: "cover",
     href: "#deli",
-    ariaLabel: "Glacier $20 eighths at the Dutch Deli. Featured strains include Blueberry Muffin, Super Boof, and Maui Wowie 2.0."
+    ariaLabel: "Doghouse Farms limited deli drop. Gratiot Gold and Petrol Parfait exclusive flower, while supplies last."
   };
 
   const PROMOTIONS = {
@@ -153,6 +153,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     }
 
     const slides = [firstSlide, {
+      image: "assets/img/first-class-funk-deli-hero.webp",
+      size: "contain",
+      href: "#deli",
+      ariaLabel: "Franklin Fields First Class Funk is now at the Dutch Deli."
+    }, {
       image: "assets/img/dutch-deli-oct.jpg",
       size: "contain",
       href: "#deli",
