@@ -3121,7 +3121,17 @@ document.addEventListener('DOMContentLoaded', () => {
         .curated-brand-card .deli-card{border-color:rgba(255,255,255,.12)!important;box-shadow:none!important;}
         .curated-brand-card .deli-card__front{position:relative!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)!important;}
         .curated-brand-card__pill{display:none!important;}
-        @media(max-width:700px){#curatedBrandModal{padding:10px!important;}#curatedBrandModal [role="dialog"]{padding:14px!important;border-radius:16px!important;}#curatedBrandGalleryWrap{width:100%!important;padding:4px!important;}#curatedBrandPrev{left:4px!important;}#curatedBrandNext{right:4px!important;}#curatedBrandModalLogo{width:min(120px,36%)!important;}#curatedBrandStrainList>div{font-size:15px!important;padding:13px 0!important;}#curatedBrandStrainList>div span:first-child{font-size:16px!important;}}
+        /* Curated brand modal: compact viewer, persistent close action */
+        #curatedBrandModal [role="dialog"]{max-height:min(740px,calc(100dvh - 24px))!important;overflow-y:auto!important;overscroll-behavior:contain;}
+        #curatedBrandModalClose{position:sticky!important;top:0!important;float:right;display:grid!important;place-items:center;margin-left:auto;background:rgba(7,12,15,.9)!important;backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.28);}
+        #curatedBrandGalleryWrap{max-height:clamp(225px,42vh,410px)!important;}
+        #curatedBrandGallery article,#curatedBrandGallery article>div:first-child{aspect-ratio:4/3!important;height:clamp(215px,40vh,390px)!important;max-height:clamp(215px,40vh,390px)!important;}
+        #curatedBrandGallery img{object-fit:contain!important;}
+        #curatedBrandModal [role="dialog"]>div[style*="text-align:center"]{padding-top:4px!important;padding-bottom:8px!important;}
+        #curatedBrandModalIntro{font-size:14px!important;line-height:1.4!important;}
+        #curatedBrandListWrap{margin-top:12px!important;padding:14px 16px!important;}
+        #curatedBrandModal a[href*="order-online"]{margin-top:12px!important;padding:11px 16px!important;}
+        @media(max-width:700px){#curatedBrandModal{padding:8px!important;}#curatedBrandModal [role="dialog"]{padding:12px!important;border-radius:16px!important;max-height:calc(100dvh - 16px)!important;}#curatedBrandGalleryWrap{width:100%!important;padding:4px!important;}#curatedBrandPrev{left:5px!important;}#curatedBrandNext{right:5px!important;}#curatedBrandModalLogo{width:min(96px,30%)!important;max-height:70px!important;}#curatedBrandModalName{font-size:26px!important;}#curatedBrandStrainList>div{font-size:14px!important;padding:10px 0!important;}#curatedBrandStrainList>div span:first-child{font-size:15px!important;}}
       </style>
     `);
   }
