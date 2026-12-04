@@ -1612,27 +1612,27 @@ const curatedBrandData = {
     strains: [
       {
         name: "Tagalongz",
-        image: "./assets/img/brands/glacier/deli-tagalongz.webp"
+        image: "./assets/img/brands/glacier/tagalongz.png"
       },
       {
         name: "Blueberry Muffin",
-        image: "./assets/img/brands/glacier/deli-blueberry-muffin.webp"
+        image: "./assets/img/brands/glacier/blueberrymuffin.png"
       },
       {
         name: "Blast Chiller",
-        image: "./assets/img/brands/glacier/deli-blast-chiller.webp"
+        image: "./assets/img/brands/glacier/blastchiller.png"
       },
       {
         name: "Apple Tartz",
-        image: "./assets/img/brands/glacier/deli-apple-tartz.webp"
+        image: "./assets/img/brands/glacier/apple-tartz.png"
       },
       {
         name: "Maui Wowie 2.0",
-        image: "./assets/img/brands/glacier/deli-maui-wowie-2.webp"
+        image: "./assets/img/brands/glacier/mauiwowie.png"
       },
       {
         name: "Super Boof",
-        image: "./assets/img/brands/glacier/deli-super-boof.webp"
+        image: "./assets/img/brands/glacier/super-boof.png"
       },
       { name: "Funk by Mars" }
     ]
