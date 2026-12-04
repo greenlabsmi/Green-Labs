@@ -133,11 +133,75 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     if (link) { link.href = hero.href || "#deli"; link.setAttribute("aria-label", hero.ariaLabel || "Explore the Green Labs Deli"); link.removeAttribute("data-open-deals"); link.removeAttribute("data-open-shop"); link.removeAttribute("data-scroll"); if ((hero.href || "") === "#deals") link.setAttribute("data-open-deals", ""); link.querySelector(".promo-hero-shop-cta")?.remove(); }
     if (image) {
       const setBackground = src => { image.style.backgroundImage = `url("${src}")`; };
-      setBackground(hero.fallback || hero.image);
-      if (hero.fallback && hero.image) { const probe = new Image(); probe.onload = () => setBackground(hero.image); probe.onerror = () => setBackground(hero.fallback); probe.src = hero.image; }
+      image.dataset.heroSource = hero.image;
+      setBackground(hero.image);
+      if (hero.fallback) {
+        const probe = new Image();
+        probe.onerror = () => {
+          if (image.dataset.heroSource === hero.image) setBackground(hero.fallback);
+        };
+        probe.src = hero.image;
+      }
       image.style.backgroundPosition = hero.position || "center"; image.style.backgroundSize = hero.size || "cover"; image.style.backgroundRepeat = "no-repeat"; image.setAttribute("aria-label", hero.ariaLabel || "Green Labs Deli hero");
     }
   }
+  function initHeroCarousel(firstSlide) {
+    const controls = document.getElementById("promoHeroControls");
+    if (!controls || firstSlide.image !== BRAND_HERO.image) {
+      updateHero(firstSlide);
+      return;
+    }
+
+    const slides = [firstSlide, {
+      image: "assets/img/dutch-deli-oct.jpg",
+      size: "contain",
+      href: "#deli",
+      ariaLabel: "Explore the Dutch Deli flower selection at Green Labs"
+    }];
+    const carousel = controls.parentElement;
+    const toggle = document.getElementById("promoHeroToggle");
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let playing = !motion.matches;
+    let current = 0;
+    let timer;
+
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      updateHero(slides[current]);
+    }
+
+    function scheduleRotation() {
+      window.clearInterval(timer);
+      toggle.textContent = playing ? "Pause" : "Play";
+      if (playing && !document.hidden && !carousel.matches(":hover, :focus-within")) {
+        timer = window.setInterval(() => showSlide(current + 1), 7000);
+      }
+    }
+
+    controls.addEventListener("click", event => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      if (button === toggle) {
+        playing = !playing;
+      } else {
+        showSlide(current + Number(button.dataset.direction));
+      }
+      scheduleRotation();
+    });
+    carousel.addEventListener("pointerenter", scheduleRotation);
+    carousel.addEventListener("pointerleave", scheduleRotation);
+    carousel.addEventListener("focusin", scheduleRotation);
+    carousel.addEventListener("focusout", () => window.setTimeout(scheduleRotation, 0));
+    document.addEventListener("visibilitychange", scheduleRotation);
+    motion.addEventListener("change", () => {
+      if (motion.matches) playing = false;
+      scheduleRotation();
+    });
+    showSlide(0);
+    controls.hidden = false;
+    scheduleRotation();
+  }
+
   const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
   function updatePopup(popup) { const wrap = document.getElementById("weeklyPromoPopup"); if (!popup || popup.enabled === false) { if (wrap) wrap.hidden = true; return; } const link = document.getElementById("weeklyPromoLink"), image = document.getElementById("weeklyPromoImage"), video = document.getElementById("weeklyPromoVideo"), label = document.getElementById("weeklyPromoTabLabel"); if (!link || !image || !video) return; if (label) label.textContent = popup.tabText || "SEE TODAY'S SPECIAL"; const destination = popup.href || "#deals"; link.href = destination; link.setAttribute("aria-label", popup.ariaLabel || "View Green Labs promotion"); destination === "#deals" ? link.setAttribute("data-open-deals", "") : link.removeAttribute("data-open-deals"); if (popup.type === "deals") { video.pause(); video.hidden = true; video.removeAttribute("src"); image.hidden = true; const items = [...(Array.isArray(popup.items) ? popup.items : []), ...(weekday() === 5 ? (popup.fridayItems || []).map(item => `FRIDAY ONLY: ${item}`) : [])], primary = items.slice(0,3), secondary = items.slice(3); link.innerHTML = `<div style="background:linear-gradient(145deg,#07110d,#0b1d16);color:#fff;padding:20px 18px 18px;border-radius:22px;border:1px solid rgba(46,248,187,.28);box-shadow:0 20px 55px rgba(0,0,0,.45);font-family:Inter,system-ui,sans-serif;min-width:min(84vw,360px);max-width:380px;max-height:calc(100dvh - 100px);overflow-y:auto;box-sizing:border-box;"><div style="font-size:10px;font-weight:900;letter-spacing:.16em;color:#2ef8bb;margin-bottom:7px;">${escapeHtml(popup.subhead || "GREEN LABS")}</div><div style="font-family:Cinzel,serif;font-size:22px;font-weight:900;line-height:1.05;margin-bottom:14px;">${escapeHtml(popup.headline || "BEST DEALS")}</div><div style="display:grid;gap:8px;margin-bottom:12px;">${primary.map(item => `<div style="padding:10px 11px;border-radius:12px;background:rgba(214,163,74,.12);border:1px solid rgba(214,163,74,.34);font-size:13px;font-weight:900;line-height:1.25;">${escapeHtml(item)}</div>`).join("")}</div><div style="display:grid;gap:6px;">${secondary.map(item => `<div style="font-size:11px;font-weight:750;line-height:1.25;color:rgba(255,255,255,.82);padding:0 2px;">• ${escapeHtml(item)}</div>`).join("")}</div><div style="margin-top:14px;font-size:11px;font-weight:900;letter-spacing:.08em;color:#2ef8bb;">SEE ALL DEALS →</div><div style="margin-top:6px;font-size:9px;color:rgba(255,255,255,.48);">All prices pre-tax. While supplies last.</div></div>`; return; } if (popup.type === "video" && popup.video) { image.hidden = true; video.hidden = false; video.src = popup.video; video.poster = popup.poster || ""; video.load(); video.play().catch(() => {}); } else { video.pause(); video.hidden = true; video.removeAttribute("src"); video.load(); image.hidden = false; image.src = popup.image || ""; image.alt = popup.alt || ""; } }
   const dateKey = () => { const p = dateParts(); return `${p.year}-${p.month}-${p.day}`; };
@@ -227,7 +291,7 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       products: "AND SO ARE THE DEALS…",
       offer: "STAY TUNED."
     });
-    updateHero(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
+    initHeroCarousel(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
     initPopupControls();
     showBlackFridayDeals(name);
   }
