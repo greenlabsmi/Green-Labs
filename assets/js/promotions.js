@@ -157,6 +157,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       size: "contain",
       href: "#deli",
       ariaLabel: "Explore the Dutch Deli flower selection at Green Labs"
+    }, {
+      image: "assets/img/flower-of-life-hero.jpg",
+      size: "contain",
+      href: "#deals",
+      ariaLabel: "Flower of Life exclusive drop at Green Labs. Purple Haze and Detroit Runtz available while supplies last."
     }];
     const carousel = controls.parentElement;
     const toggle = document.getElementById("promoHeroToggle");
