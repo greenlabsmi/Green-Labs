@@ -210,7 +210,8 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
 
     function scheduleRotation() {
       window.clearInterval(timer);
-      toggle.textContent = playing ? "Pause" : "Play";
+      toggle.textContent = playing ? "Ⅱ" : "▶";
+      toggle.setAttribute("aria-label", playing ? "Pause slideshow" : "Play slideshow");
       if (playing && !document.hidden && !carousel.matches(":hover, :focus-within")) {
         timer = window.setInterval(() => showSlide(current + 1), 7000);
       }
