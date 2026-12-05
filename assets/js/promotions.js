@@ -177,6 +177,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       size: "contain",
       href: "#deli",
       ariaLabel: "Explore the Dutch Deli flower selection at Green Labs"
+    }, {
+      image: "assets/img/twelve-days-christmas-hero.webp",
+      size: "cover",
+      href: "#deals",
+      ariaLabel: "Green Labs 12 Days of Christmas. Giveaways, promos, presents, deals, and drops coming soon."
     }];
     const carousel = controls.parentElement;
     const toggle = document.getElementById("promoHeroToggle");
