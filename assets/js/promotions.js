@@ -355,9 +355,9 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     window.GreenLabsPromotion = { name, campaign, popup, promotions: PROMOTIONS };
     updateBrandHeroCopy();
     updateBanner({
-      headline: "WINTER IS COMING…",
-      products: "AND SO ARE THE DEALS…",
-      offer: "STAY TUNED."
+      headline: "LEMON WOOKIE",
+      products: "NOW BACK ON DELI!",
+      offer: "PREMIUM FLOWER • WHILE SUPPLIES LAST"
     });
     initHeroCarousel(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
     initPopupControls();
