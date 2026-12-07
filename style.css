@@ -6044,3 +6044,31 @@ body.halloween-theme .hero__title::before {
 .loyalty-perk p:last-child{margin:0;color:rgba(255,255,255,.68);font:700 13px/1.5 Inter,sans-serif;}
 @media (min-width:860px){.loyalty-hub__inner{grid-template-columns:.83fr 1.17fr;gap:70px;}.loyalty-perk{padding:27px;}}
 @media (max-width:520px){.loyalty-hub{padding:60px 0;}.loyalty-hub__perks{grid-template-columns:1fr;}}
+
+
+/* Green Labs loyalty palette */
+.loyalty-hub{
+  background:
+    radial-gradient(760px 420px at 8% 8%, rgba(11,125,90,.35), transparent 63%),
+    radial-gradient(650px 430px at 97% 90%, rgba(46,248,187,.12), transparent 68%),
+    #06110d;
+}
+.loyalty-hub__eyebrow,.loyalty-perk__tag,.loyalty-perk__icon{color:#54e4b6;}
+.loyalty-hub h2 em{color:#2ef8bb;}
+.loyalty-perk{border-color:rgba(78,217,165,.22);background:rgba(11,125,90,.08);}
+.loyalty-perk--feature{
+  border-color:rgba(46,248,187,.7);
+  background:linear-gradient(145deg,rgba(11,125,90,.38),rgba(11,125,90,.10));
+  box-shadow:0 18px 45px rgba(0,0,0,.22),inset 0 1px 0 rgba(46,248,187,.12);
+}
+.loyalty-hub__cta{
+  border:1px solid rgba(46,248,187,.55);
+  background:linear-gradient(135deg,#087455,#0e9c70);
+  color:#fff;
+  box-shadow:0 12px 30px rgba(11,125,90,.35);
+}
+.loyalty-hub__cta:hover{
+  background:linear-gradient(135deg,#0a8c66,#16b884);
+  color:#fff;
+  box-shadow:0 16px 36px rgba(11,125,90,.48);
+}
