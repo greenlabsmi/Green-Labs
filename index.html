@@ -183,7 +183,7 @@
 <nav class="drawer__nav" aria-label="Site">
   <button class="drawer__link" data-open-shop="rec" type="button">Shop Rec</button>
   <button class="drawer__link" data-open-shop="med" type="button" style="color: #2ef8bb;">Shop Med</button>
-  <button class="drawer__link" data-open-deals type="button">Today’s Deals</button>
+  <button class="drawer__link" data-open-deals type="button">Today’s Deals</button>\n      <button class="drawer__link" data-scroll="#loyalty-hub" type="button">Loyalty & Rewards</button>
       <button class="drawer__link" data-scroll="#deli" type="button">The Dutch Deli</button>
       <button class="drawer__link" data-scroll="#learn-before-you-buy" type="button">Learn</button>
       <button class="drawer__link" data-scroll="#visit" type="button">Visit / Contact</button>
@@ -1080,29 +1080,40 @@
     </div>
 </section>
 
-<section id="loyalty-hub" class="section" style="padding: 60px 20px; background: #050505; color: #fff;">
-    <div class="container" style="max-width: 950px; margin: 0 auto; text-align: center;">
-        <h2 style="color: #fff; margin-bottom: 40px; font-family: 'Cinzel', serif;">Loyalty & Rewards</h2>
-        
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-            <div style="background: rgba(255,255,255,0.03); padding: 30px; border-radius: 15px; border: 1px solid rgba(214, 163, 74, 0.3);">
-                <h4 style="color: #D6A34A; margin-top: 0;">First Time Gift</h4>
-                <p style="color: #ccc; font-size: 0.9em;">Spend $30, get a free DTG 3.5g flower or edible.</p>
-            </div>
-            <div style="background: rgba(255,255,255,0.03); padding: 30px; border-radius: 15px; border: 1px solid rgba(214, 163, 74, 0.3);">
-                <h4 style="color: #D6A34A; margin-top: 0;">Loyalty Membership</h4>
-                <p style="color: #ccc; font-size: 0.9em;">Earn 3% back in rewards on qualifying purchases. Members get access to exclusive drops and giveaways.</p>
-            </div>
-            <div style="background: rgba(255,255,255,0.03); padding: 30px; border-radius: 15px; border: 1px solid rgba(214, 163, 74, 0.3);">
-                <h4 style="color: #D6A34A; margin-top: 0;">Community Perks</h4>
-                <p style="color: #ccc; font-size: 0.9em;">Birthday/Referral pre-rolls. 10% off for Veterans & Luna Pier Locals (with ID).</p>
-            </div>
-        </div>
-        
-        <div style="margin-top: 40px; padding: 20px; border-radius: 999px; background: rgba(11,125,90,0.1); border: 1px solid rgba(11,125,90,0.3); display: inline-block;">
-            <span style="color: #2ef8bb; font-weight: 900; font-family: 'Cinzel', serif;">🌿 ASK YOUR BUDTENDER TO ENROLL TODAY</span>
-        </div>
+<section id="loyalty-hub" class="loyalty-hub section">
+  <div class="container loyalty-hub__inner">
+    <div class="loyalty-hub__intro reveal">
+      <p class="loyalty-hub__eyebrow">GREEN LABS REWARDS</p>
+      <h2>More reasons to<br><em>Keep It Green.</em></h2>
+      <p>Join Green Labs Rewards through Dutchie and make every visit go further. Enrollment is quick, free, and connected to the way you already shop.</p>
+      <a class="btn btn--gold loyalty-hub__cta" href="https://dutchie.com/enterprise/great-lakes-greenery/signup" target="_blank" rel="noopener">Join Green Labs Rewards <span aria-hidden="true">↗</span></a>
+      <p class="loyalty-hub__note">Already enrolled? Your rewards follow you in-store and online.</p>
     </div>
+
+    <div class="loyalty-hub__perks reveal" aria-label="Green Labs Rewards perks">
+      <article class="loyalty-perk loyalty-perk--feature">
+        <span class="loyalty-perk__icon" aria-hidden="true">✦</span>
+        <p class="loyalty-perk__tag">WELCOME PERK</p>
+        <h3>First-Time Gift</h3>
+        <p>Spend $30 and receive a free Dutch Touch Genetics 3.5g flower or edible.</p>
+      </article>
+      <article class="loyalty-perk">
+        <span class="loyalty-perk__icon" aria-hidden="true">%</span>
+        <h3>3% Back</h3>
+        <p>Earn rewards on qualifying purchases and put them toward your next visit.</p>
+      </article>
+      <article class="loyalty-perk">
+        <span class="loyalty-perk__icon" aria-hidden="true">★</span>
+        <h3>Member Access</h3>
+        <p>Get in on exclusive drops, giveaways, birthday perks, and referral rewards.</p>
+      </article>
+      <article class="loyalty-perk">
+        <span class="loyalty-perk__icon" aria-hidden="true">♥</span>
+        <h3>Local Perks</h3>
+        <p>Veterans and Luna Pier locals receive 10% off with valid ID.</p>
+      </article>
+    </div>
+  </div>
 </section>
 
 <!-- ===== VISIT ===== -->
