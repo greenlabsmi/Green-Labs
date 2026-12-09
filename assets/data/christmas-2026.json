@@ -3,9 +3,9 @@
   "timezone": "America/Detroit",
   "startDate": "2026-12-12",
   "endDate": "2026-12-23",
-  "revealTime": "21:00",
+  "revealTime": "00:00",
   "instagramProfile": "https://www.instagram.com/greenlabsmi/",
-  "notes": "Add the relative artwork path (e.g. ../assets/img/christmas/day-01.jpg) and the complete Instagram postUrl for each day. Future days stay concealed until 9 PM America/Detroit on their date. Date and day number are fixed by the calendar script.",
+  "notes": "Set image to a path relative to the campaign page (e.g. ../assets/img/christmas/day-01.jpg), add imageAlt, and set postUrl to the full Instagram link. Artwork opens at revealTime Eastern on its calendar date. Optional per-day revealAt accepts an ISO 8601 timestamp with an explicit offset and cannot reveal a future day early. The nightly drawing is independent of artwork reveals.",
   "days": [
     {
       "day": 1,
