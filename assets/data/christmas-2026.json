@@ -1,0 +1,119 @@
+{
+  "campaign": "Green Labs 12 Days of Christmas",
+  "timezone": "America/Detroit",
+  "startDate": "2026-12-12",
+  "endDate": "2026-12-23",
+  "revealTime": "21:00",
+  "instagramProfile": "https://www.instagram.com/greenlabsmi/",
+  "notes": "Add the relative artwork path (e.g. ../assets/img/christmas/day-01.jpg) and the complete Instagram postUrl for each day. Future days stay concealed until 9 PM America/Detroit on their date. Date and day number are fixed by the calendar script.",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-12",
+      "title": "Day 1 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 2,
+      "date": "2026-12-13",
+      "title": "Day 2 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 3,
+      "date": "2026-12-14",
+      "title": "Day 3 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 4,
+      "date": "2026-12-15",
+      "title": "Day 4 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 5,
+      "date": "2026-12-16",
+      "title": "Day 5 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 6,
+      "date": "2026-12-17",
+      "title": "Day 6 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 7,
+      "date": "2026-12-18",
+      "title": "Day 7 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 8,
+      "date": "2026-12-19",
+      "title": "Day 8 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 9,
+      "date": "2026-12-20",
+      "title": "Day 9 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 10,
+      "date": "2026-12-21",
+      "title": "Day 10 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 11,
+      "date": "2026-12-22",
+      "title": "Day 11 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    },
+    {
+      "day": 12,
+      "date": "2026-12-23",
+      "title": "Day 12 · Christmas Surprise",
+      "description": "Check our Instagram for today's Christmas update.",
+      "image": null,
+      "imageAlt": null,
+      "postUrl": null
+    }
+  ]
+}
