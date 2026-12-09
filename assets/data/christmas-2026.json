@@ -6,6 +6,25 @@
   "revealTime": "00:00",
   "instagramProfile": "https://www.instagram.com/greenlabsmi/",
   "notes": "Set image to a path relative to the campaign page (e.g. ../assets/img/christmas/day-01.jpg), add imageAlt, and set postUrl to the full Instagram link. Artwork opens at revealTime Eastern on its calendar date. Optional per-day revealAt accepts an ISO 8601 timestamp with an explicit offset and cannot reveal a future day early. The nightly drawing is independent of artwork reveals.",
+  "merchandiseNotes": "Add approved descriptions with description. For photography, set image to a path relative to the campaign page and provide imageAlt. Keep illustration for the visual fallback.",
+  "merchandise": [
+    {
+      "title": "Hoodies",
+      "illustration": "hoodie"
+    },
+    {
+      "title": "Beanies",
+      "illustration": "beanie"
+    },
+    {
+      "title": "Branded accessories",
+      "illustration": "accessory"
+    },
+    {
+      "title": "Mystery gifts",
+      "illustration": "mystery"
+    }
+  ],
   "days": [
     {
       "day": 1,

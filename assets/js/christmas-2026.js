@@ -153,6 +153,48 @@
     digits.forEach((element, i) => { element.textContent = String(remaining[i]).padStart(2, '0'); });
   }
 
+  function renderMerchandise(items) {
+    if (!Array.isArray(items)) return;
+    const container = document.getElementById('christmas-merch');
+    const illustrations = new Map([
+      ['hoodie', ''], ['beanie', ''], ['accessory', 'GL'], ['mystery', '?']
+    ]);
+
+    for (const item of items) {
+      if (typeof item?.title !== 'string' || !item.title.trim()) continue;
+      const card = document.createElement('figure');
+      const art = create('div', 'merch-art');
+      const illustration = illustrations.has(item.illustration) ? item.illustration : 'mystery';
+      const placeholder = create('span', illustration, illustrations.get(illustration));
+      placeholder.setAttribute('aria-hidden', 'true');
+      art.append(placeholder);
+
+      const image = safeUrl(item.image, true);
+      if (image) {
+        const photo = document.createElement('img');
+        photo.alt = typeof item.imageAlt === 'string' ? item.imageAlt : item.title;
+        photo.loading = 'lazy';
+        photo.className = 'merch-photo';
+        photo.addEventListener('load', () => {
+          placeholder.remove();
+          photo.classList.add('is-loaded');
+        }, { once: true });
+        photo.addEventListener('error', () => photo.remove(), { once: true });
+        art.append(photo);
+        // The illustration gives the card a stable size while the photo loads.
+        photo.src = image;
+      }
+
+      const caption = create('figcaption', '', item.title);
+      if (typeof item.description === 'string' && item.description.trim()) {
+        caption.append(create('p', 'merch-description', item.description));
+      }
+      card.append(art, caption);
+      container.append(card);
+    }
+    container.closest('section').hidden = !container.childElementCount;
+  }
+
   async function load() {
     let data = {};
     try {
@@ -163,6 +205,7 @@
     }
     configure(data);
     renderGrid();
+    renderMerchandise(data.merchandise);
     tick();
     setInterval(tick, 1000);
   }
