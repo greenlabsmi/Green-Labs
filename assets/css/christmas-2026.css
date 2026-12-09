@@ -37,6 +37,7 @@ p { line-height: 1.5; }
 .hero-inner { position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: 20px 28px; padding-block: 47px 23px; }
 .intro { flex: 1 1 280px; }
 .intro p { margin-top: .5rem; }
+.campaign-phrase { font-weight: 800; }
 .participation strong { color: var(--lime); }
 .instagram-action {
   display: inline-flex;
@@ -161,6 +162,23 @@ p { line-height: 1.5; }
 .feature-text h3 { font-size: clamp(1.4rem, 4vw, 2rem); margin-block: 5px; }
 .feature-text .action { margin-top: 10px; font-size: .86rem; }
 
+.winners-section { padding-bottom: 28px; }
+.winners-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
+  align-items: center;
+  gap: 18px 28px;
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid #d7ddbd;
+  border-radius: 12px;
+  background: #fffdf7;
+}
+.winners-copy .event-date { color: var(--red); }
+.winners-copy h2 { font-size: clamp(1.85rem, 4vw, 2.7rem); margin-block: 5px 9px; }
+.winners-copy ol { margin: 6px 0 0; padding-inline-start: 1.25em; line-height: 1.5; }
+.winners-copy li + li { margin-top: 4px; }
+.winners-art { display: block; width: 100%; height: auto; }
+
 .merch { background: var(--gingham) #e4ebbe; border-block: 1px solid #cad39f; text-align: center; padding-block: 23px 30px; }
 .merch-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 15px; }
 .merch figure { margin: 0; padding: 8px; border-radius: 12px; background: var(--cream); }
@@ -192,9 +210,11 @@ footer { padding-block: 18px; }
 @keyframes burst { to { transform: translate(var(--x),var(--y)) rotate(175deg); opacity: 0; } }
 
 @media (max-width: 800px) {
+  .winners-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .calendar-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
 }
 @media (max-width: 550px) {
+  .winners-panel { grid-template-columns: minmax(0, 1fr); }
   .wrap { width: calc(100% - 26px); }
   .top-inner { flex-wrap: wrap; justify-content: center; padding-block: 6px; }
   .site-top nav { flex-wrap: wrap; justify-content: center; gap: 6px 13px; }
