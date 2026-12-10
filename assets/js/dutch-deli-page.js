@@ -33,7 +33,7 @@
           '<p class="dd-card__type">' + esc([item.type,item.thc].filter(Boolean).join(' · ')) + '</p><p class="dd-card__notes">' + esc(item.aroma || item.description) + '</p>' +
           '<div class="dd-tags">' + tags.map(tag => '<span class="dd-tag">' + esc(tag) + '</span>').join('') + '</div>' +
           '<div class="dd-card__actions"><button class="dd-card__button" type="button" data-detail="' + esc(item.id) + '">Learn more</button>' +
-          (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop this strain</a>' : '') + '</div></div></article>';
+          (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop Now</a>' : '') + '</div></div></article>';
       };
 
       const render = () => {
@@ -51,7 +51,7 @@
       const openDetail = item => {
         if (!item || !dialog) return;
         const image = item.artImage || item.budImage;
-        dialog.innerHTML = '<div class="dd-dialog__body"><div class="dd-dialog__art" style="background-image:url(\'' + esc(image) + '\')"></div><div class="dd-dialog__copy"><button class="dd-dialog__close" aria-label="Close strain details" type="button">×</button><p class="dd-card__eyebrow">' + esc(item.status.replace('-', ' ')) + ' · ' + esc(item.tier) + '</p><h2>' + esc(item.name) + '</h2><p>' + esc(item.description) + '</p><dl><dt>Genetics</dt><dd>' + esc(item.genetics || 'Not provided') + '</dd><dt>Profile</dt><dd>' + esc(item.aroma || 'Not provided') + '</dd><dt>Terpenes</dt><dd>' + esc((item.terpenes || []).join(', ') || 'Not provided') + '</dd><dt>Awards</dt><dd>' + esc((item.awards || []).join(' · ') || '—') + '</dd></dl>' + (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">See live menu</a>' : '<p class="dd-card__notes">This strain is not currently on the Dutch Deli.</p>') + '</div></div>';
+        dialog.innerHTML = '<div class="dd-dialog__body"><div class="dd-dialog__art" style="background-image:url(\'' + esc(image) + '\')"></div><div class="dd-dialog__copy"><button class="dd-dialog__close" aria-label="Close strain details" type="button">×</button><p class="dd-card__eyebrow">' + esc(item.status.replace('-', ' ')) + ' · ' + esc(item.tier) + '</p><h2>' + esc(item.name) + '</h2><p>' + esc(item.description) + '</p><dl><dt>Genetics</dt><dd>' + esc(item.genetics || 'Not provided') + '</dd><dt>Profile</dt><dd>' + esc(item.aroma || 'Not provided') + '</dd><dt>Terpenes</dt><dd>' + esc((item.terpenes || []).join(', ') || 'Not provided') + '</dd><dt>Awards</dt><dd>' + esc((item.awards || []).join(' · ') || '—') + '</dd></dl>' + (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop Now</a>' : '<p class="dd-card__notes">This strain is not currently on the Dutch Deli.</p>') + '</div></div>';
         dialog.querySelector('.dd-dialog__close').addEventListener('click', () => dialog.close());
         dialog.showModal();
       };

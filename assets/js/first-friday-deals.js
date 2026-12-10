@@ -105,7 +105,7 @@
             <div><strong>FREE PRIZES</strong><span>Challenge the staff in games</span></div>
           </div>
         </div>
-        <a class="ff-deal-hub__cta" href="https://greenlabsmi.com/#shop-rec">SHOP GREEN LABS</a>
+        <a class="ff-deal-hub__cta" href="https://shop.greenlabsmi.com">Shop Now</a>
       `;
       cardGrid.insertBefore(hub, wookieCard);
     }

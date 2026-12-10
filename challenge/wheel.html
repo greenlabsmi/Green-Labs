@@ -969,7 +969,7 @@
       </p>
       <div class="actions">
         <button id="viewCollectionButton" class="cta" type="button">VIEW MY COLLECTION</button>
-        <a class="cta secondary" href="https://greenlabsmi.com/">SHOP GREEN LABS</a>
+        <a id="wheelShopLink" class="cta secondary" href="https://shop.greenlabsmi.com">Shop Now</a>
         <button id="closeButton" class="cta secondary" type="button">CLOSE</button>
       </div>
 
@@ -1047,7 +1047,7 @@
     $("#closeButton").addEventListener("click",()=>{overlay.classList.remove("show");document.body.style.overflow="";track("wheel_close_clicked")});$("#viewCollectionButton").addEventListener("click",()=>{$("#collectionOverlay").classList.add("show");renderCollection();track("collection_opened_from_prize")});
 
     $("#expiresText").textContent=WHEEL_CONFIG.expiration;$("#challengeText").textContent=WHEEL_CONFIG.challengeId;warning.classList.toggle("show",!storageOK);buildWheel();setRotation(rotation);renderCollection();$("#openCollection").addEventListener("click",()=>{$("#collectionOverlay").classList.add("show");document.body.style.overflow="hidden";renderCollection();track("collection_opened",{stamp_count:loadCollection().length,milestone_level:Math.floor(loadCollection().length/5)})});$("#closeCollection").addEventListener("click",()=>{$("#collectionOverlay").classList.remove("show");document.body.style.overflow=""});
-    track("wheel_open");document.querySelector('a[href="https://greenlabsmi.com/"]')?.addEventListener("click",()=>track("wheel_shop_clicked"));if(gateAccess()){const existing=loadResult();if(existing){spinButton.textContent="VIEW YOUR PRIZE";showResult(existing,true)}}
+    track("wheel_open");document.getElementById("wheelShopLink")?.addEventListener("click",()=>track("wheel_shop_clicked"));if(gateAccess()){const existing=loadResult();if(existing){spinButton.textContent="VIEW YOUR PRIZE";showResult(existing,true)}}
   </script>
 </body>
 </html>
