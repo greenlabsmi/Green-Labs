@@ -25,10 +25,10 @@
       const card = item => {
         const statusText = item.status === 'in-stock' ? 'In Stock Today' : item.status === 'low-stock' ? 'Low Stock' : item.status === 'coming-soon' ? 'Coming Soon' : 'Hall of Fame';
         const statusClass = item.status === 'in-stock' || item.status === 'low-stock' ? '' : item.status === 'coming-soon' ? ' dd-card__pill--coming' : ' dd-card__pill--archive';
-        const image = item.cardImage || item.budImage || item.artImage;
+        const image = item.budImage || item.artImage;
         const tags = [...(item.terpenes || []).slice(0,3), ...(item.awards || []).map(award => '🏆 ' + award)].slice(0,4);
         return '<article class="dd-card">' +
-          '<div class="dd-card__media">' + (image ? '<img src="' + esc(image) + '" width="600" height="600" loading="lazy" decoding="async" alt="">' : '') + '<span class="dd-card__pill' + statusClass + '">' + esc(statusText) + '</span></div>' +
+          '<div class="dd-card__media" style="background-image:url(\'' + esc(image) + '\')"><span class="dd-card__pill' + statusClass + '">' + esc(statusText) + '</span></div>' +
           '<div class="dd-card__body"><p class="dd-card__eyebrow">' + esc(item.tier) + ' · ' + esc(item.brand) + '</p><h3>' + esc(item.name) + '</h3>' +
           '<p class="dd-card__type">' + esc([item.type,item.thc].filter(Boolean).join(' · ')) + '</p><p class="dd-card__notes">' + esc(item.aroma || item.description) + '</p>' +
           '<div class="dd-tags">' + tags.map(tag => '<span class="dd-tag">' + esc(tag) + '</span>').join('') + '</div>' +
@@ -51,9 +51,8 @@
       const openDetail = item => {
         if (!item || !dialog) return;
         const image = item.artImage || item.budImage;
-        dialog.innerHTML = '<div class="dd-dialog__body"><div class="dd-dialog__art">' + (image ? '<img src="' + esc(image) + '" alt="' + esc(item.name + (item.artImage ? ' strain artwork' : ' flower')) + '">' : '') + '</div><div class="dd-dialog__copy"><button class="dd-dialog__close" aria-label="Close strain details" type="button">×</button><p class="dd-card__eyebrow">' + esc(item.status.replace('-', ' ')) + ' · ' + esc(item.tier) + '</p><h2 id="deliDetailTitle">' + esc(item.name) + '</h2><p>' + esc(item.description) + '</p><dl><dt>Genetics</dt><dd>' + esc(item.genetics || 'Not provided') + '</dd><dt>Profile</dt><dd>' + esc(item.aroma || 'Not provided') + '</dd><dt>Terpenes</dt><dd>' + esc((item.terpenes || []).join(', ') || 'Not provided') + '</dd><dt>Awards</dt><dd>' + esc((item.awards || []).join(' · ') || '—') + '</dd></dl>' + (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop Now</a>' : ['in-stock','low-stock'].includes(item.status) ? '<p class="dd-card__notes">Ask the Green Labs team about this selection.</p>' : '') + '</div></div>';
+        dialog.innerHTML = '<div class="dd-dialog__body"><div class="dd-dialog__art" style="background-image:url(\'' + esc(image) + '\')"></div><div class="dd-dialog__copy"><button class="dd-dialog__close" aria-label="Close strain details" type="button">×</button><p class="dd-card__eyebrow">' + esc(item.status.replace('-', ' ')) + ' · ' + esc(item.tier) + '</p><h2>' + esc(item.name) + '</h2><p>' + esc(item.description) + '</p><dl><dt>Genetics</dt><dd>' + esc(item.genetics || 'Not provided') + '</dd><dt>Profile</dt><dd>' + esc(item.aroma || 'Not provided') + '</dd><dt>Terpenes</dt><dd>' + esc((item.terpenes || []).join(', ') || 'Not provided') + '</dd><dt>Awards</dt><dd>' + esc((item.awards || []).join(' · ') || '—') + '</dd></dl>' + (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop Now</a>' : '<p class="dd-card__notes">This strain is not currently on the Dutch Deli.</p>') + '</div></div>';
         dialog.querySelector('.dd-dialog__close').addEventListener('click', () => dialog.close());
-        dialog.setAttribute('aria-labelledby', 'deliDetailTitle');
         dialog.showModal();
       };
 
@@ -65,17 +64,7 @@
       search.addEventListener('input', () => { state.query = normal(search.value); render(); });
       tier.addEventListener('change', () => { state.tier = tier.value; render(); });
       origin.addEventListener('change', () => { state.origin = origin.value; render(); });
-      const requestedId = new URLSearchParams(window.location.search).get('strain');
-      const requested = data.strains.find(item => item.id === requestedId);
-      if (requested) {
-        state.tab = requested.status === 'low-stock' ? 'low-stock' : requested.status;
-        tabs.forEach(tab => tab.setAttribute('aria-selected', String(tab.dataset.deliTab === state.tab)));
-      }
       render();
-      if (requested) {
-        mount.querySelector('[data-detail="' + CSS.escape(requested.id) + '"]')?.focus({ preventScroll: true });
-        openDetail(requested);
-      }
     } catch (error) {
       mount.innerHTML = '<div class="dd-empty">The live Dutch Deli board could not load. Please check the live menu or ask the team what is fresh today.</div>';
       console.error(error);
