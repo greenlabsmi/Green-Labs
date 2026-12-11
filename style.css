@@ -1626,6 +1626,10 @@ body.anniversary-theme .hero__img { box-shadow: 0 0 0 1px rgba(239,196,94,.72), 
 }
 
 .drShopBtn{
+  display:block;
+  color:#07110d;
+  text-align:center;
+  text-decoration:none;
   margin-top:18px;
   width:100%;
   border-radius:18px;
@@ -3867,6 +3871,20 @@ body.anniversary-theme .hero__img { box-shadow: 0 0 0 1px rgba(239,196,94,.72), 
   }
 }
 
+@media (max-width: 360px) {
+  .sticky__inner {
+    gap: 6px;
+  }
+
+  .btn--kid .kidLabel {
+    max-width: 64px;
+    padding: 0 !important;
+    white-space: normal;
+    line-height: 1.05;
+    text-align: center;
+  }
+}
+
 /* =========================================================
    DYNAMIC DTG STRAIN LIBRARY (Injected via JS) - CAROUSEL
 ========================================================= */
@@ -4379,18 +4397,18 @@ body.is-scrolled .status-strip {
 
 
 /* =========================================
-   MEDICAL BUTTON (VIP Styling)
+   EXPLORE DELI BUTTON
    ========================================= */
-.btn--med {
-  background: #0B7D5A; /* Deep Medical Green */
-  color: #ffffff;      /* White text */
-  border-color: rgba(255,255,255,0.5); /* Semi-transparent white border */
+.btn--deli {
+  background: #0B7D5A;
+  color: #ffffff;
+  border-color: rgba(255,255,255,0.5);
   box-shadow: 0 10px 28px rgba(0,0,0,.25);
 }
 
-.btn--med:hover {
-  background: #ffffff; /* Flips to solid white */
-  color: #0B7D5A;      /* Green text */
+.btn--deli:hover {
+  background: #ffffff;
+  color: #0B7D5A;
   border-color: #ffffff;
   box-shadow: 0 16px 35px rgba(255,255,255,.20);
 }
@@ -5108,20 +5126,6 @@ main + .section--light {
 
 main + .section--light {
   padding-top: 20px !important; /* Pulls the beige Visit section up tight */
-}
-
-/* =========================================
-   LEAFLY EMBED STYLES
-   ========================================= */
-#leafly-embed-wrapper iframe {
-  display: block;
-  width: 100%;
-  min-height: 1200px !important; /* Prevents jumping while loading */
-  height: auto;
-  border: 0;
-  border-radius: 12px;
-  box-shadow: 0 16px 40px rgba(0,0,0,0.08); /* Soft premium shadow */
-  background: #ffffff;
 }
 
 /* =========================================

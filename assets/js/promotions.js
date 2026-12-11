@@ -115,10 +115,6 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     const title = document.querySelector(".hero__title"); if (title) title.textContent = "MICHIGAN STARTS HERE.";
     const award = document.querySelector(".hero__copy .badge--award"); if (award) award.style.display = "none";
     const sub = document.querySelector(".hero__sub"); if (sub) sub.textContent = "Independent. Award-winning. Different by design. Green Labs brings together exceptional cannabis, Michigan’s most sought-after brands, and a team that actually knows the products we sell.";
-    const buttons = document.querySelectorAll(".hero__cta .hero__btn");
-    if (buttons[0]) { buttons[0].textContent = "Shop Online"; buttons[0].setAttribute("data-open-shop", "rec"); buttons[0].removeAttribute("data-scroll"); buttons[0].onclick = null; }
-    if (buttons[1]) { buttons[1].textContent = "Explore Deli"; buttons[1].removeAttribute("data-open-shop"); buttons[1].setAttribute("data-scroll", "#deli"); buttons[1].onclick = () => document.querySelector("#deli")?.scrollIntoView({behavior:"smooth", block:"start"}); }
-    if (buttons[2]) buttons[2].textContent = "Today's Deals";
 
     const hiddenDeliStrains = new Set(["super silver hashplant", "hash d"]);
     document.querySelectorAll(".deli-card").forEach(card => {
@@ -130,7 +126,7 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
 
   function updateHero(hero) {
     const link = document.getElementById("promoHeroLink"), image = document.getElementById("promoHeroImage");
-    if (link) { link.href = hero.href || "#deli"; link.setAttribute("aria-label", hero.ariaLabel || "Explore the Green Labs Deli"); link.removeAttribute("data-open-deals"); link.removeAttribute("data-open-shop"); link.removeAttribute("data-scroll"); if ((hero.href || "") === "#deals") link.setAttribute("data-open-deals", ""); link.querySelector(".promo-hero-shop-cta")?.remove(); }
+    if (link) { link.href = hero.href || "#deli"; link.setAttribute("aria-label", hero.ariaLabel || "Explore the Green Labs Deli"); link.removeAttribute("data-open-deals"); link.removeAttribute("data-scroll"); if ((hero.href || "") === "#deals") link.setAttribute("data-open-deals", ""); link.querySelector(".promo-hero-shop-cta")?.remove(); }
     if (image) {
       const setBackground = src => { image.style.backgroundImage = `url("${src}")`; };
       image.dataset.heroSource = hero.image;

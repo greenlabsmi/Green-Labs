@@ -251,125 +251,6 @@ document.addEventListener('DOMContentLoaded', () => {
     openDeals(true);
   });
 
-  // ===== Shop reveal + category state =====
-  const menuWrap = $('#menuWrap');
-  const menuPill = $('#menuCategoryPill');
-  const menuPillStrong = $('#menuCategoryPill strong');
-  const menuPlaceholderSub = $('#menuPlaceholderSub');
-
-  function setMenuCategory(cat) {
-    if (!cat) return;
-
-    if (menuPill && menuPillStrong) {
-      menuPill.hidden = false;
-      menuPillStrong.textContent = cat;
-    }
-    if (menuPlaceholderSub) {
-      menuPlaceholderSub.textContent =
-        `Selected category: ${cat}. When Leafly is live, this will route into the right section automatically.`;
-    }
-
-    try { localStorage.setItem('gl_selected_category', cat); } catch {}
-  }
-
-// ===== Shop reveal & Leafly Injection =====
-const shopSection = document.getElementById('shop');
-const leaflyWrapper = document.getElementById('leafly-embed-wrapper');
-let currentLeaflyType = null; 
-
-function injectLeafly(shopType) {
-    if (!leaflyWrapper) return;
-    if (currentLeaflyType === shopType) return;
-    
-    if (currentLeaflyType !== null) {
-        window.location.hash = 'shop-' + shopType;
-        window.location.reload();
-        return;
-    }
-
-    const s = document.createElement('script');
-    s.id = 'leafly-embed-script'; 
-    s.src = 'https://web-embedded-menu.leafly.com/loader.js';
-    s.dataset.origin = 'https://web-embedded-menu.leafly.com';
-    s.dataset.slug = 'green-labs-provisions'; 
-    s.dataset.environment = shopType === 'med' ? 'medical' : 'recreational';
-    s.dataset.primary = '#0B7D5A';   
-    s.dataset.secondary = '#D6A34A'; 
-    s.dataset.deals = '#2ef8bb';     
-    
-    leaflyWrapper.appendChild(s);
-    currentLeaflyType = shopType;
-}
-
-function openShop(scrollAlso, shopType = 'rec') {
-    if (typeof menuWrap !== 'undefined' && menuWrap) menuWrap.hidden = false;
-    if (shopSection) shopSection.hidden = false;
-    
-    const giantBtn = document.querySelector('.drShopBtn');
-    if (giantBtn) giantBtn.style.display = 'none';
-
-    injectLeafly(shopType);
-
-    if (scrollAlso && shopSection) {
-        setTimeout(() => {
-            shopSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 50);
-    }
-}
-
-// Auto-open menu if the page just refreshed to swap Rec/Med
-window.addEventListener('DOMContentLoaded', () => {
-    if (window.location.hash === '#shop-med') {
-        openShop(true, 'med');
-        history.replaceState(null, null, ' '); 
-    } else if (window.location.hash === '#shop-rec') {
-        openShop(true, 'rec');
-        history.replaceState(null, null, ' '); 
-    }
-});
-
-// INTERCEPT CLICKS ON ANY SHOP BUTTON (New Popup Logic)
-document.querySelectorAll('[data-open-shop]').forEach(el => 
-    el.addEventListener('click', (e) => {
-        // promotions.js can repurpose this hero button after the handler is bound.
-        // Skip the old Leafly action when its shop marker has been removed.
-        if (!el.hasAttribute('data-open-shop')) return;
-        e.preventDefault();
-        
-        const btnText = el.textContent.toLowerCase();
-        const tagValue = el.getAttribute('data-open-shop');
-        
-        // If it's the Med button, scroll to the shop AND open the Popup!
-        if (tagValue === 'med' || btnText.includes('med')) {
-            // Unhide the shop section so we can scroll to it
-            if (shopSection) shopSection.hidden = false;
-            
-            // Scroll down in the background
-            setTimeout(() => {
-                if (shopSection) shopSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }, 50);
-            
-            // Open the modal
-            const modal = document.getElementById('med-promo-modal');
-            if (modal) modal.hidden = false;
-        } else {
-            // Otherwise, open the shop normally (Rec)
-            openShop(true, 'rec');
-        }
-    })
-);
-
-// POPUP BUTTON LOGIC
-document.getElementById('close-med-modal')?.addEventListener('click', () => {
-    document.getElementById('med-promo-modal').hidden = true;
-});
-
-document.getElementById('proceed-to-shop')?.addEventListener('click', () => {
-    // Hide the popup and smoothly scroll them to the Leafly menu!
-    document.getElementById('med-promo-modal').hidden = true;
-    openShop(true, 'rec'); 
-});
-
   // ===== Drawer =====
   (function drawer() {
     const openBtns = $$('[data-open-menu]');
@@ -420,11 +301,11 @@ document.getElementById('proceed-to-shop')?.addEventListener('click', () => {
     });
 
     drawer.addEventListener('click', (e) => {
+      if (e.target.closest('a[href]')) { close(); return; }
       const btn = e.target.closest('button');
       if (!btn || btn.classList.contains('icon--close')) return;
 
       if (btn.hasAttribute('data-open-deals')) { close(); openDeals(true); return; }
-      if (btn.hasAttribute('data-open-shop')) { close(); openShop(true); return; }
 
       const hash = btn.getAttribute('data-scroll');
       if (hash) {
@@ -890,7 +771,6 @@ function renderHighlightsFromConfig(data, mount) {
       let img = it.image || '';
       if (img && img.startsWith('/assets/')) img = `.${img}`;
 
-      const shopClick = `event.preventDefault(); const nav = document.querySelector('[data-open-shop=\\'rec\\']') || document.querySelector('[data-open-shop]'); if(nav) nav.click();`;
 
       // NEW CLEAN LAYOUT: Small scroller tiles with auto-colored prices
       if (type === 'mini') {
@@ -898,7 +778,7 @@ function renderHighlightsFromConfig(data, mount) {
         const smartTitle = esc(it.title).replace(/(\d+\s+for\s+\$\d+|\$\d+)/gi, '<span style="color: #2ef8bb; display: block; font-size: 19px; margin-top: 4px; font-weight: 950; text-shadow: 0 2px 10px rgba(0,0,0,1);">$1</span>');
 
         return `
-          <a href="#shop" class="thCard ${sizeClass}" onclick="${shopClick}">
+          <a href="https://shop.greenlabsmi.com" class="thCard ${sizeClass}">
             <div class="thMedia" style="background-image:url('${esc(img)}')"></div>
             <div class="thOverlay" style="background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.3) 65%, rgba(0,0,0,0.9) 100%);"></div>
             <div class="thContent thContent--mini" style="position:absolute; bottom:0; width:100%; padding: 16px; box-sizing: border-box;">
@@ -911,7 +791,7 @@ function renderHighlightsFromConfig(data, mount) {
       // The previous hero branch hid ALL copy, leaving an image-only card.
       if (type === 'hero') {
         return `
-          <a href="#shop" class="thCard thHero thReveal" onclick="${shopClick}" aria-label="${esc(it.title)} — ${esc(it.price)} — ${esc(it.details)}">
+          <a href="https://shop.greenlabsmi.com" class="thCard thHero thReveal" aria-label="${esc(it.title)} — ${esc(it.price)} — ${esc(it.details)}">
             <div class="thMedia" style="background-image:url('${esc(img)}')"></div>
             <div class="thHeroShade" aria-hidden="true"></div>
             <div class="thHeroDeal">
@@ -925,7 +805,7 @@ function renderHighlightsFromConfig(data, mount) {
       }
       // ORIGINAL PREMIUM LAYOUT: Hero and Mid cards keep their tags, prices, and buttons
       return `
-        <a href="#shop" class="thCard ${sizeClass}" onclick="${shopClick}">
+        <a href="https://shop.greenlabsmi.com" class="thCard ${sizeClass}">
           <div class="thMedia" style="background-image:url('${esc(img)}')"></div>
           ${type === 'hero' ? '' : '<div class="thOverlay"></div>'}
           ${type === 'hero' ? '' : `
@@ -1878,9 +1758,8 @@ function ensureCuratedBrandModal() {
         </div>
 
         <a
-          href="https://greenlabsmi.com/order-online"
-          target="_blank"
-          rel="noopener"
+          class="curated-brand-shop"
+          href="https://shop.greenlabsmi.com"
           style="
             display:block;
             margin-top:18px;
@@ -2915,9 +2794,9 @@ document.addEventListener('DOMContentLoaded', async () => {
                         <a href="https://dutchtouchgenetics.com/strains.html" class="btn btn--gold" style="width: 100%;">
                             Explore DTG Vault &rarr;
                         </a>
-                        <button id="glModalShopBtn" class="btn btn--ghost" onclick="document.getElementById('glCloseModal').click(); const nav = document.querySelector('[data-open-shop]'); if(nav) nav.click();" style="width: auto; padding: 6px 20px; font-size: 13px; background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px;">
-                            Shop Strain &rarr;
-                        </button>
+                        <a id="glModalShopBtn" class="btn btn--ghost" href="https://shop.greenlabsmi.com" style="width: auto; padding: 6px 20px; font-size: 13px; background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px;">
+                            Shop Now &rarr;
+                        </a>
                     </div>
                 </div>
             </div>
@@ -2959,20 +2838,17 @@ document.addEventListener('DOMContentLoaded', async () => {
                 shopBtn.style.color = "#555";
                 shopBtn.style.borderColor = "#333";
                 shopBtn.style.cursor = "not-allowed";
-                shopBtn.onclick = (e) => { e.preventDefault(); }; 
+                shopBtn.removeAttribute('href');
+                shopBtn.setAttribute('aria-disabled', 'true');
             } else {
                 // What happens if it is IN stock (Classy, muted translucent white)
-                shopBtn.innerHTML = "Shop Strain &rarr;";
+                shopBtn.innerHTML = "Shop Now &rarr;";
                 shopBtn.style.background = "rgba(255,255,255,0.05)"; 
                 shopBtn.style.color = "rgba(255,255,255,0.7)";
                 shopBtn.style.borderColor = "rgba(255,255,255,0.15)";
                 shopBtn.style.cursor = "pointer";
-                shopBtn.onclick = (e) => { 
-                    e.preventDefault();
-                    document.getElementById('glCloseModal').click(); 
-                    const mainNavShop = document.querySelector('[data-open-shop="rec"]') || document.querySelector('[data-open-shop]');
-                    if(mainNavShop) mainNavShop.click(); 
-                };
+                shopBtn.href = 'https://shop.greenlabsmi.com';
+                shopBtn.removeAttribute('aria-disabled');
             }
             // ------------------------------
 
@@ -3043,7 +2919,9 @@ setTimeout(() => {
         rightWrap.appendChild(priceSpan);
 
         // 3. Create the sleek mini button
-        const shopBtn = document.createElement('button');
+        const shopBtn = document.createElement('a');
+        shopBtn.href = 'https://shop.greenlabsmi.com';
+        shopBtn.setAttribute('aria-label', 'Shop Now');
         shopBtn.className = 'btn btn--ghost deli-shop-btn';
         
         // Includes the clean little shopping bag icon
@@ -3052,52 +2930,14 @@ setTimeout(() => {
         // THE FIX: Translucent, muted, premium style! (No more neon green)
         shopBtn.style.cssText = 'padding: 4px 0; font-size: 11px; font-weight: 800; border-radius: 4px; border: 1px solid rgba(255, 255, 255, 0.15); color: rgba(255, 255, 255, 0.7); background: rgba(255, 255, 255, 0.05); z-index: 10; position: relative; cursor: pointer; display: flex; align-items: center; justify-content: center; width: 100%; transition: all 0.2s ease;';
         
-        // The Foolproof Click Mechanism
-        shopBtn.onclick = (e) => {
-            e.preventDefault();
-            e.stopPropagation(); // Stops the card from flipping
-            const mainNavShop = document.querySelector('[data-open-shop="rec"]') || document.querySelector('[data-open-shop]');
-            if(mainNavShop) mainNavShop.click();
-        };
+        // Follow the link without opening the parent strain card.
+        shopBtn.addEventListener('click', (event) => event.stopPropagation());
+        shopBtn.addEventListener('keydown', (event) => event.stopPropagation());
         
         rightWrap.appendChild(shopBtn);
     });
 }, 500);
 
-// ===== THE LEAFLY BODYGUARD (ANTI-CRASH FIX) =====
-document.addEventListener('click', (e) => {
-    // 1. Stop Leafly from mistaking our scroll links for menu filters
-    const anchor = e.target.closest('a');
-    if (anchor) {
-        const href = anchor.getAttribute('href');
-        // If the user clicks an internal scroll link (like #deli)...
-        if (href && href.startsWith('#') && href.length > 1) {
-            const section = document.querySelector(href);
-            if (section) {
-                e.preventDefault(); // STOP the address bar from changing!
-                history.replaceState(null, null, window.location.pathname); // Wipe it completely clean
-                section.scrollIntoView({ behavior: 'smooth' }); // Scroll smoothly anyway
-            }
-        }
-    }
-});
-
-// 2. Failsafe to guarantee the Shop Strain buttons always work
-document.addEventListener('click', (e) => {
-    if (e.target.closest('.deli-shop-btn') || e.target.closest('#glModalShopBtn')) {
-        // If the Leafly iframe is currently on the screen and throwing an error, 
-        // this forces a micro-refresh that automatically slides back down to a perfect menu!
-        const leaflyIframe = document.querySelector('iframe[src*="leafly"]');
-        if (leaflyIframe) {
-            e.preventDefault();
-            e.stopPropagation();
-            window.location.hash = '#shop-rec';
-            window.location.reload();
-        }
-    }
-});
-
-// ============================================================
 // ===== CURATED PARTNER VISUAL UPGRADE =====
 document.addEventListener('DOMContentLoaded', () => {
   if (!document.getElementById('curatedBrandModalStyles')) {
@@ -3118,7 +2958,7 @@ document.addEventListener('DOMContentLoaded', () => {
         #curatedBrandListWrap{width:min(760px,100%);box-sizing:border-box;margin:18px auto 0!important;padding:18px 20px!important;border-color:rgba(255,255,255,.12)!important;background:rgba(255,255,255,.035)!important;}
         #curatedBrandListWrap>div:first-child{color:var(--brand-accent,#D6A34A)!important;margin-bottom:12px!important;font-size:13px!important;letter-spacing:.14em!important;font-weight:900!important;} #curatedBrandStrainList>div{font-size:16px!important;padding:15px 0!important;} #curatedBrandStrainList>div span:first-child{font-size:17px!important;color:#fff!important;} #curatedBrandStrainList>div span:last-child{font-size:15px!important;font-weight:900!important;color:rgba(255,255,255,.78)!important;}  
         #curatedBrandStrainList button{appearance:none;-webkit-appearance:none;padding:9px 12px!important;border-color:rgba(255,255,255,.14)!important;background:rgba(255,255,255,.07)!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.04);transition:transform .16s ease,border-color .16s ease,background .16s ease;}#curatedBrandStrainList button:not(:disabled):hover{transform:translateY(-1px);border-color:var(--brand-accent,#D6A34A)!important;background:rgba(255,255,255,.11)!important;}#curatedBrandStrainList button:disabled{opacity:.72;}
-        #curatedBrandModal a[href*="order-online"]{width:min(760px,100%);box-sizing:border-box;margin:14px auto 0!important;background:linear-gradient(135deg,#D6A34A,#efbd55)!important;box-shadow:0 10px 28px rgba(214,163,74,.18);}
+        #curatedBrandModal .curated-brand-shop{width:min(760px,100%);box-sizing:border-box;margin:14px auto 0!important;background:linear-gradient(135deg,#D6A34A,#efbd55)!important;box-shadow:0 10px 28px rgba(214,163,74,.18);}
         .curated-brand-card .deli-card{border-color:rgba(255,255,255,.12)!important;box-shadow:none!important;}
         .curated-brand-card .deli-card__front{position:relative!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)!important;}
         .curated-brand-card__pill{display:none!important;}
@@ -3131,7 +2971,7 @@ document.addEventListener('DOMContentLoaded', () => {
         #curatedBrandModal [role="dialog"]>div[style*="text-align:center"]{padding-top:4px!important;padding-bottom:8px!important;}
         #curatedBrandModalIntro{font-size:14px!important;line-height:1.4!important;}
         #curatedBrandListWrap{margin-top:12px!important;padding:14px 16px!important;}
-        #curatedBrandModal a[href*="order-online"]{margin-top:12px!important;padding:11px 16px!important;}
+        #curatedBrandModal .curated-brand-shop{margin-top:12px!important;padding:11px 16px!important;}
         @media(max-width:700px){#curatedBrandModal{padding:8px!important;}#curatedBrandModal [role="dialog"]{padding:12px!important;border-radius:16px!important;max-height:calc(100dvh - 16px)!important;}#curatedBrandGalleryWrap{width:100%!important;padding:4px!important;}#curatedBrandPrev{left:5px!important;}#curatedBrandNext{right:5px!important;}#curatedBrandModalLogo{width:min(96px,30%)!important;max-height:70px!important;}#curatedBrandModalName{font-size:26px!important;}#curatedBrandStrainList>div{font-size:14px!important;padding:10px 0!important;}#curatedBrandStrainList>div span:first-child{font-size:15px!important;}}
       </style>
     `);
