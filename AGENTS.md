@@ -8,11 +8,11 @@
 
 | Path | Purpose |
 | --- | --- |
-| `index.html`, `style.css`, `script.js`, `deli-board.js` | Homepage markup, styles, and behavior |
+| `index.html`, `assets/css/homepage.css`, `assets/js/homepage.js`, `assets/data/homepage.json` | Homepage markup, styles, behavior, and campaign content |
 | `about/`, `visit/`, `deals/`, `dutch-deli/`, `loyalty/`, `links/` | Standalone pages served from directory-level `index.html` files |
 | `firstfriday/`, `arcade/`, `challenge/`, `collect/` | Event pages, games, challenges, and collectible pages |
 | `assets/css/`, `assets/js/`, `assets/img/`, `assets/video/` | Shared and page-specific styles, scripts, images, and videos |
-| `deals.json`, `assets/data/`, `firstfriday/roster.json` | Structured site data. Homepage deal scripts read `deals.json`, and the Dutch Deli page reads `assets/data/deli-strains.json`. |
+| `deals.json`, `assets/data/`, `firstfriday/roster.json` | Structured site data. The deals page reads `deals.json`, and the homepage Deli carousel and standalone strain board read `assets/data/deli-strains.json`. |
 | `tools/`, `.github/workflows/` | Content maintenance scripts and their GitHub automation |
 | `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml` | Custom domain, static hosting, and crawler configuration |
 
@@ -68,6 +68,8 @@ git diff --check
 - Use descriptive commits. Never force-push or rewrite shared history. Prefer a reviewable pull request for substantial changes.
 - Publish directly to `main` only with explicit authorization and when the environment supports it. Verify publication before reporting it as complete.
 - Obtain approval before changing deployment configuration, credentials, or repository permissions. Keep secrets and customer information out of public repository files.
+
+See `docs/homepage-maintenance.md` for the homepage content and footer workflow.
 
 ## Completion
 
