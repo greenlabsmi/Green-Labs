@@ -1627,9 +1627,9 @@ body.anniversary-theme .hero__img { box-shadow: 0 0 0 1px rgba(239,196,94,.72), 
 
 .storefront-panel {
   --storefront-accent: #32a47a;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
   max-width: 794px;
   min-height: 95px;
@@ -1666,15 +1666,32 @@ body.anniversary-theme .hero__img { box-shadow: 0 0 0 1px rgba(239,196,94,.72), 
   color: var(--storefront-accent);
 }
 
-.storefront-panel__arrow {
-  flex: none;
-}
-
 .storefront-panel__description {
   margin: 6px 0 0;
   color: #b1b6b3;
   font-size: 14px;
   line-height: 1.35;
+}
+
+.storefront-panel__message {
+  text-align: center;
+}
+
+.storefront-panel__message-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+  .storefront-panel {
+    grid-template-columns: 1fr auto;
+  }
+
+  .storefront-panel__message {
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
