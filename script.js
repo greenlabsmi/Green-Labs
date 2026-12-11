@@ -919,6 +919,23 @@ const deliTierData = {
 };
 
 const deliStrainData = {
+  "9lb-hammer": {
+    name: "9lb Hammer",
+    tier: "core",
+    seedSource: "Jinxproof Genetics",
+    type: "Indica Dominant • 90% Indica / 10% Sativa",
+    thc: "25.59% THC",
+    budImage: "",
+    artImage: "https://dutchtouchgenetics.com/assets/img/strains/9LB-Hammer-art.jpg",
+    genetics: "Gooberry (Afgooey × Blackberry) × Jesus OG",
+    terpenes: [
+      { name: "Myrcene", percent: "0.302%" },
+      { name: "Alpha-Pinene", percent: "0.122%" },
+      { name: "Caryophyllene", percent: "0.058%" }
+    ],
+    about: "9lb Hammer is a heavy-hitting indica-dominant strain bred by Jinxproof Genetics. Sweet grape candy, ripe berry, melon, and zesty lime mingle with earthy, skunky, and subtle gas or incense notes. The Hammer hits with a full-bodied stone that leads to immediate relaxation. It is described as providing long-lasting relief from pain and anxiety and is recommended for pain due to chronic illness, stress, muscle tremors, PTSD, and sleep."
+  },
+
   "angelica": {
     name: "Angelica",
     tier: "core",
@@ -999,14 +1016,14 @@ const deliStrainData = {
     tier: "premium",
     seedSource: "Exotic Genetix",
     type: "Sativa • 1st Place Winner",
-    thc: "25.35% THC",
+    thc: "28.88% THC",
     budImage: "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-bud.jpg",
     artImage: "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-art.jpg",
     genetics: "Lime Skunk × The Cube",
     terpenes: [
-      { name: "Terpinolene", percent: "0.410%", mg: "4.10 mg/g" },
-      { name: "Eucalyptol", percent: "0.176%", mg: "1.76 mg/g" },
-      { name: "β-Caryophyllene", percent: "0.170%", mg: "1.70 mg/g" }
+      { name: "Terpinolene", percent: "0.282%" },
+      { name: "Eucalyptol", percent: "0.276%" },
+      { name: "Myrcene", percent: "0.173%" }
     ],
     about: "🏆 1st Place Sativa (High Times Cannabis Cup). Strong citrus (limonene), sour, earthy, and skunky, described as tasting like lemon-pine cleaners. Known for high, energetic, and creative effects. Has the ability to 'clean out' bad moods."
   },
@@ -1101,17 +1118,17 @@ const deliStrainData = {
 
   "astro-taffy": {
     name: "Astro Taffy",
-    tier: "value",
+    tier: "core",
     seedSource: "Dutch Touch Genetics",
     type: "Sativa Dominant",
-    thc: "25.53% THC",
+    thc: "25.33% THC",
     budImage: "",
     artImage: "https://dutchtouchgenetics.com/assets/img/strains/astro-taffy-art.jpg",
     genetics: "Apollo 13 × Lazy Lightning",
     terpenes: [
-      { name: "α-Terpinene", percent: "0.537%", mg: "5.37 mg/g" },
-      { name: "β-Caryophyllene", percent: "0.377%", mg: "3.77 mg/g" },
-      { name: "Nerolidol", percent: "0.166%", mg: "1.66 mg/g" }
+      { name: "Caryophyllene", percent: "0.352%" },
+      { name: "p-Cymene", percent: "0.286%" },
+      { name: "Nerolidol", percent: "0.102%" }
     ],
     about: "A euphoric, energizing sativa with sweet candy notes and a clear, uplifting head high. Perfect for creative days and good vibes."
   },
@@ -1326,16 +1343,16 @@ const deliStrainData = {
     tier: "core",
     seedSource: "Dutch Touch Genetics Library",
     type: "Indica Dominant",
-    thc: "27.10% THC",
+    thc: "28.77% THC",
     budImage: "https://dutchtouchgenetics.com/assets/img/strains/face-off-og-bud.jpg",
     artImage: "https://dutchtouchgenetics.com/assets/img/strains/face-off-og-art.jpg",
     genetics: "Face Off OG #1",
     terpenes: [
-      { name: "β-Myrcene", percent: "0.253%", mg: "2.53 mg/g" },
-      { name: "Limonene", percent: "0.201%", mg: "2.01 mg/g" },
-      { name: "Terpinolene", percent: "0.155%", mg: "1.55 mg/g" }
+      { name: "p-Cymene", percent: "0.583%" },
+      { name: "Linalool", percent: "0.259%" },
+      { name: "Caryophyllene", percent: "0.176%" }
     ],
-    about: "An OG-forward selection with a terpene profile led by myrcene, limonene and terpinolene. This batch tests at 28.76% THC."
+    about: "An OG-forward selection."
   },
 
   "super-silver-hashplant": {
@@ -2007,6 +2024,10 @@ function initCuratedBrandDeli() {
 
     // Keep the newest DTG drops at the very front of the deli on every page load.
     const newDropOrder = [
+      "mr-clean",
+      "astro-taffy",
+      "face-off-1",
+      "9lb-hammer",
       "lemon-wookie",
       "sky-lotus",
       "hash-d",
@@ -2015,7 +2036,6 @@ function initCuratedBrandDeli() {
       "grape-pie",
       "electric-hashplant-2",
       "clusterfunk",
-      "mr-clean",
       "sin-city-grapes",
       "lilac-diesel",
       "white-lightning",

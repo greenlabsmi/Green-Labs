@@ -1,5 +1,5 @@
 (() => {
-  const DATA_URL = '../assets/data/deli-strains.json';
+  const DATA_URL = '../assets/data/deli-strains.json?v=20261211-2';
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   const normal = value => String(value || '').toLowerCase();
   const state = { tab: 'in-stock', query: '', tier: 'all', origin: 'all' };
@@ -51,7 +51,7 @@
       const openDetail = item => {
         if (!item || !dialog) return;
         const image = item.artImage || item.budImage;
-        dialog.innerHTML = '<div class="dd-dialog__body"><div class="dd-dialog__art" style="background-image:url(\'' + esc(image) + '\')"></div><div class="dd-dialog__copy"><button class="dd-dialog__close" aria-label="Close strain details" type="button">×</button><p class="dd-card__eyebrow">' + esc(item.status.replace('-', ' ')) + ' · ' + esc(item.tier) + '</p><h2>' + esc(item.name) + '</h2><p>' + esc(item.description) + '</p><dl><dt>Genetics</dt><dd>' + esc(item.genetics || 'Not provided') + '</dd><dt>Profile</dt><dd>' + esc(item.aroma || 'Not provided') + '</dd><dt>Terpenes</dt><dd>' + esc((item.terpenes || []).join(', ') || 'Not provided') + '</dd><dt>Awards</dt><dd>' + esc((item.awards || []).join(' · ') || '—') + '</dd></dl>' + (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop Now</a>' : '<p class="dd-card__notes">This strain is not currently on the Dutch Deli.</p>') + '</div></div>';
+        dialog.innerHTML = '<div class="dd-dialog__body"><div class="dd-dialog__art" style="background-image:url(\'' + esc(image) + '\')"></div><div class="dd-dialog__copy"><button class="dd-dialog__close" aria-label="Close strain details" type="button">×</button><p class="dd-card__eyebrow">' + esc(item.status.replace('-', ' ')) + ' · ' + esc(item.tier) + '</p><h2>' + esc(item.name) + '</h2><p>' + esc(item.description) + '</p><dl><dt>Genetics</dt><dd>' + esc(item.genetics || 'Not provided') + '</dd><dt>Profile</dt><dd>' + esc(item.aroma || 'Not provided') + '</dd><dt>Terpenes</dt><dd>' + esc((item.terpenes || []).join(', ') || 'Not provided') + '</dd><dt>Awards</dt><dd>' + esc((item.awards || []).join(' · ') || '—') + '</dd></dl>' + (['in-stock','low-stock'].includes(item.status) && item.availableOnline ? '<a class="dd-card__button dd-card__button--shop" href="' + esc(data.shopUrl) + '">Shop Now</a>' : (['in-stock','low-stock'].includes(item.status) ? '<p class="dd-card__notes">Ask our team about availability.</p>' : '<p class="dd-card__notes">This strain is not currently on the Dutch Deli.</p>')) + '</div></div>';
         dialog.querySelector('.dd-dialog__close').addEventListener('click', () => dialog.close());
         dialog.showModal();
       };

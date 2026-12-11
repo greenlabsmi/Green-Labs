@@ -401,6 +401,39 @@
       
       <div id="deliCarousel" class="strain-grid deli-carousel">
         <!-- Fresh DTG flower arrivals: featured first in the deli carousel -->
+        <div class="deli-card-wrapper is-new" data-category="sativa" aria-label="Mr. Clean, available now" onclick="openDeliModal('mr-clean')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('mr-clean')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/mr-clean-bud.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/mr-clean-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW HARVEST</span>
+          </div>
+          <div class="deli-card__label"><h3>Mr. Clean</h3><p class="deli-card__genetics">Premium Tier • 28.88% THC</p></div>
+        </div>
+        <div class="deli-card-wrapper is-new" data-category="sativa" aria-label="Astro Taffy, available now" onclick="openDeliModal('astro-taffy')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('astro-taffy')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/astro-taffy-art.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/astro-taffy-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW HARVEST</span>
+          </div>
+          <div class="deli-card__label"><h3>Astro Taffy</h3><p class="deli-card__genetics">Core Tier • 25.33% THC</p></div>
+        </div>
+        <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Face Off #1, available now" onclick="openDeliModal('face-off-1')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('face-off-1')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/face-off-og-bud.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/face-off-og-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW HARVEST</span>
+          </div>
+          <div class="deli-card__label"><h3>Face Off #1</h3><p class="deli-card__genetics">Core Tier • 28.77% THC</p></div>
+        </div>
+        <div class="deli-card-wrapper is-new" data-category="indica" aria-label="9lb Hammer, available now" onclick="openDeliModal('9lb-hammer')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('9lb-hammer')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/9LB-Hammer-art.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/9LB-Hammer-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
+          </div>
+          <div class="deli-card__label"><h3>9lb Hammer</h3><p class="deli-card__genetics">Core Tier • 25.59% THC</p></div>
+        </div>
+
         <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Lemon Wookie, available now" onclick="openDeliModal('lemon-wookie')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lemon-wookie')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('assets/img/strains/lemon-wookie-bud.jpg'); background-size:cover;"></div>
@@ -1171,7 +1204,7 @@
 </footer>
 
 <script src="deli-board.js?v=2"></script>
-<script src="script.js?v=371"></script>
+<script src="script.js?v=373"></script>
 <script src="assets/js/site-navigation.js?v=1"></script>
 
 <div id="terpModalWrapper" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); z-index:999999;">
