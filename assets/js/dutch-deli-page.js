@@ -1,5 +1,5 @@
 (() => {
-  const DATA_URL = '../assets/data/deli-strains.json?v=20261211';
+  const DATA_URL = '../assets/data/deli-strains.json?v=20261211-2';
   const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   const normal = value => String(value || '').toLowerCase();
   const state = { tab: 'in-stock', query: '', tier: 'all', origin: 'all' };

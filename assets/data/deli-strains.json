@@ -30,19 +30,20 @@
       "featured": false,
       "availableOnline": false,
       "price": "Current Deli selection",
-      "type": "Flower",
+      "type": "Indica Dominant • 90% Indica / 10% Sativa",
       "thc": "25.59% THC",
       "budImage": "",
-      "artImage": "",
-      "genetics": "Not provided",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/9LB-Hammer-art.jpg",
+      "genetics": "Gooberry (Afgooey × Blackberry) × Jesus OG",
       "terpenes": [
         "Myrcene 0.302%",
         "Alpha-Pinene 0.122%",
         "Caryophyllene 0.058%"
       ],
-      "aroma": "",
+      "aroma": "Sweet grape candy, ripe berry, melon, and zesty lime over earthy, skunky, and subtle gas or incense notes.",
       "awards": [],
-      "description": "A new Dutch Deli selection. Artwork coming soon."
+      "description": "9lb Hammer is a heavy-hitting indica-dominant strain bred by Jinxproof Genetics. Sweet grape candy, ripe berry, melon, and zesty lime mingle with earthy, skunky, and subtle gas or incense notes. The Hammer hits with a full-bodied stone that leads to immediate relaxation. It is described as providing long-lasting relief from pain and anxiety and is recommended for pain due to chronic illness, stress, muscle tremors, PTSD, and sleep.",
+      "seedSource": "Jinxproof Genetics"
     },
     {
       "id": "face-off-1",
