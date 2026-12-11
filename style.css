@@ -1625,27 +1625,62 @@ body.anniversary-theme .hero__img { box-shadow: 0 0 0 1px rgba(239,196,94,.72), 
   text-align:center;
 }
 
-.drShopBtn{
-  display:block;
-  color:#07110d;
-  text-align:center;
-  text-decoration:none;
-  margin-top:18px;
-  width:100%;
-  border-radius:18px;
-  padding:18px 14px;
-  border: 3px solid rgba(0,0,0,.85);
-  background:#fff;
-  font-family:"Cinzel", serif;
-  font-weight:900;
-  letter-spacing:.08em;
-  font-size:22px;
-  cursor:pointer;
-  box-shadow: 0 18px 50px rgba(0,0,0,.12);
+.storefront-panel {
+  --storefront-accent: #32a47a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 794px;
+  min-height: 95px;
+  margin: 24px auto 0;
+  padding: 16px clamp(16px, 2.5vw, 24px);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: #101211;
+  color: #fff;
+  text-decoration: none;
+  scroll-margin-top: 110px;
+  transition: border-color 160ms ease;
 }
 
-.drShopBtn:hover{
-  box-shadow: 0 22px 60px rgba(0,0,0,.16);
+.storefront-panel:hover,
+.storefront-panel:focus-visible {
+  border-color: var(--storefront-accent);
+}
+
+.storefront-panel:focus-visible {
+  outline: 2px solid var(--storefront-accent);
+  outline-offset: 3px;
+}
+
+.storefront-panel__heading {
+  margin: 0;
+  font-size: clamp(18px, 3.5vw, 24px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.storefront-panel__heading span,
+.storefront-panel__arrow {
+  color: var(--storefront-accent);
+}
+
+.storefront-panel__arrow {
+  flex: none;
+}
+
+.storefront-panel__description {
+  margin: 6px 0 0;
+  color: #b1b6b3;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .storefront-panel {
+    transition: none;
+  }
 }
 
 @media (max-width: 640px){
@@ -1676,10 +1711,6 @@ body.anniversary-theme .hero__img { box-shadow: 0 0 0 1px rgba(239,196,94,.72), 
   }
   .drLine__text{
     font-size: 14px;
-  }
-  .drShopBtn{
-    font-size:20px;
-    padding:16px 12px;
   }
 }
 
