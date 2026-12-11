@@ -2100,6 +2100,10 @@ function initCuratedBrandDeli() {
 
     // Keep the newest DTG drops at the very front of the deli on every page load.
     const newDropOrder = [
+      "mr-clean",
+      "astro-taffy",
+      "face-off-1",
+      "9lb-hammer",
       "lemon-wookie",
       "sky-lotus",
       "hash-d",
@@ -2108,7 +2112,6 @@ function initCuratedBrandDeli() {
       "grape-pie",
       "electric-hashplant-2",
       "clusterfunk",
-      "mr-clean",
       "sin-city-grapes",
       "lilac-diesel",
       "white-lightning",
