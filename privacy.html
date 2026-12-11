@@ -6,7 +6,7 @@
   <title>Privacy Policy • Green Labs</title>
   <meta name="description" content="Privacy Policy for Green Labs Provisions." />
   <meta name="theme-color" content="#070907" />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
   <style>
     /* Legal page polish */
@@ -24,7 +24,6 @@
     .footer-links a:hover { color: #D6A34A; }
     .site-footer { border-top: 1px solid rgba(0,0,0,.08); padding: 32px 0; background: #fff; text-align: center; }
   </style>
-<link rel="stylesheet" href="/assets/css/green-labs.css">
 </head>
 <body>
 
@@ -81,34 +80,18 @@
     </ul>
   </main>
 
-  <!-- shared-footer:start -->
-  <footer class="gl-footer">
-    <div class="gl-shell gl-footer__grid">
-      <div class="gl-footer__contact">
-        <a class="gl-brand" href="/" aria-label="Green Labs home"><img src="/assets/img/home/green-labs-mark.webp" width="42" height="42" loading="lazy" alt=""><span>GREEN LABS</span></a>
-        <p>10701 Madison St, Luna Pier, MI 48157<br>Open daily, 9am–9pm</p>
-        <a href="tel:+17348000024" data-track="contact">(734) 800-0024</a>
-      </div>
-      <nav aria-label="Footer">
-        <a href="https://shop.greenlabsmi.com" data-destination="shop" data-track="shop">Shop</a>
-        <a href="/dutch-deli/" data-destination="deli" data-track="education">Dutch Deli</a>
-        <a href="/loyalty/" data-destination="rewards" data-track="navigation">Rewards</a>
-        <a href="/visit/" data-destination="visit" data-track="navigation">Visit</a>
-        <a href="/about/" data-track="navigation">About</a>
-        <a href="/learn/" data-track="education">Education</a>
-        <a href="mailto:chris@greenlabsmi.com?subject=Green%20Labs%20Career%20Inquiry" data-track="contact">Careers</a>
-      </nav>
-      <nav aria-label="Social and policies">
-        <a href="https://www.instagram.com/greenlabsmi/" data-track="social">Instagram</a>
-        <a href="https://www.facebook.com/greenlabsmi" data-track="social">Facebook</a>
-        <a href="https://x.com/GreenLabsMi" data-track="social">X</a>
-        <a href="https://www.tiktok.com/@greenlabsmi" data-track="social">TikTok</a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <small style="color: #718096;">© <span id="year"></span> Green Labs Provisions. All rights reserved.</small>
+      <nav class="footer-links">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html" aria-current="page" style="color: #D6A34A;">Privacy Policy</a>
       </nav>
     </div>
-    <div class="gl-shell"><div class="gl-footer__legal"><p>Green Labs Provisions · Adult-use cannabis is for ages 21 and older.</p></div></div>
   </footer>
-  <!-- shared-footer:end -->
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
