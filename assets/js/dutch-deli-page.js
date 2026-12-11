@@ -12,14 +12,14 @@
       if (!response.ok) throw new Error('Deli data unavailable');
       const data = await response.json();
       const dialog = document.querySelector('#deliDetail');
-      const count = document.querySelector('[data-stock-count]');
+      const counts = document.querySelectorAll('[data-stock-count]');
       const updated = document.querySelector('[data-deli-updated]');
       const tabs = [...document.querySelectorAll('[data-deli-tab]')];
       const search = document.querySelector('[data-deli-search]');
       const tier = document.querySelector('[data-deli-tier]');
       const origin = document.querySelector('[data-deli-origin]');
       const freshCount = data.strains.filter(item => ['in-stock','low-stock'].includes(item.status)).length;
-      if (count) count.textContent = freshCount;
+      counts.forEach(count => { count.textContent = freshCount; });
       if (updated) updated.textContent = data.updatedAt;
 
       const card = item => {
