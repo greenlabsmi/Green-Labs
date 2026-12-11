@@ -1,5 +1,5 @@
 {
-  "updatedAt": "December 8, 2026",
+  "updatedAt": "December 11, 2026",
   "shopUrl": "https://shop.greenlabsmi.com",
   "tiers": {
     "premium": {
@@ -20,6 +20,78 @@
     }
   },
   "strains": [
+    {
+      "id": "9lb-hammer",
+      "name": "9lb Hammer",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "core",
+      "status": "in-stock",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Current Deli selection",
+      "type": "Flower",
+      "thc": "25.59% THC",
+      "budImage": "",
+      "artImage": "",
+      "genetics": "Not provided",
+      "terpenes": [
+        "Myrcene 0.302%",
+        "Alpha-Pinene 0.122%",
+        "Caryophyllene 0.058%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "A new Dutch Deli selection. Artwork coming soon."
+    },
+    {
+      "id": "face-off-1",
+      "name": "Face Off #1",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "core",
+      "status": "in-stock",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Current Deli selection",
+      "type": "Indica Dominant",
+      "thc": "28.77% THC",
+      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/face-off-og-bud.jpg",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/face-off-og-art.jpg",
+      "genetics": "Face Off OG #1",
+      "terpenes": [
+        "p-Cymene 0.583%",
+        "Linalool 0.259%",
+        "Caryophyllene 0.176%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "An OG-forward selection."
+    },
+    {
+      "id": "astro-taffy",
+      "name": "Astro Taffy",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "core",
+      "status": "in-stock",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Current Deli selection",
+      "type": "Sativa Dominant",
+      "thc": "25.33% THC",
+      "budImage": "",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/astro-taffy-art.jpg",
+      "genetics": "Apollo 13 × Lazy Lightning",
+      "terpenes": [
+        "Caryophyllene 0.352%",
+        "p-Cymene 0.286%",
+        "Nerolidol 0.102%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "A euphoric, energizing sativa with sweet candy notes and a clear, uplifting head high. Perfect for creative days and good vibes."
+    },
     {
       "id": "lemon-wookie",
       "name": "Lemon Wookie",
@@ -320,25 +392,25 @@
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
       "tier": "premium",
-      "status": "coming-soon",
+      "status": "in-stock",
       "featured": false,
       "availableOnline": false,
-      "price": "Returning soon",
+      "price": "Current Deli selection",
       "type": "Sativa",
-      "thc": "25.35% THC",
+      "thc": "28.88% THC",
       "budImage": "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-bud.jpg",
       "artImage": "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-art.jpg",
       "genetics": "Lime Skunk × The Cube",
       "terpenes": [
-        "Terpinolene",
-        "Eucalyptol",
-        "Caryophyllene"
+        "Terpinolene 0.282%",
+        "Eucalyptol 0.276%",
+        "Myrcene 0.173%"
       ],
       "aroma": "Citrus, sour, earthy, and skunky.",
       "awards": [
         "1st Place Sativa — High Times Cannabis Cup"
       ],
-      "description": "An award-winning Dutch Touch Genetics favorite scheduled to return."
+      "description": "An award-winning Dutch Touch Genetics favorite."
     },
     {
       "id": "lilac-diesel",
