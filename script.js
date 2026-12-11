@@ -90,17 +90,6 @@ document.addEventListener('click', (e) => {
   }
 });
 
-// ===== SMART STICKY HEADER TRIGGER =====
-  // Hides the status strip when scrolling down
-  const handleSmartScroll = () => {
-      if (window.scrollY > 50) {
-          document.body.classList.add('is-scrolled');
-      } else {
-          document.body.classList.remove('is-scrolled');
-      }
-  };
-  window.addEventListener('scroll', handleSmartScroll, { passive: true });
-
 // ===== SCROLL REVEAL ANIMATIONS =====
   // Watches for elements with the .reveal class and fades them in
   const revealOptions = {
@@ -250,71 +239,6 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
     openDeals(true);
   });
-
-  // ===== Drawer =====
-  (function drawer() {
-    const openBtns = $$('[data-open-menu]');
-    const closeBtn = $('[data-close-menu]');
-    const drawer = $('#navDrawer');
-    const ovl = $('#menuOverlay');
-    const links = drawer ? $$('.drawer__link', drawer) : [];
-
-    if (!openBtns.length || !drawer || !ovl) return;
-
-    drawer.hidden = false;
-    ovl.hidden = false;
-    openBtns.forEach(btn => btn.setAttribute('aria-expanded', 'false'));
-
-    const open = () => {
-      drawer.classList.add('is-active');
-      ovl.classList.add('is-active');
-      document.body.style.overflow = 'hidden';
-
-      links.forEach((link, index) => {
-        setTimeout(() => link.classList.add('revealed'), 140 * (index + 1));
-      });
-    };
-
-    const close = () => {
-      drawer.classList.remove('is-active');
-      ovl.classList.remove('is-active');
-      links.forEach(link => link.classList.remove('revealed'));
-      document.body.style.overflow = '';
-    };
-
-    openBtns.forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.preventDefault();
-        drawer.classList.contains('is-active') ? close() : open();
-      });
-    });
-
-    if (closeBtn) closeBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      close();
-    });
-
-    ovl.addEventListener('click', close);
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') close();
-    });
-
-    drawer.addEventListener('click', (e) => {
-      if (e.target.closest('a[href]')) { close(); return; }
-      const btn = e.target.closest('button');
-      if (!btn || btn.classList.contains('icon--close')) return;
-
-      if (btn.hasAttribute('data-open-deals')) { close(); openDeals(true); return; }
-
-      const hash = btn.getAttribute('data-scroll');
-      if (hash) {
-        close();
-        const el = $(hash);
-        if (el) smoothTo(el);
-      }
-    });
-  })();
 
   // ===== Deals + Highlights render (scheduled from deals.json) =====
   function getDetroitDealClock(timeZone = 'America/Detroit') {
@@ -2874,30 +2798,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             if (e.target === modal) closeDialog();
         });
     }
-});
-
-// ===== SMART MAP LINK (Aggressive Catch-All for ALL map links) =====
-// This searches for the smart-map class, plus EVERY known variation of a Google Maps link
-const mapSelectors = '.smart-map, a[href*="google.com/maps"], a[href*="maps.google"], a[href*="maps.app.goo.gl"], a[href*="goo.gl/maps"]';
-
-document.querySelectorAll(mapSelectors).forEach(link => {
-    link.addEventListener('click', (e) => {
-        e.preventDefault(); // Stops the default link from firing
-        
-        // The exact address destination
-        const destination = "Green Labs Provisions, 10701 Madison St, Luna Pier, MI 48157"; 
-        
-        // Detect if the user is on an Apple device (iPhone, iPad, Mac)
-        const isApple = /iPad|iPhone|iPod|Mac/.test(navigator.userAgent) && !window.MSStream;
-        
-        if (isApple) {
-            // Forces Apple Maps to open on iOS devices
-            window.open(`https://maps.apple.com/?daddr=${encodeURIComponent(destination)}`, '_blank');
-        } else {
-            // Forces Google Maps app to open on Android, or web on PC
-            window.open(`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}`, '_blank');
-        }
-    });
 });
 
 // ===== Auto-Inject Sleek "Shop" Buttons into Deli Cards =====

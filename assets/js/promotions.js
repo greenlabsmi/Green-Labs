@@ -349,12 +349,13 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     const popup = null;
 
     window.GreenLabsPromotion = { name, campaign, popup, promotions: PROMOTIONS };
-    updateBrandHeroCopy();
     updateBanner({
       headline: "LEMON WOOKIE",
       products: "NOW BACK ON DELI!",
       offer: "PREMIUM FLOWER • WHILE SUPPLIES LAST"
     });
+    if (!document.getElementById("promoHeroImage") && !document.getElementById("weeklyPromoPopup")) return;
+    updateBrandHeroCopy();
     initHeroCarousel(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
     initPopupControls();
     showBlackFridayDeals(name);
