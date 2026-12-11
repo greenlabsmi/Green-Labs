@@ -44,7 +44,8 @@
       "awards": [
         "2nd Place — Best in Grass 2025"
       ],
-      "description": "A bright, aromatic Dutch Touch Genetics hybrid and current Premium Deli drop."
+      "description": "A bright, aromatic Dutch Touch Genetics hybrid and current Premium Deli drop.",
+      "cardImage": "../assets/img/home/strains/lemon-wookie.webp"
     },
     {
       "id": "sky-lotus",
@@ -68,7 +69,8 @@
       ],
       "aroma": "Pine, lemon, and sweet berry.",
       "awards": [],
-      "description": "A current Premium Deli selection from the Dutch Touch Genetics library."
+      "description": "A current Premium Deli selection from the Dutch Touch Genetics library.",
+      "cardImage": "../assets/img/home/strains/sky-lotus.webp"
     },
     {
       "id": "hash-d-16",
@@ -92,7 +94,8 @@
       ],
       "aroma": "Pungent fuel with earthy hashish undertones.",
       "awards": [],
-      "description": "Classic Chem character meets heavy hash-forward flavor in this Core Deli pick."
+      "description": "Classic Chem character meets heavy hash-forward flavor in this Core Deli pick.",
+      "cardImage": "../assets/img/home/strains/hash-d-16.webp"
     },
     {
       "id": "angelica",
@@ -116,7 +119,8 @@
       ],
       "aroma": "Aromatic profile led by p-Cymene, linalool, and myrcene.",
       "awards": [],
-      "description": "A current Core Deli selection with lab-reported terpene information."
+      "description": "A current Core Deli selection with lab-reported terpene information.",
+      "cardImage": "../assets/img/home/strains/angelica.webp"
     },
     {
       "id": "afghani-3",
@@ -140,7 +144,8 @@
       ],
       "aroma": "Earthy, hash-like, spicy, woody, and pine-forward.",
       "awards": [],
-      "description": "A traditional indica-leaning profile built around classic Afghan character."
+      "description": "A traditional indica-leaning profile built around classic Afghan character.",
+      "cardImage": "../assets/img/home/strains/afghani-3.webp"
     },
     {
       "id": "grape-pie",
@@ -160,7 +165,8 @@
       "terpenes": [],
       "aroma": "Current Dutch Deli drop.",
       "awards": [],
-      "description": "Now available at the Dutch Deli. More confirmed strain information will be added as it is released."
+      "description": "Now available at the Dutch Deli. More confirmed strain information will be added as it is released.",
+      "cardImage": "../assets/img/home/strains/grape-pie.webp"
     },
     {
       "id": "banana-split",
@@ -180,7 +186,8 @@
       "terpenes": [],
       "aroma": "Tangerine brightness backed by fruity banana notes.",
       "awards": [],
-      "description": "A current Deli sativa selection from the Dutch Touch Genetics lineup."
+      "description": "A current Deli sativa selection from the Dutch Touch Genetics lineup.",
+      "cardImage": "../assets/img/home/strains/banana-split.webp"
     },
     {
       "id": "sour-chem-banger",
@@ -200,7 +207,8 @@
       "terpenes": [],
       "aroma": "Sour diesel, fuel, and garlic.",
       "awards": [],
-      "description": "A pungent hybrid with a loud chem-forward aroma profile."
+      "description": "A pungent hybrid with a loud chem-forward aroma profile.",
+      "cardImage": "../assets/img/home/strains/sour-chem-banger.webp"
     },
     {
       "id": "mule-fuel",
@@ -220,7 +228,8 @@
       "terpenes": [],
       "aroma": "Pungent, skunky, savory, and earthy.",
       "awards": [],
-      "description": "A current indica Deli selection with a bold, savory profile."
+      "description": "A current indica Deli selection with a bold, savory profile.",
+      "cardImage": "../assets/img/home/strains/mule-fuel.webp"
     },
     {
       "id": "space-hippy-bubblehash",
@@ -244,7 +253,8 @@
       ],
       "aroma": "A terpene-rich, full-spectrum profile.",
       "awards": [],
-      "description": "Bubble hash infused flower currently available at the Dutch Deli."
+      "description": "Bubble hash infused flower currently available at the Dutch Deli.",
+      "cardImage": "../assets/img/home/strains/space-hippy-bubblehash.webp"
     },
     {
       "id": "white-lightning",
@@ -268,7 +278,8 @@
       ],
       "aroma": "Hash-heavy, earthy, spice, and subtle pine.",
       "awards": [],
-      "description": "A current Core Deli option with an old-school, grounded flavor profile."
+      "description": "A current Core Deli option with an old-school, grounded flavor profile.",
+      "cardImage": "../assets/img/home/strains/white-lightning.webp"
     },
     {
       "id": "palpatine",
@@ -292,7 +303,8 @@
       ],
       "aroma": "Earthy, bold, and deeply grounded.",
       "awards": [],
-      "description": "A current Core Deli selection from Dutch Touch Genetics."
+      "description": "A current Core Deli selection from Dutch Touch Genetics.",
+      "cardImage": "../assets/img/home/strains/palpatine.webp"
     },
     {
       "id": "glacier",
@@ -307,12 +319,13 @@
       "type": "Guest Grower Feature",
       "thc": "",
       "budImage": "",
-      "artImage": "",
+      "artImage": "../assets/img/brands/glacier/glacier-logo.png",
       "genetics": "Curated brand feature",
       "terpenes": [],
       "aroma": "Ask the Green Labs team about current Glacier selections.",
       "awards": [],
-      "description": "A current curated guest-grower Deli feature. Individual availability rotates."
+      "description": "A current curated guest-grower Deli feature. Individual availability rotates.",
+      "cardImage": "../assets/img/home/strains/glacier.webp"
     },
     {
       "id": "mr-clean",
@@ -338,7 +351,8 @@
       "awards": [
         "1st Place Sativa — High Times Cannabis Cup"
       ],
-      "description": "An award-winning Dutch Touch Genetics favorite scheduled to return."
+      "description": "An award-winning Dutch Touch Genetics favorite scheduled to return.",
+      "cardImage": "../assets/img/home/strains/mr-clean.webp"
     },
     {
       "id": "lilac-diesel",
@@ -364,7 +378,8 @@
       "awards": [
         "3rd Place Sativa — High Times Cannabis Cup"
       ],
-      "description": "A decorated Dutch Touch Genetics archive selection."
+      "description": "A decorated Dutch Touch Genetics archive selection.",
+      "cardImage": "../assets/img/home/strains/lilac-diesel.webp"
     },
     {
       "id": "death-by-funk",
@@ -390,7 +405,8 @@
       "awards": [
         "3rd Place Indica Flower — Best in Grass"
       ],
-      "description": "An award-winning Dutch Touch Genetics archive selection."
+      "description": "An award-winning Dutch Touch Genetics archive selection.",
+      "cardImage": "../assets/img/home/strains/death-by-funk.webp"
     },
     {
       "id": "space-hippy",
@@ -413,7 +429,8 @@
         "2nd Place Nug Run Sugar Solvent",
         "3rd Place Disposable"
       ],
-      "description": "A Cannabis Cup double-winner in the Dutch Touch Genetics archive."
+      "description": "A Cannabis Cup double-winner in the Dutch Touch Genetics archive.",
+      "cardImage": "../assets/img/home/strains/space-hippy.webp"
     }
   ]
 }

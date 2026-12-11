@@ -1,1483 +1,250 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="format-detection" content="telephone=no,address=no">
-
-  <title>Green Labs • Premium cannabis</title>
-  <meta name="description" content="Premium cannabis in Luna Pier — powered by Dutch Touch Genetics. Award-winning genetics. Consistent quality. Easy shopping." />
-  <meta name="theme-color" content="#0B7D5A" />
-
-  <meta property="og:title" content="Green Labs | The Standard of Michigan Cannabis">
-  <meta property="og:description" content="Award-winning Dutch Touch Genetics, premium deli flower, and exclusive daily deals. Visit Green Labs in Luna Pier.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Green Labs | Craft Cannabis in Luna Pier, Michigan</title>
+  <meta name="description" content="Visit Green Labs in Luna Pier, Michigan. Explore fresh Dutch Deli flower, Dutch Touch Genetics, daily deals and online pickup. Open daily 9am–9pm.">
+  <meta name="theme-color" content="#102b21">
+  <link rel="canonical" href="https://greenlabsmi.com/">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="Green Labs | Craft Cannabis in Luna Pier">
+  <meta property="og:description" content="Home of Dutch Touch Genetics and the Dutch Deli. Visit us in Luna Pier, Michigan.">
   <meta property="og:url" content="https://greenlabsmi.com/">
-  <meta property="og:image" content="https://greenlabsmi.com/assets/img/tpromo-terpene.jpg">
-
+  <meta property="og:image" content="https://greenlabsmi.com/assets/img/home/deli.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Green Labs | The Standard of Michigan Cannabis">
-  <meta name="twitter:description" content="Award-winning Dutch Touch Genetics, premium deli flower, and exclusive daily deals.">
-  <meta name="twitter:image" content="https://greenlabsmi.com/assets/img/promo-terpene.jpg">
-
-  <link rel="icon" href="assets/img/favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;900&family=Bebas+Neue&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=342">
-  <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "w5zkqgu1up");
-</script>
+  <link rel="icon" href="/assets/img/favicon.png">
+  <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/green-labs.css">
+  <link rel="stylesheet" href="/assets/css/homepage.css">
+  <script defer src="/assets/js/homepage.js"></script>
+  <script async src="/assets/js/green-labs-analytics.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Green Labs Provisions",
+    "url": "https://greenlabsmi.com/",
+    "telephone": "+1-734-800-0024",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "10701 Madison St",
+      "addressLocality": "Luna Pier",
+      "addressRegion": "MI",
+      "postalCode": "48157",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Su 09:00-21:00",
+    "sameAs": ["https://www.instagram.com/greenlabsmi/", "https://www.facebook.com/greenlabsmi", "https://x.com/GreenLabsMi", "https://www.tiktok.com/@greenlabsmi"]
+  }
+  </script>
 </head>
-
 <body>
-  
-<div id="ageGate" class="age-gate" hidden>
-    <div class="age-gate__box">
-      <img src="assets/img/greenlabs-logo.png" alt="Green Labs" class="age-gate__logo" style="width: 120px; filter: brightness(0) invert(1);" />
-      <h2 class="age-gate__title">Welcome to Green Labs</h2>
-      <p class="age-gate__sub">Are you 21 years of age or older, or a valid Michigan medical patient?</p>
-      <div class="age-gate__actions">
-        <button id="btnAgePass" class="btn btn--primary" style="width: 100%;">Yes, I am</button>
-        <button id="btnAgeFail" class="btn btn--ghost" style="width: 100%;">No, I am not</button>
-      </div>
-      <p class="age-gate__note">By clicking "Yes", you agree to our Terms of Service and Privacy Policy.</p>
+  <a class="gl-skip" href="#main">Skip to content</a>
+  <div class="announcement" data-announcement>
+    <div class="gl-shell announcement__inner">
+      <div data-announcement-content><a href="/deals/" data-destination="deals" data-track="announcement">See today’s Green Labs deals</a></div>
+      <button type="button" class="icon-button" data-dismiss-announcement aria-label="Dismiss announcement" hidden>×</button>
     </div>
   </div>
-  
-  <!-- ===== Top Brand Bar (NOT sticky) ===== -->
-  <header class="topbar">
-    <div class="container topbar__inner">
-      <div class="brandmark">
-        <span class="sprig" aria-hidden="true">✦</span>
-        <div class="brandmark__stack">
-          <div class="brandmark__name">GREEN LABS</div>
-          <div class="brandmark__sub">Premium cannabis • Powered by Dutch Touch Genetics</div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- ===== Sticky Header (stays) ===== -->
-  <header class="sticky">
-    <div class="container sticky__inner">
-      <a class="sticky__logo" href="#home" aria-label="Green Labs home">
-        <img src="assets/img/greenlabs-logo.png" alt="Green Labs logo" />
+  <header class="home-header">
+    <div class="gl-shell home-header__inner">
+      <a class="gl-brand" href="/" aria-label="Green Labs home">
+        <img src="/assets/img/home/green-labs-mark.webp" width="42" height="42" alt="">
+        <span>GREEN LABS<small>LUNA PIER, MICHIGAN</small></span>
       </a>
-
-      <!-- Desktop tabs + Desktop hamburger -->
-      <nav class="tabs" aria-label="Primary navigation">
-        <a class="tab tab--cta" href="https://shop.greenlabsmi.com">Shop Now</a>
-        <a class="tab" href="deals/">Deals</a>
-        <a class="tab" href="visit/">Visit</a>
-        <a class="tab shimmer-text" href="#dtg" data-scroll="#dtg">Keep It Dutch</a>
-
-        <button class="icon icon--menu" data-open-menu aria-label="Open menu" type="button">
-          <span aria-hidden="true">☰</span>
-        </button>
+      <nav class="home-nav" id="home-navigation" aria-label="Primary">
+        <a href="/dutch-deli/" data-destination="deli" data-track="navigation">Dutch Deli</a>
+        <a href="/deals/" data-destination="deals" data-track="navigation">Deals</a>
+        <a href="/loyalty/" data-destination="rewards" data-track="navigation">Rewards</a>
+        <a href="/visit/" data-destination="visit" data-track="navigation">Visit</a>
       </nav>
-
-      <!-- Mobile actions -->
-      <div class="actions">
-        <a class="btn btn--ghost btn--shop" href="https://shop.greenlabsmi.com" aria-label="Shop Now">
-          <span class="glowLabel">Shop Now</span>
-        </a>
-
-        <button class="btn btn--ghost btn--deals" data-open-deals type="button" aria-label="View deals">
-          <span class="glowLabel">DEALS</span>
-        </button>
-
-        <button class="btn btn--ghost btn--kid" data-scroll="#dtg" type="button" aria-label="Keep It Dutch">
-          <span class="kidLabel">KEEP IT DUTCH</span>
-        </button>
-
-        <button class="icon icon--menu" data-open-menu aria-label="Open menu" type="button">
-          <span aria-hidden="true">☰</span>
-        </button>
-      </div> </div> 
-
-
-    
-
-
-    <!-- ===== PROMOTION BANNER SHELL ===== -->
-    <!-- Text is supplied dynamically by assets/js/promotions.js -->
-    <div class="deli-banner" aria-label="Green Labs promotions">
-      <div class="deli-banner__track">
-        <div class="deli-banner__content">
-          <span data-promo-banner-part="headline"></span>
-          <span class="deli-banner__divider">•</span>
-          <span data-promo-banner-part="products"></span>
-          <span class="deli-banner__divider">•</span>
-          <span class="deli-banner__price" data-promo-banner-part="offer"></span>
-
-          <span class="deli-banner__divider" aria-hidden="true">•</span>
-
-          <span data-promo-banner-part="headline" aria-hidden="true"></span>
-          <span class="deli-banner__divider" aria-hidden="true">•</span>
-          <span data-promo-banner-part="products" aria-hidden="true"></span>
-          <span class="deli-banner__divider" aria-hidden="true">•</span>
-          <span class="deli-banner__price" data-promo-banner-part="offer" aria-hidden="true"></span>
-        </div>
-      </div>
+      <a class="gl-button gl-button--gold header-shop" href="https://shop.greenlabsmi.com" data-destination="shop" data-track="shop">Shop online <span aria-hidden="true">→</span></a>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="home-navigation" hidden>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
-
-    <style>
-      .deli-banner {
-        width: 100%;
-        background: #050505;
-        border-top: 1px solid #333;
-        border-bottom: 1px solid #333;
-        overflow: hidden;
-        padding: 12px 0;
-        white-space: nowrap;
-      }
-
-      .deli-banner__track {
-        display: inline-block;
-        animation: marquee 25s linear infinite;
-      }
-
-      .deli-banner__content {
-        display: inline-block;
-        font-family: 'Inter', sans-serif;
-        font-weight: 700;
-        font-size: 14px;
-        letter-spacing: 2px;
-        color: #fff;
-        text-transform: uppercase;
-      }
-
-      .deli-banner__price { color: #d6a441; }
-      .deli-banner__divider { margin: 0 20px; color: #333; }
-
-      @keyframes marquee {
-        0% { transform: translate(0, 0); }
-        100% { transform: translate(-50%, 0); }
-      }
-    </style>
-
-    <!-- Status strip -->
-    <a href="https://www.google.com/maps/dir/?api=1&destination=10701+Madison+St,+Luna+Pier,+MI+48157" target="_blank" rel="noopener" class="status-strip" id="statusStrip" aria-label="Get directions to Green Labs">
-    <div class="container status-strip__inner">
-      <span class="dot" id="statusDot" aria-hidden="true"></span>
-      <span class="status-text" id="statusText">Open daily 9am–9pm</span>
-      <span class="status-sep" aria-hidden="true">•</span>
-      <span class="status-addr" id="statusAddr" style="text-decoration: underline; text-underline-offset: 3px;">10701 Madison St, Luna Pier</span>
-    </div>
-  </a>
   </header>
 
-  <!-- Drawer overlay -->
-  <div id="menuOverlay" class="overlay" hidden></div>
+  <main id="main" tabindex="-1">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="gl-shell hero-layout">
+        <div class="hero-copy">
+          <p class="gl-eyebrow">Independent Michigan cannabis</p>
+          <h1 id="home-title">Local roots.<br><em>Dutch touch.</em></h1>
+          <p>Home of Dutch Touch Genetics and the Dutch Deli. Explore fresh, weighed-to-order flower and a curated lineup of Michigan brands in Luna Pier.</p>
+          <div class="gl-actions">
+            <a class="gl-button gl-button--gold" href="https://shop.greenlabsmi.com" data-destination="shop" data-track="shop">Shop the menu <span aria-hidden="true">→</span></a>
+            <a class="gl-button gl-button--outline" href="/deals/#live-deals" data-track="navigation">View deals</a>
+          </div>
+        </div>
+        <div class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="Featured artwork">
+          <a class="hero-art" href="/dutch-deli/" data-destination="deli" data-track="campaign">
+            <picture>
+              <source media="(max-width: 700px)" srcset="/assets/img/home/deli-small.webp">
+              <img src="/assets/img/home/deli.webp" width="1120" height="747" alt="Dutch Deli artwork showing the flower counter and illuminated Dutch Touch lion." fetchpriority="high">
+            </picture>
+          </a>
+          <div class="hero-controls" data-hero-controls hidden>
+            <span data-slide-count aria-live="off"></span>
+            <button class="icon-button" type="button" data-hero-prev aria-label="Previous slide">←</button>
+            <button class="icon-button" type="button" data-hero-toggle>Pause</button>
+            <button class="icon-button" type="button" data-hero-next aria-label="Next slide">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Drawer -->
-  <aside id="navDrawer" class="drawer" role="dialog" aria-modal="false" hidden>
-    <div class="drawer__head">
-      <img src="assets/img/greenlabs-logo.png" alt="Green Labs" class="drawer__logo" />
-      <button class="icon icon--close" data-close-menu type="button" aria-label="Close menu">×</button>
-    </div>
-
-<nav class="drawer__nav" aria-label="Site">
-  <a class="drawer__link" href="https://shop.greenlabsmi.com">Shop Now</a>
-  <a class="drawer__link" href="deals/">Today’s Deals</a>
-      <a class="drawer__link" href="loyalty/">Loyalty & Rewards</a>
-      <a class="drawer__link" href="dutch-deli/">The Dutch Deli</a>
-      <button class="drawer__link" data-scroll="#learn-before-you-buy" type="button">Learn</button>
-      <a class="drawer__link" href="visit/">Visit / Contact</a>
-      <a class="drawer__link" href="about/">About Us</a>
-      <button class="drawer__link" data-scroll="#dtg" type="button">Keep It Dutch</button>
-      <button class="drawer__link" data-scroll="#strain-library" type="button">Strain Library</button>
+    <nav class="quick-nav" aria-label="Explore Green Labs">
+      <div class="gl-shell quick-nav__grid">
+        <a href="#deli" data-section-link="deli" data-track="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zm1-5h12v5H6zm3 10h6m-6 4h6"/></svg>Dutch Deli</a>
+        <a href="#dtg" data-section-link="dtg" data-track="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c11 2 16-5 16-16C9 4 2 9 4 20Zm0 0 11-11"/></svg>Dutch Touch Genetics</a>
+        <a href="/loyalty/" data-destination="rewards" data-track="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18v4H3zm2 4v8h14v-8M12 9v12m0-12C5 9 5 3 8 3c2 0 4 4 4 6Zm0 0c7 0 7-6 4-6-2 0-4 4-4 6Z"/></svg>Rewards</a>
+        <a href="#events" data-section-link="events" data-track="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zm0 4h16M8 3v5m8-5v5m-7 7h6"/></svg>Events</a>
+        <a href="#visit" data-section-link="visit" data-track="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg>Visit Green Labs</a>
+      </div>
     </nav>
-    <div class="drawer__footer">
-      <div class="drawer__meta">
-        <div><strong>Open daily</strong> 9am–9pm</div>
-        <div><a class="link" href="tel:+17348000024">(734) 800-0024</a></div>
-        <div class="drawer__addr">
-          <a href="https://www.google.com/maps/dir/?api=1&destination=10701+Madison+St,+Luna+Pier,+MI+48157" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline; text-underline-offset:2px;">10701 Madison St, Luna Pier, MI</a>
+
+    <section id="events" class="events" aria-labelledby="events-title">
+      <div class="gl-shell event-layout">
+        <div>
+          <p class="gl-eyebrow">In Luna Pier</p>
+          <h2 id="events-title">What’s happening</h2>
+        </div>
+        <div data-featured class="featured">
+          <article class="feature">
+            <h3>Today at Green Labs</h3>
+            <p>Check the current deals board before your next visit.</p>
+            <a class="gl-text-link" href="/deals/" data-destination="deals">See today’s deals <span aria-hidden="true">→</span></a>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="drawer__social">
-          <a class="soc" href="https://www.instagram.com/greenlabsmi/" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          </a>
-          <a class="soc" href="https://www.facebook.com/greenlabsmi" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-          </a>
-          <a class="soc" href="https://x.com/GreenLabsMi" target="_blank" rel="noopener" aria-label="X">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
-          </a>
-          <a class="soc" href="https://www.tiktok.com/@greenlabsmi" target="_blank" rel="noopener" aria-label="TikTok">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
-          </a>
+    <section id="deli" class="deli" aria-labelledby="deli-title">
+      <div class="gl-shell">
+        <div class="section-head">
+          <div>
+            <p class="gl-eyebrow">Weighed fresh to order</p>
+            <h2 id="deli-title">The Dutch Deli</h2>
+            <p>Explore the strains, meet the growers and find out what’s on the Deli board.</p>
+          </div>
+          <a class="gl-button gl-button--outline" href="/dutch-deli/" data-destination="deli" data-track="education">Explore the Deli <span aria-hidden="true">→</span></a>
         </div>
-    </div>
-  </aside>
-
-  <main id="home">
-
-    <!-- =====================================================
-      HERO (Brand-first, no carousel)
-      Replace hero image by dropping an image at:
-      assets/img/hero.jpg  (recommended: deli jar / weighed flower / warm light)
-    ====================================================== -->
-<section class="hero section section--hero">
-
-  <div class="hero-atmosphere" aria-hidden="true">
-    <span class="sun-glow"></span>
-    <span class="lake-glow"></span>
-    <span class="lake-shimmer lake-shimmer--one"></span>
-    <span class="lake-shimmer lake-shimmer--two"></span>
-    <span class="hero-dust"></span>
-  </div>
-
-  <div class="container">
-    <div class="hero__grid reveal">
-
-      <div class="hero__copy">
-        <div class="hero__badge">
-          <span class="hero__badge-text">CRAFT CANNABIS & CURATED BRANDS</span>
+        <div class="deli-controls" data-deli-controls hidden>
+          <small data-deli-updated></small>
+          <div>
+            <button class="icon-button" type="button" data-deli-prev aria-controls="deli-strains" aria-label="Scroll to previous strains">←</button>
+            <button class="icon-button" type="button" data-deli-next aria-controls="deli-strains" aria-label="Scroll to next strains">→</button>
+          </div>
         </div>
-
-        <h1 class="hero__title">
-          <span class="title-small">The</span> Standard <span class="title-small">of</span> Michigan Cannabis.
-        </h1>
-
-        <a href="#strain-mr-clean" data-scroll="#strain-mr-clean" class="badge--award" style="text-decoration: none; cursor: pointer;">
-          <span class="award-icon" aria-hidden="true">🏆</span> 1st Place High Times Cannabis Cup Winner — Mr. Clean
-        </a>
-
-        <p class="hero__sub">
-          Home to our award-winning Dutch Touch Genetics, plus a hand-picked menu of the state's most trusted brands. Fresh deli flower, daily deals, and expert guidance for every type of shopper.
-        </p>
-
-        <p id="anniversaryTeaser" hidden><strong>Green Labs turns 5</strong> · Celebrate with us November 13–15.</p>
-
-        <div class="hero__cta" style="display: flex; gap: 10px; flex-wrap: wrap;">
-          <a class="btn btn--primary hero__btn" href="https://shop.greenlabsmi.com">Shop Now</a>
-          <button class="btn btn--deli hero__btn" data-scroll="#deli" type="button">Explore Deli</button>
-          <button class="btn btn--ghost hero__btn" data-open-deals type="button">Today's Deals</button>
+        <ul id="deli-strains" class="deli-track" aria-label="Dutch Deli strains" hidden></ul>
+        <div id="learn-before-you-buy" class="education-links">
+          <a class="gl-text-link" href="/learn/" data-track="education">Cannabis education <span aria-hidden="true">→</span></a>
+          <a class="gl-text-link" href="/assets/img/terpene-guide.pdf" data-track="education">Terpene guide (PDF) <span aria-hidden="true">→</span></a>
         </div>
       </div>
-
-    <div class="hero__media" style="position: relative;">
-      <a
-        id="promoHeroLink"
-        href="#deli"
-        class="hero__media--link"
-        aria-label="Glacier $20 eighths at the Dutch Deli. Featured strains include Blueberry Muffin, Super Boof, and Maui Wowie 2.0."
-      >
-        <div
-          id="promoHeroImage"
-          class="hero__img"
-          style="
-            background-image: url('assets/img/glacier-eighths.webp');
-            background-position: center;
-            background-size: contain;
-            background-repeat: no-repeat;
-          "
-          role="img"
-          aria-label="Glacier $20 eighths at the Dutch Deli. Featured strains include Blueberry Muffin, Super Boof, and Maui Wowie 2.0."
-        ></div>
-      </a>
-      <div id="promoHeroControls" role="group" aria-label="Homepage slide controls" hidden style="position:absolute;right:14px;bottom:14px;z-index:2;display:flex;align-items:center;gap:7px;">
-        <button type="button" data-direction="-1" aria-label="Previous slide" style="width:28px;height:28px;padding:0;border:1px solid rgba(255,255,255,.36);border-radius:50%;background:rgba(7,15,24,.48);color:#fff;font:700 20px/1 Inter,system-ui,sans-serif;backdrop-filter:blur(5px);">‹</button>
-        <button type="button" id="promoHeroToggle" aria-label="Pause slideshow" style="width:25px;height:25px;padding:0;border:1px solid rgba(255,255,255,.32);border-radius:50%;background:rgba(7,15,24,.42);color:#fff;font:700 10px/1 Inter,system-ui,sans-serif;backdrop-filter:blur(5px);">Ⅱ</button>
-        <button type="button" data-direction="1" aria-label="Next slide" style="width:28px;height:28px;padding:0;border:1px solid rgba(255,255,255,.36);border-radius:50%;background:rgba(7,15,24,.48);color:#fff;font:700 20px/1 Inter,system-ui,sans-serif;backdrop-filter:blur(5px);">›</button>
-      </div>
-    </div>
-
-    </div>
-  </div>
-</section>
-
-    
-        <!-- ===== PILLAR CARDS (CLICKABLE NAV) ===== -->
-<div class="pillars reveal">
-
-  <a href="#learn-before-you-buy" class="pillar pillar--edu">
-    <div class="pillar__icon" aria-hidden="true">🧪</div>
-    <div class="pillar__content">
-  <h3>Education First</h3>
-  <p>Expert advice, zero pressure. We help you navigate terpenes to find your perfect effect.</p>
-</div>
-    <div class="pillar__arrow">→</div>
-  </a>
-
- <a href="dutch-deli/" class="pillar pillar--deli">
-          <div class="pillar__icon" aria-hidden="true">
-             <img src="/assets/img/Dutch_Touch_Lion_Logo.png" alt="DTG Lion" class="deli-hero-img" />
-          </div>
-          <div class="pillar__content">
-            <h3>The Dutch Deli</h3>
-            <p>See the quality. Smell the freshness. Weighed fresh to order.</p>
-          </div>
-          <div class="pillar__arrow">→</div>
-        </a>
-
-  <a href="#dtg" class="pillar pillar--dtg">
-    <div class="pillar__icon" aria-hidden="true">🏆</div>
-    <div class="pillar__content">
-      <h3>DTG Standard</h3>
-      <p>Award-winning genetics and consistency you can trust.</p>
-    </div>
-    <div class="pillar__arrow">→</div>
-  </a>
-
-</div>
-    
-
-<!-- ===== DEALS (Upgraded searchable dropdown) ===== -->
-<section class="section section--light">
-  <div id="deals" class="container reveal">
-
-    <div id="deliBoardMount"></div>
-
-    <details class="drDrop" id="dealsDrop" open>
-      <summary class="drDrop__summary">
-        <span class="drDrop__title">TODAY’S DEALS</span>
-        <span class="drDrop__chev" aria-hidden="true">▾</span>
-      </summary>
-
-      <div class="drDrop__body">
-            <div class="drTools">
-              <div class="drSearchWrap">
-                <input id="dealSearch" class="drSearch" type="search" placeholder="Search deals, categories, ounce, deli, carts..." aria-label="Search deals" />
-              </div>
-              <div class="drJumpContainer">
-                <button class="drArrowBtn drArrowBtn--left" id="jumpArrowLeft">❮</button>
-                <div class="drJumpWrap" id="dealJumpWrap"></div>
-                <button class="drArrowBtn drArrowBtn--right" id="jumpArrowRight">❯</button>
-              </div>
-            </div> <div class="drSearchMeta" id="dealSearchMeta" hidden></div>
-
-            <div id="dealList" class="drDeals"></div>
-
-            <button class="drBackTop" id="drBackTop" type="button"> Back to top ↑ </button>
-          </div>
-    </details>
-    
-    <a class="drShopBtn" href="https://shop.greenlabsmi.com" style="margin-top: 24px;">Shop Now</a>
-    
-  </div>
-</section>
-
-
-<style>
-.deli-modal__availability{display:block;margin:14px 0 18px;padding:12px 16px;border:1px solid rgba(214,163,74,.65);border-radius:12px;background:rgba(214,163,74,.1);color:#f3c969;font-size:13px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;text-align:center}
-.deli-modal__availability[hidden]{display:none}
-</style>
-
-    <!-- ===== DELI ===== -->
-<div class="gl-strains-section" style="padding-top: 20px;">
-  <div class="container">
-    <div id="deli" class="fancy-header reveal">
-      <div class="dtgbadge" style="background: rgba(214, 163, 74, 0.15); color: #D6A34A; border-color: rgba(214, 163, 74, 0.3);">
-        POWERED BY DUTCH TOUCH GENETICS
-      </div>
-      <h2 class="fancy-title" style="color: #fff; text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);">The Dutch Deli</h2>
-      <p style="color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 10px; font-size: 15px;">Fresh from the grow. Weighed right in front of you.</p>
-    </div>
-
-   <div
-  class="filters reveal"
-  style="display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap;"
->
-  <button class="deli-filter is-active" data-filter="all" type="button">
-    All Strains
-  </button>
-
-  <button class="deli-filter" data-filter="mega" type="button">
-    Mega Deals 💥
-  </button>
-
-  <button class="deli-filter" data-filter="sativa" type="button">
-    Sativa
-  </button>
-
-  <button class="deli-filter" data-filter="hybrid" type="button">
-    Hybrid
-  </button>
-
-  <button class="deli-filter" data-filter="indica" type="button">
-    Indica
-  </button>
-
-  <button class="deli-filter" data-filter="curated" type="button">
-    Curated Brands
-  </button>
-</div>
-
-    <div class="deli-carousel-wrap reveal">
-
-      <button
-  class="deli-arrow deli-arrow--left"
-  id="deliArrowLeft"
-  type="button"
-  aria-label="Scroll strains left"
->
-  ❮
-</button>
-      
-      <div id="deliCarousel" class="strain-grid deli-carousel">
-        <!-- Fresh DTG flower arrivals: featured first in the deli carousel -->
-        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Lemon Wookie, available now" onclick="openDeliModal('lemon-wookie')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lemon-wookie')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('assets/img/strains/lemon-wookie-bud.jpg'); background-size:cover;"></div>
-            <div class="deli-card__back" style="background-image:url('assets/img/strains/lemon-wookie-deli-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
-          </div>
-          <div class="deli-card__label"><h3>Lemon Wookie</h3><p class="deli-card__genetics">Premium Tier • 26.24% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Sky Lotus, available now" onclick="openDeliModal('sky-lotus')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('sky-lotus')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/sky-lotus-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/sky-lotus-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
-          </div>
-          <div class="deli-card__label"><h3>Sky Lotus</h3><p class="deli-card__genetics">Premium Tier • 26.30% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Hash D #16, available now" onclick="openDeliModal('hash-d')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('hash-d')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/hash-d-bud.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/hash-d-16-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
-          </div>
-          <div class="deli-card__label"><h3>Hash D #16</h3><p class="deli-card__genetics">Core Tier • 26.50% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Angelica, available now" onclick="openDeliModal('angelica')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('angelica')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/angelica.png');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/angelica-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
-          </div>
-          <div class="deli-card__label"><h3>Angelica</h3><p class="deli-card__genetics">Core Tier • 25.74% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Afghani #3, available now" onclick="openDeliModal('afghani-2')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('afghani-2')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/afghani-2-bud.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/afghani-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
-          </div>
-          <div class="deli-card__label"><h3>Afghani #3</h3><p class="deli-card__genetics">Core Tier • 26.43% THC</p></div>
-        </div>
-
-        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Grape Pie, available now" onclick="openDeliModal('grape-pie')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('grape-pie')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/grape-pie-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/grape-pie-art.jpg');"></div>
-            
-          </div>
-          <div class="deli-card__label"><h3>Grape Pie</h3><p class="deli-card__genetics">Core Tier • 26.89% THC</p></div>
-        </div>
-        
-        
-        
-
-        <!-- Fresh DTG flower arrivals — now in stock -->
-
-
-        
-
-        <div class="deli-card-wrapper is-new" data-category="sativa" onclick="openDeliModal('banana-split')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/banana-split-bud.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/banana-split-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Banana Split</h3>
-            <p class="deli-card__genetics">Sativa • 25.33% THC</p>
-          </div>
-        </div>
-
-        <div class="deli-card-wrapper is-new" data-category="hybrid" onclick="openDeliModal('sour-chem-banger')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/sour-chem-banger-bud.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/sour-chem-banger-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Sour Chem Banger</h3>
-            <p class="deli-card__genetics">Hybrid • 25.6% THC</p>
-          </div>
-        </div>
-
-
-        <div class="deli-card-wrapper is-new" data-category="indica" onclick="openDeliModal('mule-fuel')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/mule-fuel-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/mule-fuel-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Mule Fuel</h3>
-            <p class="deli-card__genetics">Indica • 25.30% THC</p>
-          </div>
-        </div>
-
-
-        <div class="deli-card-wrapper is-new" data-category="hybrid" onclick="openDeliModal('space-hippy-bubblehash')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bubblehash-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bubblehash-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Space Hippy</h3>
-            <p class="deli-card__genetics">Bubble Hash Infused • 28.72% THC</p>
-          </div>
-        </div>
-
-
-
-
-
-
-
-
-        <div class="deli-card-wrapper is-new" data-category="indica" onclick="openDeliModal('white-lightning')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/white-lightning-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/white-lightning-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>White Lightning</h3>
-            <p class="deli-card__genetics">Indica Dominant • 25.88% THC</p>
-          </div>
-        </div>
-
-        <div class="deli-card-wrapper is-new" data-category="indica" onclick="openDeliModal('palpatine')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/palpatine-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/palpatine-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Palpatine</h3>
-            <p class="deli-card__genetics">Indica Dominant • 25.63% THC</p>
-          </div>
-        </div>
-
-        
-
-        <!-- Illudium removed from current deli availability: sold out. -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-           </div>
-    </div>
-
-    
-
-        <!-- ===== CURATED BRANDS ===== -->
-
-        
-        <!-- Glacier: one carousel card opens the strain artwork + THC module -->
-        <div class="deli-card-wrapper curated-brand-card" data-category="curated" aria-label="Glacier deli flower">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background:linear-gradient(145deg,#dceefa,#a4cdeb);border:1px solid rgba(105,174,231,.45);display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;text-align:center;">
-              <div style="color:#164168;font-family:Georgia,serif;font-size:clamp(26px,3vw,40px);font-weight:900;letter-spacing:.07em;">GLACIER</div>
-            </div>
-            <div class="deli-card__back" style="background:linear-gradient(145deg,#dceefa,#a4cdeb);"></div>
-          </div>
-          <div class="deli-card__label"><h3 data-curated-brand="glacier">Glacier</h3><p class="deli-card__genetics">Deli Flower • Tap to Explore</p></div>
-        </div>
-
-        <!-- LightSky Farms: one carousel card opens the strain artwork + THC module -->
-        
-
-      <button
-  class="deli-arrow deli-arrow--right"
-  id="deliArrowRight"
-  type="button"
-  aria-label="Scroll strains right"
->
-  ❯
-</button>
-    
-    <div class="deli-footer reveal">
-      <a class="btn btn--gold" href="https://shop.greenlabsmi.com">Order for Pickup</a>
-      <p class="deli-note">*Strains rotate daily. All Deli pricing is shown Pre-Tax.</p>
-    </div>
-  </div>
-</div>
-
-<div id="deliModal" class="deli-modal" aria-hidden="true">
-  <div
-    class="deli-modal__overlay"
-    onclick="closeDeliModal()"
-    aria-hidden="true"
-  ></div>
-
-  <div
-    class="deli-modal__content"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="deliModalName"
-  >
-    <button
-      class="deli-modal__close"
-      type="button"
-      onclick="closeDeliModal()"
-      aria-label="Close strain details"
-    >
-      ×
-    </button>
-
-  <div
-  class="deli-modal__image"
-  id="deliModalImageToggle"
-  role="button"
-  tabindex="0"
-  aria-label="Switch between bud image and label artwork"
-  onclick="event.preventDefault(); event.stopPropagation(); flipDeliModalImage();"
->
-      <img id="deliModalImage" src="" alt="">
-
-      <div class="deli-modal__image-hint" id="deliModalImageHint">
-        Tap for Label Art 🔄
-      </div>
-    </div>
-
-    <div class="deli-modal__info">
-      <p class="deli-modal__brand">Grown by Dutch Touch Genetics</p>
-
-      <div
-        id="deliModalTier"
-        class="deli-modal__tier"
-      ></div>
-
-      <h2 id="deliModalName"></h2>
-
-      <p
-        id="deliModalType"
-        class="deli-modal__type"
-      ></p>
-      <p id="deliModalAvailability" class="deli-modal__availability" hidden></p>
-
-      <div class="deli-modal__section">
-        <h4>Seed Source</h4>
-        <p id="deliModalSeedSource"></p>
-      </div>
-
-      <div class="deli-modal__section">
-        <h4>Lineage</h4>
-        <p id="deliModalGenetics"></p>
-      </div>
-      <div class="deli-modal__section" id="deliModalTerpenesSection" hidden>
-        <h4>Top Terpenes</h4>
-        <p id="deliModalTerpenes"></p>
-      </div>
-
-
-
-      <div class="deli-modal__section">
-        <h4>About</h4>
-        <p id="deliModalAbout"></p>
-      </div>
-
-      <div class="deli-modal__pricing-section">
-        <h4 id="deliModalPricingTitle">Deli Pricing</h4>
-
-        <div
-          id="deliModalPricing"
-          class="deli-modal__pricing"
-        ></div>
-      </div>
-
-      <a
-        class="deli-modal__shop"
-        href="https://shop.greenlabsmi.com"
-      >
-        Shop Now
-      </a>
-    </div>
-  </div>
-</div>
-
-<section class="buyGuide">
-  <div id="learn-before-you-buy" class="buyGuide__inner" style="padding-bottom: 80px;">
-    
-    <div class="buyGuide__intro" style="padding: 0 20px;">
-      <p class="buyGuide__eyebrow">Green Labs Guide</p>
-      <h2 class="buyGuide__title">Not sure what to buy? Start here.</h2>
-      <p class="buyGuide__sub">
-        You don't need to know every strain, terpene, or product type to shop well.
-        A few simple ideas can make your experience way better — and help you avoid buying the wrong thing.
-      </p>
-    </div>
-
-    <div class="buyGuide__cards">
-      
-      <article class="guideCard" data-guide-card>
-        <div class="guideCard__shell">
-          <div class="guideCard__main">
-            <div class="guideCard__copy">
-              <p class="guideCard__eyebrow">Terpene Basics</p>
-              <h3 class="guideCard__title">What are terpenes?</h3>
-              <p class="guideCard__lead">
-                If you've ever had one strain feel incredible and another feel completely off,
-                terpenes are usually a big part of the reason why. They shape aroma, flavor,
-                and often the kind of experience you actually have.
-              </p>
-            </div>
-
-            <div class="guideCard__media">
-              <div class="guideCard__imageWrap">
-                <img src="assets/img/education-terpenes-colt.jpg" alt="Terpene education graphic" class="guideCard__image" loading="lazy" />
-              </div>
-            </div>
-          </div>
-
-          <div class="guideCard__expand">
-            <div class="guideCard__expandInner">
-              <p>
-                Terpenes are the natural aromatic compounds found in cannabis and many other plants.
-                They're responsible for the smell and flavor of a strain, but they also help influence
-                how that product tends to feel.
-              </p>
-
-              <p>
-                That is why two products with similar THC percentages can still create very different experiences.
-                One may feel bright and social, while another may feel heavier, calmer, or more body-forward.
-              </p>
-
-              <p>
-                At Green Labs, many of our flower options — especially <strong>Dutch Touch Genetics</strong> —
-                are terpene tested, which helps us guide people toward the kind of experience they're actually looking for.
-              </p>
-
-              <div style="position: relative;">
-                <div class="guideChips" aria-label="Common terpenes">
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Myrcene" data-desc="The most abundant terpene in modern cannabis, and is often the “dominant” terpene for many strains. Mostly associated with heavy sedative effects, however, when paired with energetic or euphoric terpenes it can help add to the stimulating profile." style="background: rgba(230, 122, 0, 0.1); border-color: rgba(230, 122, 0, 0.3); color: #B25A00; cursor: pointer;">Myrcene · relaxing</button>
-                  
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Limonene" data-desc="Often directly associated with the smell of lemons, limonene offers a bright and energetic experience that often helps combat depression and anxiety. When paired with “Indica” associated terpenes, it will often offer a giggly or upbeat feel to an otherwise sedative strain (see Clusterfunk or Death Star)" style="background: rgba(214, 163, 74, 0.15); border-color: rgba(214, 163, 74, 0.4); color: #8A5B10; cursor: pointer;">Limonene · bright</button>
-                  
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Pinene" data-desc="Commonly found in pine trees, this terpene is associated with an invigorated energy, pinene boasts anti-inflammatory, anti-biotic, and bronchodilating effects. As a bronchodilator, pinene helps to increase blood flow, open airways, and relax lung muscles" style="background: rgba(11, 125, 90, 0.1); border-color: rgba(11, 125, 90, 0.3); color: #0B7D5A; cursor: pointer;">Pinene · clear</button>
-                  
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Caryophyllene" data-desc="Championed for its anti-inflammatory effects due to its ability to bond to the CB2 cannabinoid receptor, this terpene makes for one of the most effective for pain relief. Caryophyllene is typically associated with the “couch lock” effect of indicas, especially when paired with high amounts of myrcene" style="background: rgba(138, 91, 226, 0.1); border-color: rgba(138, 91, 226, 0.3); color: #5a2e98; cursor: pointer;">Caryophyllene · grounding</button>
-                  
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Linalool" data-desc="Often associated with lavender due to its high concentration in the plant, linalool is commonly talked about for its use in reducing anxiety and depression, as well as reducing the bodies response to physical stress. It also believed to help reduce the strength of pain signals and responses in the body" style="background: rgba(74, 144, 226, 0.1); border-color: rgba(74, 144, 226, 0.3); color: #2e629b; cursor: pointer;">Linalool · calming</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Humulene" data-desc="Known most widely for its hops smell and appetite suppressing properties, humulene is uniquely effective because it possesses anti-inflammatory and allergy relieving effects, while not being sedative or sleepy. It also has promising cancer fighting properties when paired with other specific cannabinoids & terpenes." style="background: rgba(124, 141, 76, 0.1); border-color: rgba(124, 141, 76, 0.3); color: #7c8d4c; cursor: pointer;">Humulene · relieving</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Terpinolene" data-desc="Characterized by a complex, fresh aroma of pine, flowers, and citrus. Terpinolene is a multifaceted terpene that often provides an uplifting and energetic experience, making it popular in daytime strains. It also boasts antibacterial, antioxidant, and potential cancer-fighting properties." style="background: rgba(211, 107, 118, 0.1); border-color: rgba(211, 107, 118, 0.3); color: #d36b76; cursor: pointer;">Terpinolene · uplifting</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Valencene" data-desc="Boasting anti-inflammatory, anti-allergy/adjuvant (or immune boosting) effects, Valencene promises an alert, bubbly experience. It is similar to limonene in its effects, however, valencene is categorized specifically by a deeply orange, citrus zest. Valencene is also a more rare form of terpene, a sesquiterpene, priding itself also with its neuroprotective qualities." style="background: rgba(226, 122, 29, 0.1); border-color: rgba(226, 122, 29, 0.3); color: #e27a1d; cursor: pointer;">Valencene · bubbly</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Ocimene" data-desc="Found abundantly throughout the plant kingdom, named after Greek Basil, ocimene is often used in cosmetics, specifically skin care products. This terpene offers anti-inflammatory, decongestive effects, and acts as a stimulant. Ocimene seems to perform best when paired with myrcene and pinene." style="background: rgba(94, 163, 101, 0.1); border-color: rgba(94, 163, 101, 0.3); color: #5ea365; cursor: pointer;">Ocimene · decongestive</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Nerolidol" data-desc="Studies show that it may be effective at treating systemic kinds of inflammation, lending specific interest to those with chronic conditions like asthma, arthritis, and fibromyalgia. Nerolidol is often found in cleaning supplies and cosmetics used for its pleasant floral and sometimes citrusy scent, but is highly effective when used for sleep-aid and hinders cell-mutation." style="background: rgba(175, 126, 188, 0.1); border-color: rgba(175, 126, 188, 0.3); color: #af7ebc; cursor: pointer;">Nerolidol · soothing</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Guaiol" data-desc="Helping to reduce the body's response to chronic inflammatory pain like Nerolidol, guaiol exhibits a similar smell profile and use outside of cannabis. In traditional holistic medicine it has been used to lower blood pressure and treat sore throat, and offers additional anti-bacterial, and cancer fighting properties." style="background: rgba(85, 137, 166, 0.1); border-color: rgba(85, 137, 166, 0.3); color: #5589a6; cursor: pointer;">Guaiol · healing</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Bisabolol" data-desc="Bisabolol is a recurring component in Chamomile, which is an herb often used in skincare products for its anti-inflammatory and moisturizing effects on the skin. While it does offer a sweet floral scent, bisabolol is of more particular interest to those with chronic pain, in particular neuropathic pain. This terpene helps to block the body's pain signals and subsequently assists with gut health." style="background: rgba(209, 174, 69, 0.1); border-color: rgba(209, 174, 69, 0.3); color: #d1ae45; cursor: pointer;">Bisabolol · pain-blocking</button>
-
-                  <button class="guideChip" onclick="openTerp(this)" data-title="Cymene" data-desc="Found in cumin and thyme, cymene offers a warm, woody, and slightly citrusy aroma. It is widely recognized for its strong antibacterial and antimicrobial properties. Emerging research suggests it also acts as a powerful anti-inflammatory and pain-reliever, while protecting the brain from oxidative stress." style="background: rgba(162, 145, 80, 0.1); border-color: rgba(162, 145, 80, 0.3); color: #a29150; cursor: pointer;">Cymene · antimicrobial</button>
-                </div>
-              </div>
-
-              <div style="margin-top: 20px; padding-top: 18px; border-top: 1px solid rgba(0,0,0,0.1); display: flex; gap: 10px; flex-wrap: wrap;">
-                <p style="width: 100%; margin: 0 0 8px; font-size: 13px; font-weight: 800; color: rgba(17,17,17,.6);">Save these guides to your phone:</p>
-                <a href="assets/img/terpene-guide.pdf" download class="btn btn--ghost" style="font-size: 13px; color: #0B7D5A; border-color: rgba(11,125,90,0.3); background: rgba(11,125,90,0.05);">↓ Terpene Guide</a>
-                <a href="assets/img/green-labs-flyer.pdf" download class="btn btn--ghost" style="font-size: 13px; color: #0B7D5A; border-color: rgba(11,125,90,0.3); background: rgba(11,125,90,0.05);">↓ Green Labs Flyer</a>
-              </div>
-            </div>
-          </div>
-
-          <button class="guideCard__toggle" type="button" aria-expanded="false" style="margin: 30px auto; display: flex;">
-            <span class="guideCard__toggleText">Read the full answer</span>
-            <span class="guideCard__toggleIcon" aria-hidden="true">+</span>
-          </button>
-        </div>
-      </article>
-
-      <article class="guideCard" data-guide-card>
-        <div class="guideCard__shell">
-          <div class="guideCard__main">
-            <div class="guideCard__copy">
-              <p class="guideCard__eyebrow">Tolerance + Timing</p>
-              <h3 class="guideCard__title">What is my dose?</h3>
-              <p class="guideCard__lead">
-                There is no perfect number that works for everyone. Tolerance, mood, environment,
-                food, and body chemistry all matter — which is why starting small is always the smartest move.
-              </p>
-            </div>
-
-            <div class="guideCard__media">
-              <div class="guideCard__imageWrap">
-                <img src="assets/img/education-dose.jpg" alt="Cannabis dose and timing education graphic" class="guideCard__image" loading="lazy" />
-              </div>
-            </div>
-          </div>
-
-          <div class="guideCard__expand">
-            <div class="guideCard__expandInner">
-              <p>
-                The honest answer is: <strong>everyone is different.</strong> Your ideal dose depends on tolerance,
-                set and setting, what you have eaten, and how your body personally responds.
-              </p>
-
-              <p class="guidePull">
-                Start small. You can always take more. You can never take less.
-              </p>
-
-              <div class="guideInfoGrid">
-                <div class="guideInfo">
-                  <p class="guideInfo__label">Edible timing</p>
-                  <p class="guideInfo__text">Most edibles take 30–90 minutes to begin, peak around 2–3 hours, and can last 4–8 hours.</p>
-                </div>
-
-                <div class="guideInfo">
-                  <p class="guideInfo__label">Food matters</p>
-                  <p class="guideInfo__text">Taking cannabis on a full stomach can often create a smoother and more predictable experience.</p>
-                </div>
-
-                <div class="guideInfo">
-                  <p class="guideInfo__label">THC vs CBD</p>
-                  <p class="guideInfo__text">THC is the main intoxicating cannabinoid. CBD can help some people feel more balanced and less overwhelmed.</p>
-                </div>
-
-                <div class="guideInfo">
-                  <p class="guideInfo__label">Best rule</p>
-                  <p class="guideInfo__text">Wait before taking more. Impatience is one of the biggest reasons people overdo it.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <button class="guideCard__toggle" type="button" aria-expanded="false" style="margin: 30px auto; display: flex;">
-            <span class="guideCard__toggleText">Read the full answer</span>
-            <span class="guideCard__toggleIcon" aria-hidden="true">+</span>
-          </button>
-        </div>
-      </article>
-
-      <article class="guideCard" data-guide-card>
-        <div class="guideCard__shell">
-          <div class="guideCard__main">
-            <div class="guideCard__copy">
-              <p class="guideCard__eyebrow">Budtender Guide</p>
-              <h3 class="guideCard__title">What should I say if I have no clue what I want?</h3>
-              <p class="guideCard__lead">
-                That's completely normal. You don't need to know strain names, terpene charts,
-                or percentages to shop well. If you can tell us how you want to feel, we can guide the rest.
-              </p>
-            </div>
-
-            <div class="guideCard__media">
-              <div class="guideCard__imageWrap">
-                <img src="assets/img/education-budtender.jpg" alt="Dutch Deli and flower education graphic" class="guideCard__image" loading="lazy" />
-              </div>
-            </div>
-          </div>
-
-          <div class="guideCard__expand">
-            <div class="guideCard__expandInner">
-              <p>
-                The easiest thing to tell a budtender is simply how you want to feel:
-                relaxed, creative, social, balanced, or ready for sleep. That gives us a real starting point.
-              </p>
-
-              <p>
-                At Green Labs, we put a lot of pride into flower quality — especially <strong>Dutch Touch Genetics</strong>.
-                That means cleaner cultivation, carefully selected genetics, strong terpene expression,
-                and quality you can actually feel from jar to jar.
-              </p>
-
-              <div class="brandCallout">
-                <p class="brandCallout__eyebrow">Dutch Touch Genetics</p>
-                <h4 class="brandCallout__title">Clean flower. Strong terpene expression. Real quality.</h4>
-                <ul class="brandCallout__list">
-                  <li>Carefully selected genetics</li>
-                  <li>Quality-driven cultivation</li>
-                  <li>Terpene tested strains</li>
-                  <li>Better guidance through the Dutch Deli experience</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <button class="guideCard__toggle" type="button" aria-expanded="false" style="margin: 30px auto; display: flex;">
-            <span class="guideCard__toggleText">Read the full answer</span>
-            <span class="guideCard__toggleIcon" aria-hidden="true">+</span>
-          </button>
-        </div>
-      </article>
-
-    </div> 
-  </div> 
-</section>
-
-<script>
-  function openTerp(btn) {
-    document.getElementById('terpModalTitle').innerText = btn.getAttribute('data-title');
-    document.getElementById('terpModalTitle').style.color = window.getComputedStyle(btn).color;
-    document.getElementById('terpModalDesc').innerText = btn.getAttribute('data-desc');
-    document.getElementById('terpModalWrapper').style.display = 'block';
-    document.body.style.overflow = 'hidden';
-  }
-
-  const terpModalWrapper = document.getElementById('terpModalWrapper');
-
-  if (terpModalWrapper) {
-    terpModalWrapper.addEventListener('click', function(event) {
-      if (event.target === this) {
-        this.style.display = 'none';
-        document.body.style.overflow = '';
-      }
-    });
-  }
-
-  function closeTerpModal() {
-    document.getElementById('terpModalWrapper').style.display = 'none';
-    document.body.style.overflow = '';
-  }
-</script>
-    
-    <!-- ===== KEEP IT DUTCH (DTG section) ===== -->
-  <div class="gl-strains-section" style="padding-top: 80px;">
-  
-  <div class="container">
-    <div id="dtg" class="fancy-header">
-      <div class="dtgbadge" style="background: rgba(46, 248, 187, 0.1); color: #2ef8bb; border-color: rgba(46, 248, 187, 0.2);">
-        LIFESTYLE & APPAREL
-      </div>
-      <h2 class="fancy-title" style="color: #fff; text-shadow: 0 0 30px rgba(255, 255, 255, 0.1);">The Dutch Collection</h2>
-      <p style="color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 10px; font-size: 15px;">Represent the standard. Exclusive merch and accessories.</p>
-    </div>
-  </div>
-
-  <div class="container">
-    <div class="apparel-coming-soon" style="margin: 0px auto 40px; padding: 60px 20px; background: #070907; border: 1px solid rgba(214,163,74,0.3); border-radius: 24px; text-align: center; max-width: 800px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
-        <h3 style="font-family: 'Cinzel', serif; font-size: clamp(22px, 4vw, 32px); color: #D6A34A; margin-bottom: 15px; letter-spacing: 1px;">THE COLLECTION IS CURING</h3>
-        <p style="color: rgba(255,255,255,0.8); font-size: 16px; line-height: 1.6; max-width: 500px; margin: 0 auto; font-weight: 600;">We are currently finalizing our online store for exclusive merch and apparel. Check back soon for the official drop.</p>
-    </div>
-  </div>
-
-  <div style="display: none;">
-
-    <div id="apparel-grid" class="strain-grid" style="padding-bottom: 0px;">
-      
-      <article class="strain-card" style="border: 1px solid rgba(255,255,255,0.1);">
-        <div class="strain-card-inner">
-          <div class="strain-image" style="background: #111; display:flex; align-items:center; justify-content:center; color:#555;">[Shopify Image]</div>
-          <div class="strain-top" style="margin-top:15px;">
-            <h3 class="strain-name" style="color:#fff;">DTG Lion Hoodie</h3>
-            <span class="strain-badge" style="background:#333; color:#fff;">APPAREL</span>
-          </div>
-          <p class="strain-meta" style="color:#2ef8bb;">$70.00</p>
-        </div>
-      </article>
-
-      <article class="strain-card" style="border: 1px solid rgba(255,255,255,0.1);">
-        <div class="strain-card-inner">
-          <div class="strain-image" style="background: #111; display:flex; align-items:center; justify-content:center; color:#555;">[Shopify Image]</div>
-          <div class="strain-top" style="margin-top:15px;">
-            <h3 class="strain-name" style="color:#fff;">DTG Sweatpants</h3>
-            <span class="strain-badge" style="background:#333; color:#fff;">APPAREL</span>
-          </div>
-          <p class="strain-meta" style="color:#2ef8bb;">$65.00</p>
-        </div>
-      </article>
-
-      <article class="strain-card" style="border: 1px solid rgba(255,255,255,0.1);">
-        <div class="strain-card-inner">
-          <div class="strain-image" style="background: #111; display:flex; align-items:center; justify-content:center; color:#555;">[Shopify Image]</div>
-          <div class="strain-top" style="margin-top:15px;">
-            <h3 class="strain-name" style="color:#fff;">DTG Lion Tee</h3>
-            <span class="strain-badge" style="background:#333; color:#fff;">APPAREL</span>
-          </div>
-          <p class="strain-meta" style="color:#2ef8bb;">$35.00</p>
-        </div>
-      </article>
-
-      <article class="strain-card" style="border: 1px solid rgba(255,255,255,0.1);">
-        <div class="strain-card-inner">
-          <div class="strain-image" style="background: #111; display:flex; align-items:center; justify-content:center; color:#555;">[Shopify Image]</div>
-          <div class="strain-top" style="margin-top:15px;">
-            <h3 class="strain-name" style="color:#fff;">Keep It Dutch Hoodie</h3>
-            <span class="strain-badge" style="background:#333; color:#fff;">APPAREL</span>
-          </div>
-          <p class="strain-meta" style="color:#2ef8bb;">$70.00</p>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="container" style="text-align: center; padding-top: 0.5rem; padding-bottom: 1rem;">
-      <p style="color: rgba(255,255,255,0.85); font-weight: 600; margin-bottom: 16px; font-size: 14px; max-width: 440px; margin-left: auto; margin-right: auto;">* Apparel and accessories are hosted and shipped exclusively through the official Dutch Touch Genetics store.</p>
-      <a href="https://greenlabsmi.github.io/Dutch_Touch_Brand/apparel.html" class="btn" style="background: #0B7D5A; color: #ffffff; border: none; box-shadow: 0 6px 16px rgba(11, 125, 90, 0.2);" target="_blank" rel="noopener">Shop Full Collection <span aria-hidden="true" style="margin-left: 6px;">&rarr;</span></a>
-    </div>
-
-  </div> </div>
-    
-  <div class="gl-strains-section" style="padding-top: 80px;">
-    <div class="container">
-  <div id="strain-library" class="fancy-header">
-          <div class="dtgbadge" style="background: rgba(214, 163, 74, 0.15); color: #D6A34A; border-color: rgba(214, 163, 74, 0.3);">
-            AWARD WINNING GENETICS
-          </div>
-          <h2 class="fancy-title" style="color: #D6A34A; text-shadow: 0 0 30px rgba(214, 163, 74, 0.2);">The Trophy Room</h2>
-          <p style="color: rgba(255,255,255,0.6); font-weight: 700; margin-top: 10px; font-size: 15px;">Michigan's finest craft cannabis by Dutch Touch Genetics.</p>
-      </div>
-    </div>
-    <div class="strain-grid" id="current-strains"></div>
-    <div class="container" style="text-align: center; margin-top: 3rem; padding-bottom: 4rem;">
-      <a href="https://greenlabsmi.github.io/Dutch_Touch_Brand/strains.html" class="btn btn--gold" target="_blank" rel="noopener">Unlock The Full Genetics Vault</a>
-    </div>
-  </div>
-
-<section id="our-story" class="section section--dark" style="padding: 40px 0 60px !important; margin-bottom: 0px !important; border: none !important; background: linear-gradient(to bottom, #0b0d0c 0%, #0B7D5A 100%) !important;">
-    <div class="container">
-      <div class="story-grid reveal">
-        <div class="story-content">
-          <div class="dtgbadge" style="margin-bottom: 16px; background: rgba(46, 248, 187, 0.1); color: #2ef8bb; border-color: rgba(46, 248, 187, 0.2);">
-             THE SPIRIT OF LUNA PIER
-          </div>
-          <h2 class="section__title" style="color: #fff;">The Lake Shore Standard.</h2>
-          <p class="section__sub" style="margin-bottom: 24px;">
-            Green Labs isn't just a retail destination; it is the exclusive home for Dutch Touch Genetics. For over 20 years, we have treated cannabis cultivation not just as a process, but as a lifestyle—meticulously honing our craft to become synonymous with innovation. Rooted right here in Luna Pier, we are one family.
-            <br><br>
-            Through vertical integration, we curate the entire journey from seed to the pinnacle of quality—from our award-winning deli flower to our premium house-made concentrates and edibles.
-          </p>
-          <div style="display:flex; gap:12px; flex-wrap:wrap;">
-            <a class="btn btn--gold" href="https://greenlabsmi.github.io/Dutch_Touch_Brand/" target="_blank" rel="noopener">Explore the Brand</a>
-            <a class="btn btn--green" href="https://dutchrepublic.org/giveback.html" target="_blank" rel="noopener">Our Community Work</a>
-          </div>
-        </div>
-        
-        <div class="video-wrapper">
-            <iframe title="vimeo-player" src="https://player.vimeo.com/video/908764596?h=aa7c5542c7" width="640" height="360" frameborder="0" allowfullscreen></iframe>
-        </div>
-      </div>
-    </div>
-</section>
-
-<section id="loyalty-hub" class="loyalty-hub section">
-  <div class="container loyalty-hub__inner">
-    <div class="loyalty-hub__intro reveal">
-      <p class="loyalty-hub__eyebrow">GREEN LABS REWARDS</p>
-      <h2>More reasons to<br><em>Keep It Green.</em></h2>
-      <p>Join Green Labs Rewards through Dutchie and make every visit go further. Enrollment is quick, free, and connected to the way you already shop.</p>
-      <div class="loyalty-hub__signup">
-        <p class="loyalty-hub__signup-copy">Free to join. Sign up in seconds and start earning on your next visit.</p>
-        <a class="btn btn--gold loyalty-hub__cta" href="https://dutchie.com/enterprise/great-lakes-greenery/signup" target="_blank" rel="noopener">Join Green Labs Rewards <span aria-hidden="true">↗</span></a>
-      </div>
-      <p class="loyalty-hub__note">Already enrolled? Your rewards follow you in-store and online.</p>
-    </div>
-
-    <div class="loyalty-hub__perks reveal" aria-label="Green Labs Rewards perks">
-      <article class="loyalty-perk loyalty-perk--feature">
-        <span class="loyalty-perk__icon" aria-hidden="true">✦</span>
-        <p class="loyalty-perk__tag">WELCOME PERK</p>
-        <h3>First-Time Gift</h3>
-        <p>Spend $30 and receive a free Dutch Touch Genetics 3.5g flower or edible.</p>
-      </article>
-      <article class="loyalty-perk">
-        <span class="loyalty-perk__icon" aria-hidden="true">%</span>
-        <h3>3% Back</h3>
-        <p>Earn rewards on qualifying purchases and put them toward your next visit.</p>
-      </article>
-      <article class="loyalty-perk">
-        <span class="loyalty-perk__icon" aria-hidden="true">★</span>
-        <h3>Member Access</h3>
-        <p>Get in on exclusive drops, giveaways, birthday perks, and referral rewards.</p>
-      </article>
-      <article class="loyalty-perk">
-        <span class="loyalty-perk__icon" aria-hidden="true">♥</span>
-        <h3>Local Perks</h3>
-        <p>Veterans and Luna Pier locals receive 10% off with valid ID.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== VISIT ===== -->
-<section class="section section--light" style="padding-top: 20px !important; margin-top: 0px !important;">
-  <div class="container">
-    <div id="visit" class="section__head reveal">
-      <h2 class="section__title">Visit Green Labs</h2>
-      <p class="section__sub">10701 Madison St, Luna Pier • Open 9am–9pm daily</p>
-    </div>
-
-    <div class="visitgrid reveal">
-      <div class="mapcard">
-       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2973.7996898254146!2d-83.4487116234411!3d41.811075369607146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883b792f918df687%3A0xb3cf2121d239bc1d!2sGreen%20Labs%20Provisions!5e0!3m2!1sen!2sus!4v1773677827908!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-
-      <div class="infocol">
-        <div class="infobox">
-          <div class="infobox__t">Contact</div>
-          <div class="infobox__row"><strong>Phone:</strong> <a class="link" href="tel:+17348000024">(734) 800-0024</a></div>
-          <div class="infobox__row"><strong>Email:</strong> <a class="link" href="mailto:chris@greenlabsmi.com">Info@greenlabsmi.com</a></div>
-          <div class="infobox__row"><strong>Hours:</strong> Open daily 9am–9pm</div>
-          <div class="infobox__row"><strong>Address:</strong> 10701 Madison St, Luna Pier, MI 48157</div>
-          <div class="infobox__cta">
-            <a class="btn btn--primary smart-map" href="https://maps.apple.com/?daddr=10701+Madison+St,+Luna+Pier,+MI+48157" target="_blank" rel="noopener">Open in Maps</a>
-          </div>
-        </div>
-
-        <div class="infobox">
-          <div class="infobox__t">Pay by Bank</div>
-          <p class="infobox__row">Pay directly from your bank account. Ask our team about Pay by Bank at checkout.</p>
-        </div>
-
-        <div class="infobox">
-          <div class="infobox__t">Social</div>
-            <div class="socialrow">
-                <a class="soc2" href="https://www.instagram.com/greenlabsmi/" target="_blank" rel="noopener" aria-label="Instagram">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                </a>
-                <a class="soc2" href="https://www.facebook.com/greenlabsmi" target="_blank" rel="noopener" aria-label="Facebook">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-                </a>
-                <a class="soc2" href="https://x.com/GreenLabsMi" target="_blank" rel="noopener" aria-label="X">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
-                </a>
-                <a class="soc2" href="https://www.tiktok.com/@greenlabsmi" target="_blank" rel="noopener" aria-label="TikTok">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
-                </a>
-              </div>
-            <div class="muted" style="margin-top: 10px; font-size: 14px;">Follow us for special drops, promos, giveaways and more.</div>
+    </section>
+
+    <section id="dtg" class="dtg" aria-labelledby="dtg-title">
+      <div class="gl-shell split">
+        <figure class="split-image"><img src="/assets/img/home/dtg-cultivation.webp" width="1100" height="472" loading="lazy" decoding="async" alt="A Dutch Touch Genetics grower walking through a cultivation room."></figure>
+        <div class="split-copy">
+          <img class="dtg-mark" src="/assets/img/Dutch_Touch_Lion_Logo.png" width="54" height="54" loading="lazy" alt="">
+          <p class="gl-eyebrow">Our house genetics</p>
+          <h2 id="dtg-title">Dutch Touch<br>Genetics</h2>
+          <p>Rooted in Luna Pier, Dutch Touch Genetics is the independent cultivation team behind our house flower. Decades of work with our own genetics connect what we grow to what we serve at the Deli.</p>
+          <div class="gl-actions">
+            <a class="gl-button gl-button--gold" href="https://dutchtouchgenetics.com/about.html" data-destination="dtg" data-track="navigation">Meet Dutch Touch <span aria-hidden="true">→</span></a>
+            <a class="gl-text-link" href="/about/" data-track="navigation">About Green Labs <span aria-hidden="true">→</span></a>
+            <a class="gl-text-link" href="https://dutchtouchgenetics.com/strains.html" data-track="education">Genetics library <span aria-hidden="true">→</span></a>
+            <a class="gl-text-link" href="https://dutchtouchgenetics.com/apparel.html" data-track="navigation">Apparel <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
+    </section>
+
+    <section id="loyalty" class="loyalty" aria-label="Rewards and community">
+      <div class="gl-shell loyalty-grid">
+        <article>
+          <p class="gl-eyebrow">Green Labs Rewards</p>
+          <h2>Make each visit count.</h2>
+          <p>Earn rewards on qualifying purchases and use them on a future visit. Explore the program or enroll through Dutchie.</p>
+          <div class="gl-actions">
+            <a class="gl-button" href="/loyalty/" data-destination="rewards" data-track="navigation">Explore rewards</a>
+            <a class="gl-text-link" href="https://dutchie.com/enterprise/great-lakes-greenery/signup" data-destination="enroll" data-track="rewards">Enroll <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article>
+          <p class="gl-eyebrow">Around Luna Pier</p>
+          <h2>Keep in touch.</h2>
+          <p>Follow Green Labs for event announcements, community updates and news from the shop.</p>
+          <div class="gl-actions">
+            <a class="gl-text-link" href="https://www.instagram.com/greenlabsmi/" data-track="social">Instagram <span aria-hidden="true">→</span></a>
+            <a class="gl-text-link" href="https://dutchrepublic.org/giveback.html" data-track="community">Community work <span aria-hidden="true">→</span></a>
+            <a class="gl-text-link" href="/firstfriday/" data-track="community">First Friday archive <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="visit" class="visit" aria-labelledby="visit-title">
+      <div class="gl-shell split">
+        <div class="split-copy">
+          <p class="gl-eyebrow">Luna Pier, Michigan</p>
+          <h2 id="visit-title">Visit Green Labs</h2>
+          <address>10701 Madison St<br>Luna Pier, MI 48157</address>
+          <p>Open daily, 9am–9pm<br><a href="tel:+17348000024" data-track="contact">(734) 800-0024</a></p>
+          <div class="gl-actions">
+            <a class="gl-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=10701+Madison+St,+Luna+Pier,+MI+48157" data-destination="directions" data-track="directions">Get directions <span aria-hidden="true">→</span></a>
+            <a class="gl-text-link" href="/visit/" data-destination="visit" data-track="navigation">Plan your visit <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="split-image visit-image"><img src="/assets/img/home/deli-counter.webp" width="850" height="1024" loading="lazy" decoding="async" alt="A Green Labs budtender weighing flower at the Dutch Deli counter."></figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- shared-footer:start -->
+  <footer class="gl-footer">
+    <div class="gl-shell gl-footer__grid">
+      <div class="gl-footer__contact">
+        <a class="gl-brand" href="/" aria-label="Green Labs home"><img src="/assets/img/home/green-labs-mark.webp" width="42" height="42" loading="lazy" alt=""><span>GREEN LABS</span></a>
+        <p>10701 Madison St, Luna Pier, MI 48157<br>Open daily, 9am–9pm</p>
+        <a href="tel:+17348000024" data-track="contact">(734) 800-0024</a>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://shop.greenlabsmi.com" data-destination="shop" data-track="shop">Shop</a>
+        <a href="/dutch-deli/" data-destination="deli" data-track="education">Dutch Deli</a>
+        <a href="/loyalty/" data-destination="rewards" data-track="navigation">Rewards</a>
+        <a href="/visit/" data-destination="visit" data-track="navigation">Visit</a>
+        <a href="/about/" data-track="navigation">About</a>
+        <a href="/learn/" data-track="education">Education</a>
+        <a href="mailto:chris@greenlabsmi.com?subject=Green%20Labs%20Career%20Inquiry" data-track="contact">Careers</a>
+      </nav>
+      <nav aria-label="Social and policies">
+        <a href="https://www.instagram.com/greenlabsmi/" data-track="social">Instagram</a>
+        <a href="https://www.facebook.com/greenlabsmi" data-track="social">Facebook</a>
+        <a href="https://x.com/GreenLabsMi" data-track="social">X</a>
+        <a href="https://www.tiktok.com/@greenlabsmi" data-track="social">TikTok</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+      </nav>
     </div>
-  </section>
-</main>
-    
-<footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div class="footer__col footer__col--brand">
-        <img src="assets/img/greenlabs-logo.png" alt="Green Labs" class="footer__logo" />
-        <p class="footer__warning">
-          For use by individuals 21 years of age or older or registered qualifying patients only. Keep out of reach of children. It is illegal to drive a motor vehicle while under the influence of marihuana. National Poison Control Center 1-800-222-1222.
-        </p>
-      </div>
-      <div class="footer__col">
-        <h4 class="footer__h">Explore</h4>
-        <a href="https://shop.greenlabsmi.com" class="footer__link">Shop Now</a>
-        <a href="#deals" class="footer__link" data-open-deals>Today's Deals</a>
-        <a href="#deli" class="footer__link" data-scroll="#deli">The Dutch Deli</a>
-        <a href="https://greenlabsmi.github.io/Dutch_Touch_Brand/" class="footer__link" target="_blank" rel="noopener">Dutch Touch Genetics</a>
-      </div>
-      <div class="footer__col">
-        <h4 class="footer__h">Support</h4>
-        <a href="mailto:chris@greenlabsmi.com" class="footer__link">Contact Us</a>
-        <a href="#learn-before-you-buy" data-scroll="#learn-before-you-buy" class="footer__link">FAQ</a>
-        <a href="mailto:chris@greenlabsmi.com?subject=Green%20Labs%20Career%20Inquiry" class="footer__link">Careers</a>
-        <a href="https://search.google.com/local/writereview?placeid=ChIJh_aNkS95O4gRHbw50iEhz7M" target="_blank" rel="noopener" class="footer__link footer__link--highlight">Leave a Review</a>
-      </div>
-      <div class="footer__col">
-        <h4 class="footer__h">Legal</h4>
-        <a href="terms.html" class="footer__link">Terms of Service</a>
-        <a href="privacy.html" class="footer__link">Privacy Policy</a>
-      </div>
+    <div class="gl-shell"><div class="gl-footer__legal"><p>Green Labs Provisions · Adult-use cannabis is for ages 21 and older.</p></div></div>
+  </footer>
+  <!-- shared-footer:end -->
+
+  <dialog id="ageGate" class="age-dialog" aria-labelledby="age-title" aria-describedby="age-question">
+    <img src="/assets/img/home/green-labs-mark.webp" width="68" height="68" alt="Green Labs">
+    <h2 id="age-title">Welcome to Green Labs</h2>
+    <p id="age-question">Are you 21 years of age or older, or a valid Michigan medical patient?</p>
+    <div class="gl-actions">
+      <button id="btnAgePass" class="gl-button" type="button" autofocus>Yes, I am</button>
+      <a class="gl-button gl-button--outline" href="https://www.google.com">No, I am not</a>
     </div>
-    <div class="footer__bottom">
-      <div class="footer__copy">© <span id="year"></span> Green Labs Provisions. All rights reserved.</div>
-    </div>
-  </div>
-</footer>
-
-<script src="deli-board.js?v=2"></script>
-<script src="script.js?v=370"></script>
-
-<div id="terpModalWrapper" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); z-index:999999;">
-  <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); background:#ffffff; border-radius:24px; padding:28px; box-shadow:0 20px 60px rgba(0,0,0,0.3); width:calc(100vw - 40px); max-width:380px;">
-    <button onclick="closeTerpModal()" style="position:absolute; right:16px; top:16px; background:rgba(0,0,0,0.05); border-radius:50%; border:none; width:32px; height:32px; font-size:22px; cursor:pointer; color:#111; display:flex; align-items:center; justify-content:center;">&times;</button>
-    <h3 id="terpModalTitle" style="font-family: 'Cinzel', serif; font-size: 24px; font-weight: 900; margin: 0 0 10px;">Title</h3>
-    <p id="terpModalDesc" style="font-size: 15px; line-height: 1.6; color: rgba(17,17,17,0.8); margin: 0; font-weight: 600;">Description goes here.</p>
-  </div>
-</div>
-
-
-<!-- =========================================================
-REUSABLE WEEKLY PROMOTION POPUP
-Content is supplied by assets/js/promotions.js
-========================================================= -->
-
-<div
-  id="weeklyPromoPopup"
-  class="weekly-promo is-collapsed"
-  role="complementary"
-  aria-label="Green Labs featured promotion"
-  hidden
->
-  <button
-    class="weekly-promo__tab"
-    type="button"
-    aria-controls="weeklyPromoPanel"
-    aria-expanded="false"
-  >
-    <span class="weekly-promo__spark" aria-hidden="true">✦</span>
-    <span id="weeklyPromoTabLabel">SEE TODAY'S SPECIAL</span>
-    <span class="weekly-promo__tab-arrow" aria-hidden="true">↗</span>
-  </button>
-
-  <div id="weeklyPromoPanel" class="weekly-promo__panel">
-    <button
-      class="weekly-promo__close"
-      type="button"
-      aria-label="Collapse promotion"
-      data-close-weekly-promo
-    >
-      ×
-    </button>
-
-    <h2 id="weeklyPromoTitle" class="sr-only">Today’s best deals</h2>
-
-    <a
-      id="weeklyPromoLink"
-      class="weekly-promo__link"
-      href="#deals"
-      aria-label="View Green Labs featured promotion"
-    >
-      <div class="weekly-promo__media">
-        <img
-          id="weeklyPromoImage"
-          class="weekly-promo__image"
-          src="assets/img/flower-of-life-popup.jpg"
-          alt="Flower of Life: Purple Haze and Detroit Runtz"
-        >
-
-        <video
-          id="weeklyPromoVideo"
-          class="weekly-promo__video"
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          hidden
-        ></video>
-      </div>
-    </a>
-  </div>
-</div>
-
-
-<!-- =========================================================
-REUSABLE WEEKLY PROMOTION POPUP CSS
-========================================================= -->
-
-<style>
-  .weekly-promo[hidden] {
-    display: none;
-  }
-
-  .weekly-promo {
-    position: fixed;
-    right: 18px;
-    bottom: 18px;
-    z-index: 99998;
-    width: min(352px, calc(100vw - 36px));
-    color: #fff;
-    font-family: inherit;
-    pointer-events: none;
-  }
-
-  .weekly-promo__tab {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    min-height: 48px;
-    padding: 11px 15px;
-    border: 1px solid rgba(211, 247, 192, 0.62);
-    border-radius: 999px 0 0 999px;
-    background: linear-gradient(135deg, #103d26, #1f6a3c);
-    color: #f7f1d4;
-    font-size: 12px;
-    font-weight: 900;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-    box-shadow: 0 12px 34px rgba(3, 19, 11, 0.34);
-    transition: transform 220ms ease, opacity 180ms ease;
-    pointer-events: auto;
-  }
-
-  .weekly-promo__spark {
-    color: #d9ad54;
-    font-size: 18px;
-  }
-
-  .weekly-promo__tab-arrow {
-    color: #b9f5c1;
-    font-size: 16px;
-  }
-
-  .weekly-promo__tab:hover,
-  .weekly-promo__tab:focus-visible {
-    transform: translateX(-4px);
-    outline: 2px solid #b9f5c1;
-    outline-offset: 3px;
-  }
-
-  .weekly-promo__panel {
-    position: relative;
-    width: 100%;
-    overflow: visible;
-    transform: translateX(calc(100% + 28px)) rotate(1deg);
-    transform-origin: bottom right;
-    opacity: 0;
-    pointer-events: none;
-    transition: transform 440ms cubic-bezier(.2,.82,.24,1), opacity 220ms ease;
-  }
-
-  .weekly-promo.is-open .weekly-promo__panel {
-    transform: translateX(0) rotate(0);
-    opacity: 1;
-    pointer-events: auto;
-  }
-
-  .weekly-promo.is-open {
-    pointer-events: auto;
-  }
-
-  .weekly-promo.is-open .weekly-promo__tab {
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .weekly-promo__link {
-    display: block;
-    width: 100%;
-    text-decoration: none;
-    border-radius: 24px;
-  }
-
-  .weekly-promo__media {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
-    border: 2px solid rgba(185, 245, 193, 0.72);
-    border-radius: 24px;
-    background: #0b2b1b;
-    box-shadow: 0 22px 58px rgba(3, 19, 11, 0.42);
-  }
-
-  .weekly-promo__image,
-  .weekly-promo__video {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: min(72vh, 520px);
-    object-fit: contain;
-    background: #0b2b1b;
-  }
-
-  .weekly-promo__image[hidden],
-  .weekly-promo__video[hidden] {
-    display: none;
-  }
-
-  .anniversary-confetti {
-    position: absolute;
-    right: 42px;
-    bottom: 52px;
-    z-index: 8;
-    width: 8px;
-    height: 14px;
-    border-radius: 2px;
-    pointer-events: none;
-    animation: anniversary-confetti-burst 920ms cubic-bezier(.18,.8,.28,1) var(--delay, 0ms) forwards;
-  }
-
-  @keyframes anniversary-confetti-burst {
-    0% { opacity: 0; transform: translate(0, 0) rotate(0); }
-    12% { opacity: 1; }
-    100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--r)); }
-  }
-
-  .weekly-promo__close {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    z-index: 5;
-    width: 38px;
-    height: 38px;
-    display: grid;
-    place-items: center;
-    padding: 0;
-    border: 1px solid rgba(255, 255, 255, 0.46);
-    border-radius: 50%;
-    background: rgba(7, 31, 18, 0.88);
-    color: #fff;
-    font-size: 25px;
-    line-height: 1;
-    cursor: pointer;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
-  }
-
-  .weekly-promo__close:hover,
-  .weekly-promo__close:focus-visible {
-    background: #173f27;
-    outline: 2px solid #b9f5c1;
-    outline-offset: 3px;
-  }
-
-  @media (max-width: 700px) {
-    .weekly-promo {
-      right: 12px;
-      bottom: 12px;
-      width: min(330px, calc(100vw - 24px));
-    }
-
-    .weekly-promo__tab {
-      min-height: 46px;
-      max-width: calc(100vw - 24px);
-      border-radius: 999px;
-      font-size: 11px;
-    }
-
-    .weekly-promo__image,
-    .weekly-promo__video {
-      max-height: 52vh;
-    }
-
-    .weekly-promo__close {
-      top: 9px;
-      right: 9px;
-    }
-
-    .weekly-promo__media,
-    .weekly-promo__link {
-      border-radius: 20px;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .weekly-promo__panel,
-    .weekly-promo__tab {
-      transition: none;
-    }
-  }
-</style>
-
-
-<!-- LIMITED FIFTH BIRTHDAY TAKEOVER (auto expires Nov 15, Detroit time) -->
-<link rel="stylesheet" href="assets/css/birthday-takeover.css?v=1">
-<script defer src="assets/js/birthday-takeover.js?v=1"></script>
-
-<!-- WEEKLY PROMOTION ENGINE -->
-<script src="assets/js/promotions.js?v=28"></script>
-
-<script src="assets/js/harvest-theme.js?v=1"></script>
+    <p class="age-note">By selecting “Yes,” you agree to the <a href="/terms.html">Terms of Service</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
+  </dialog>
+  <noscript><div class="gl-noscript">JavaScript is required to verify your age and enter Green Labs.</div></noscript>
 </body>
 </html>
