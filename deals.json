@@ -106,15 +106,15 @@
         {
           "title": "Flower & Deli Specials",
           "items": [
-            "Hash D — $10/oz (75% off)",
-            "Death By Funk Shake — $10/oz",
+            "New 2026 Outdoor Flower Drops Friday!",
+            "New Redemption Flower Drop Today!",
             "DTG Indoor Shake — $25/oz or 2/$40",
             "Palpatine — $12/3.5g or $70/oz",
             "Cresco Flower — $12/3.5g or $70/oz",
             "Grape Pie — $90/oz (Brand New Strain)",
             "Glacier Deli — $20/3.5g or $100/oz",
             "Space Hippy & Lemon Wookie — $110/oz",
-            "Doghouse Farms Limited Edition Petrol Parfait — $25/3.5g"
+            "Limited Edition Petrol Parfait"
           ]
         }
       ]
@@ -139,6 +139,7 @@
         {
           "title": "Gummies, Chocolates & Edibles",
           "items": [
+            "Dutch Touch Genetics RSO Gummies — 50% off",
             "True North One Hitters — 10/$35",
             "Gelato One Hitters — 10/$35",
             "Jungle Juice Gummies — 10/$35",
@@ -149,10 +150,10 @@
             "Monster Pure THC Gummies — $5 each",
             "Monster 1:1:1:1 (THC/CBD/CBG/CBN) — $10",
             "Monster Sleep — $10 each",
+            "Edible Gem Gummies — Buy 1, Get 1",
             "Pixil 200mg THC Nerdz — 2/$25",
             "Flow Microdosed Rosin Chocolate — $12 each",
             "Mojo Chocolates — $13 each or 3/$30",
-            "Gelato Cereal Bites — $12 each or 3/$30",
             "Gelato THC Ice Cream Cones — $15 or 3/$30"
           ]
         }
@@ -185,15 +186,14 @@
         {
           "title": "Non-Infused Pre-Rolls",
           "items": [
-            "Lemon Wookie 2g Handrolled — $20 (Best in Grass Pre-Roll Winner)",
-            "269 1g Full Flower Pre-Rolls — $1 each",
-            "Doghouse 1g — $10 each or buy 2, get 1 free",
             "Dutch Daylight 1g — $2.50 each or 10/$15 or 28/$30",
-            "Glorious & Party Favor 1g — $5 each or 5/$20",
-            "DTG 1g Full Bud — $10 each or 3/$25 or 7/$50 or 14/$85",
+            "Party Favor 1g Pre-Rolls — $4 each or 10/$35",
+            "Franklin Field 1g Pre-Rolls — $4 each or 10/$35",
+            "Harbor Farms Willie Kush Cake — $6 each",
+            "Doghouse 1g Premium Pre-Rolls — $10 each or buy 2, get 1 free",
+            "Dutch Touch Genetics 1g Pre-Rolls — $10 each or 3/$25 or 7/$50 or 14/$85 (Lemon Wookie won 2nd place)",
             "OnlyZip 7-Pack (2g) Pre-Rolls — $30 each",
             "OnlyZip 28-Pack Pre-Rolls — $40 each",
-            "Franklin Fields 28-Pack Pre-Rolls — $50 each",
             "DTG 25-Pack Full Bud Pre-Rolls — $110 each",
             "DTG 25-Pack (0.5g) Pre-Rolls — $60 each"
           ]
@@ -209,6 +209,7 @@
           "items": [
             "Play & Party Favor — $5 each or 10/$45",
             "Daily Dose Carts — $6 each or 10/$55",
+            "Redbud Full Spec — 3/$25",
             "Redemption 1g Live Resin Cart — $15 each or 4/$50",
             "Hash House Cart — $15 each",
             "Five Star Nug Run Cart — $20 each",
@@ -237,6 +238,7 @@
           "title": "Dutch Touch Resin Concentrates",
           "items": [
             "Dutch Delight Diamonds — 30% off",
+            "Redemption 2g Live Resin — $20",
             "Old Widow 3.5g — $35 each",
             "Sin City Batter 3.5g — $35",
             "10K Sativa Batter 3.5g — $40",
@@ -250,9 +252,10 @@
         {
           "title": "Rosin Concentrates",
           "items": [
-            "Dutch Touch 14g Rosin — $170",
+            "Dutch Touch 14g Rosin — $100 (Sale)",
             "Dutch Touch 3.5g Rosin — $50",
-            "Dutch Touch 1g Rosin — $20 each"
+            "Dutch Touch 1g Rosin — $20 each",
+            "Death By Funk and Redbud Deli Rosin — Great prices on deli rosin"
           ]
         }
       ]
@@ -287,7 +290,6 @@
         {
           "title": "Accessories",
           "items": [
-            "DTG Bowl — $10",
             "DTG 4pc Metal Grinder — $10"
           ]
         }
