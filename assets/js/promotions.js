@@ -149,6 +149,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     }
 
     const slides = [firstSlide, {
+      image: "assets/img/redemption-hero.jpg",
+      size: "contain",
+      href: "dutch-deli/",
+      ariaLabel: "Redemption flower at the Dutch Deli."
+    }, {
       image: "assets/img/doghouse-farms-limited-deli-drop.webp",
       size: "cover",
       href: "#deli",
