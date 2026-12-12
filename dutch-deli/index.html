@@ -165,9 +165,14 @@
           </div>
         </div>
         <div class="hero__media">
-          <div class="dd-hero-art">
-            <img class="hero__img" src="../assets/img/lemon-wookie-dutch-deli-hero.jpg" width="1536" height="1024"
+          <div class="dd-hero-art" style="position:relative">
+            <img id="deliHeroImage" class="hero__img" src="../assets/img/lemon-wookie-dutch-deli-hero.jpg" width="1536" height="1024"
                  alt="Lemon Wookie Dutch Touch Genetics campaign artwork" fetchpriority="high">
+            <div id="deliHeroControls" role="group" aria-label="Dutch Deli slide controls" hidden style="position:absolute;right:14px;bottom:14px;display:flex;gap:7px;z-index:2">
+              <button type="button" data-direction="-1" aria-label="Previous slide">‹</button>
+              <button type="button" data-toggle aria-label="Pause slideshow">Ⅱ</button>
+              <button type="button" data-direction="1" aria-label="Next slide">›</button>
+            </div>
           </div>
         </div>
       </div>
@@ -255,4 +260,39 @@
 <dialog class="dd-dialog" id="deliDetail" aria-label="Strain details"></dialog>
 <footer class="seo-footer"><div class="container seo-footer__inner"><div><strong>Green Labs Provisions</strong><br>10701 Madison St, Luna Pier, MI 48157<br>Open daily 9am–9pm</div><div><a href="tel:+17348000024">(734) 800-0024</a><br><a href="../visit/">Plan your visit</a></div></div></footer>
 <script src="../assets/js/dutch-deli-page.js?v=20261211-3"></script>
+<script>
+(() => {
+  const image = document.getElementById("deliHeroImage");
+  const controls = document.getElementById("deliHeroControls");
+  const toggle = controls.querySelector("[data-toggle]");
+  const slides = [
+    ["lemon-wookie-dutch-deli-hero.jpg", "Lemon Wookie Dutch Touch Genetics campaign artwork"],
+    ["redemption-deli-drop-11.jpg", "Redemption Dutch Deli flower drop"],
+    ["new-deli-drop-11.jpg", "New Dutch Deli flower drop"],
+    ["6.jpg", "Green Labs Dutch Deli featured artwork"],
+    ["mrclean-new-hero.jpg", "Mr. Clean Dutch Deli flower artwork"]
+  ];
+  let current = 0, timer = null, playing = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    image.src = "../assets/img/" + slides[current][0];
+    image.alt = slides[current][1];
+  }
+  function setPlaying(value) {
+    playing = value;
+    clearInterval(timer);
+    toggle.textContent = playing ? "Ⅱ" : "▶";
+    toggle.setAttribute("aria-label", playing ? "Pause slideshow" : "Play slideshow");
+    if (playing) timer = setInterval(() => show(current + 1), 7000);
+  }
+  controls.addEventListener("click", event => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    if (button.hasAttribute("data-toggle")) setPlaying(!playing);
+    else { show(current + Number(button.dataset.direction)); if (playing) setPlaying(true); }
+  });
+  controls.hidden = false;
+  setPlaying(playing);
+})();
+</script>
 </body></html>
