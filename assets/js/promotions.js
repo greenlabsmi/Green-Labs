@@ -141,6 +141,8 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       image.style.backgroundPosition = hero.position || "center"; image.style.backgroundSize = hero.size || "cover"; image.style.backgroundRepeat = "no-repeat"; image.setAttribute("aria-label", hero.ariaLabel || "Green Labs Deli hero");
     }
   }
+  const christmasActive = stamp => stamp >= 202612120000 && stamp < 202612240000;
+
   function initHeroCarousel(firstSlide) {
     const controls = document.getElementById("promoHeroControls");
     if (!controls || firstSlide.image !== BRAND_HERO.image) {
@@ -158,32 +160,25 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       size: "cover",
       href: "#deli",
       ariaLabel: "Doghouse Farms limited deli drop. Gratiot Gold and Petrol Parfait exclusive flower, while supplies last."
-    }, {
-      image: "assets/img/glacier-eighths.webp",
-      size: "contain",
-      href: "#deli",
-      ariaLabel: "Glacier $20 eighths at the Dutch Deli. Featured strains include Blueberry Muffin, Super Boof, and Maui Wowie 2.0."
-    }, {
+}, {
       image: "assets/img/first-class-funk-deli-hero.webp",
       size: "contain",
       href: "#deli",
       ariaLabel: "Franklin Fields First Class Funk is now at the Dutch Deli."
-    }, {
-      image: "assets/img/flower-of-life-hero.jpg",
-      size: "contain",
-      href: "#deals",
-      ariaLabel: "Flower of Life exclusive drop at Green Labs. Purple Haze and Detroit Runtz available while supplies last."
-    }, {
+}, {
       image: "assets/img/dutch-deli-oct.jpg",
       size: "contain",
       href: "#deli",
       ariaLabel: "Explore the Dutch Deli flower selection at Green Labs"
-    }, {
-      image: "assets/img/twelve-days-christmas-hero.webp",
-      size: "cover",
-      href: "#deals",
-      ariaLabel: "Green Labs 12 Days of Christmas. Giveaways, promos, presents, deals, and drops coming soon."
     }];
+    if (christmasActive(localStamp())) {
+      slides.unshift({
+        image: "assets/img/twelve-days-christmas-hero.webp",
+        size: "contain",
+        href: "/12-days-of-christmas/",
+        ariaLabel: "Green Labs 12 Days of Christmas giveaway. December 12–23, 2026. View daily prizes and entry details."
+      });
+    }
     const carousel = controls.parentElement;
     const toggle = document.getElementById("promoHeroToggle");
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -354,7 +349,11 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     const popup = null;
 
     window.GreenLabsPromotion = { name, campaign, popup, promotions: PROMOTIONS };
-    updateBanner({
+    updateBanner(christmasActive(now) && document.getElementById("promoHeroImage") ? {
+      headline: "12 DAYS OF CHRISTMAS",
+      products: "DECEMBER 12–23",
+      offer: "NIGHTLY DRAWINGS AT 9 PM ET • 21+"
+    } : {
       headline: "LEMON WOOKIE",
       products: "NOW BACK ON DELI!",
       offer: "PREMIUM FLOWER • WHILE SUPPLIES LAST"
