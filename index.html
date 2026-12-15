@@ -1490,5 +1490,69 @@ REUSABLE WEEKLY PROMOTION POPUP CSS
 <script src="assets/js/promotions.js?v=32"></script>
 
 <script src="assets/js/harvest-theme.js?v=1"></script>
+<script>
+(() => {
+  const now = Date.now();
+  const end = Date.parse("2026-12-26T00:00:00-05:00");
+  if (now < Date.parse("2026-12-12T00:00:00-05:00") || now >= end) return;
+
+  const style = document.createElement("style");
+  style.textContent = `
+    .gl-winter, .gl-lights { pointer-events:none; user-select:none }
+    .gl-winter {
+      position:fixed; inset:0; overflow:hidden; z-index:3;
+      background:radial-gradient(ellipse 10% 70% at left bottom,#c6efff38,transparent),
+                 radial-gradient(ellipse 10% 70% at right bottom,#c6efff38,transparent);
+      box-shadow:inset 0 0 24px #b3e6ff26;
+    }
+    .gl-winter i {
+      position:absolute; top:-8px; border-radius:50%; background:white;
+      box-shadow:0 0 4px #daf3ff99;
+      animation:gl-snow linear infinite;
+    }
+    @keyframes gl-snow {
+      from {transform:translate(-15px,0)}
+      45% {transform:translate(18px,46vh)}
+      to {transform:translate(-6px,calc(100vh + 16px))}
+    }
+    .gl-lights {
+      position:absolute; top:100%; left:0; width:100%; height:20px;
+      background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='144' height='20'%3E%3Cpath d='M0 1 Q72 15 144 1' fill='none' stroke='%2314382d' stroke-width='2'/%3E%3Cg stroke='%23fff' stroke-opacity='.5'%3E%3Cellipse cx='18' cy='8' rx='3' ry='4.5' fill='%23ff5650'/%3E%3Cellipse cx='54' cy='12' rx='3' ry='4.5' fill='%23ffdc80'/%3E%3Cellipse cx='90' cy='12' rx='3' ry='4.5' fill='%2350efa7'/%3E%3Cellipse cx='126' cy='8' rx='3' ry='4.5' fill='%2391dfff'/%3E%3C/g%3E%3C/svg%3E") repeat-x center top;
+      filter:drop-shadow(0 1px 4px #ffe19788);
+      animation:gl-glow 4s ease-in-out infinite alternate;
+    }
+    @keyframes gl-glow {from {opacity:.74} to {opacity:1}}
+    @media (max-width:640px) {
+      .gl-winter i:nth-child(n+25) {display:none}
+      .gl-lights {background-size:112px auto}
+    }
+    @media (prefers-reduced-motion:reduce), print {
+      .gl-winter i {display:none}
+      .gl-lights {animation:none}
+    }`;
+  document.head.append(style);
+  function layer(name, parent) {
+    const el = document.createElement("div");
+    el.className = name;
+    el.setAttribute("aria-hidden", "true");
+    parent?.append(el);
+    return el;
+  }
+  const snow = layer("gl-winter", document.body);
+  const lights = layer("gl-lights", document.querySelector("header.sticky"));
+  for (let n = 0; n < 64; n++) {
+    const flake = document.createElement("i");
+    const depth = Math.random();
+    const duration = 21 - 12 * depth;
+    flake.style.width = flake.style.height = (1.5 + 2.5 * depth) + "px";
+    flake.style.left = Math.random() * 100 + "%";
+    flake.style.opacity = 0.2 + 0.45 * depth;
+    flake.style.animationDuration = duration + "s";
+    flake.style.animationDelay = -Math.random() * duration + "s";
+    snow.append(flake);
+  }
+  setTimeout(() => { snow.remove(); lights.remove(); style.remove(); }, end - now);
+})();
+</script>
 </body>
 </html>
