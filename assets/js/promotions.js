@@ -173,10 +173,15 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
     }];
     if (christmasActive(localStamp())) {
       slides.unshift({
-        image: "assets/img/twelve-days-christmas-hero.webp",
+        image: "assets/img/christmas-social-hero.jpg",
         size: "contain",
         href: "/12-days-of-christmas/",
         ariaLabel: "Green Labs 12 Days of Christmas giveaway. December 12–23, 2026. View daily prizes and entry details."
+      }, {
+        image: "assets/img/christmas-bundles-hero.jpg",
+        size: "contain",
+        href: "#deals",
+        ariaLabel: "Green Labs Christmas bundles. View today's deals."
       });
     }
     const carousel = controls.parentElement;
