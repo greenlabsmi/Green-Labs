@@ -21,15 +21,95 @@
   },
   "strains": [
     {
+      "id": "lilac-diesel",
+      "name": "Lilac Diesel",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "premium",
+      "status": "in-stock",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Current Deli selection",
+      "type": "Sativa",
+      "thc": "28.24% THC",
+      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg",
+      "genetics": "Silver Lemon Haze × Forbidden Fruit × NYC Cherry Pie × Citral Glue",
+      "terpenes": [
+        "β-Caryophyllene 0.508%",
+        "Eucalyptol 0.370%",
+        "Terpinolene 0.244%",
+        "β-Myrcene 0.243%"
+      ],
+      "aroma": "Citrus, sweet berries, earthy pine, and chem.",
+      "awards": [
+        "3rd Place Sativa — High Times Cannabis Cup"
+      ],
+      "description": "Lilac Diesel — Dutch Touch Genetics. PuEr Lab batch results: 28.24% total THC. Compliance tests passed. 3rd Place Sativa — High Times Cannabis Cup.",
+      "seedSource": "Ethos Genetics"
+    },
+    {
+      "id": "mr-clean",
+      "name": "Mr. Clean",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "premium",
+      "status": "in-stock",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Current Deli selection",
+      "type": "Sativa",
+      "thc": "28.88% THC",
+      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-bud.jpg",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-art.jpg",
+      "genetics": "Lime Skunk × The Cube",
+      "terpenes": [
+        "Terpinolene 0.282%",
+        "Eucalyptol 0.276%",
+        "Myrcene 0.173%"
+      ],
+      "aroma": "Citrus, sour, earthy, and skunky.",
+      "awards": [
+        "1st Place Sativa — High Times Cannabis Cup"
+      ],
+      "description": "An award-winning Dutch Touch Genetics favorite."
+    },
+    {
+      "id": "lemon-wookie",
+      "name": "Lemon Wookie",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "premium",
+      "status": "in-stock",
+      "featured": true,
+      "availableOnline": true,
+      "price": "$25 eighths · $110 ounces",
+      "type": "Hybrid",
+      "thc": "26.24% THC",
+      "budImage": "../assets/img/strains/lemon-wookie-bud.jpg",
+      "artImage": "../assets/img/strains/lemon-wookie-deli-art.jpg",
+      "genetics": "Lemon G × Wookie",
+      "terpenes": [
+        "Myrcene",
+        "Cymene",
+        "Linalool"
+      ],
+      "aroma": "Sharp lemon with diesel funk.",
+      "awards": [
+        "2nd Place — Best in Grass 2025"
+      ],
+      "description": "A bright, aromatic Dutch Touch Genetics hybrid and current Premium Deli drop."
+    },
+    {
       "id": "orange-kush-cake",
       "name": "Orange Kush Cake",
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
-      "tier": "Tier pending",
-      "status": "coming-soon",
+      "tier": "core",
+      "status": "in-stock",
       "featured": false,
       "availableOnline": false,
-      "price": "Availability and pricing pending",
+      "price": "Current Deli selection",
       "type": "Hybrid",
       "thc": "25.27% THC",
       "budImage": "https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-bud.jpg",
@@ -51,11 +131,11 @@
       "name": "Lavender Jack",
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
-      "tier": "Tier pending",
-      "status": "coming-soon",
+      "tier": "core",
+      "status": "in-stock",
       "featured": false,
       "availableOnline": false,
-      "price": "Availability and pricing pending",
+      "price": "Current Deli selection",
       "type": "Flower",
       "thc": "25.21% THC",
       "budImage": "",
@@ -77,11 +157,11 @@
       "name": "Agent Orange",
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
-      "tier": "Tier pending",
-      "status": "coming-soon",
+      "tier": "core",
+      "status": "in-stock",
       "featured": false,
       "availableOnline": false,
-      "price": "Availability and pricing pending",
+      "price": "Current Deli selection",
       "type": "Hybrid",
       "thc": "26.31% THC",
       "budImage": "https://dutchtouchgenetics.com/assets/img/strains/agent-orange-bud.jpg",
@@ -103,11 +183,11 @@
       "name": "Black Triangle #1",
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
-      "tier": "Tier pending",
-      "status": "coming-soon",
+      "tier": "core",
+      "status": "in-stock",
       "featured": false,
       "availableOnline": false,
-      "price": "Availability and pricing pending",
+      "price": "Current Deli selection",
       "type": "Flower",
       "thc": "25.95% THC",
       "budImage": "",
@@ -123,34 +203,6 @@
       "awards": [],
       "description": "Black Triangle #1 — Dutch Touch Genetics. PuEr Lab batch results: 25.95% total THC. Compliance tests passed.",
       "seedSource": "Not provided"
-    },
-    {
-      "id": "lilac-diesel",
-      "name": "Lilac Diesel",
-      "brand": "Dutch Touch Genetics",
-      "origin": "dtg",
-      "tier": "premium",
-      "status": "coming-soon",
-      "featured": false,
-      "availableOnline": false,
-      "price": "Availability and pricing pending",
-      "type": "Sativa",
-      "thc": "28.24% THC",
-      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg",
-      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg",
-      "genetics": "Silver Lemon Haze × Forbidden Fruit × NYC Cherry Pie × Citral Glue",
-      "terpenes": [
-        "β-Caryophyllene 0.508%",
-        "Eucalyptol 0.370%",
-        "Terpinolene 0.244%",
-        "β-Myrcene 0.243%"
-      ],
-      "aroma": "Citrus, sweet berries, earthy pine, and chem.",
-      "awards": [
-        "3rd Place Sativa — High Times Cannabis Cup"
-      ],
-      "description": "Lilac Diesel — Dutch Touch Genetics. PuEr Lab batch results: 28.24% total THC. Compliance tests passed. 3rd Place Sativa — High Times Cannabis Cup.",
-      "seedSource": "Ethos Genetics"
     },
     {
       "id": "9lb-hammer",
@@ -224,32 +276,6 @@
       "aroma": "",
       "awards": [],
       "description": "A euphoric, energizing sativa with sweet candy notes and a clear, uplifting head high. Perfect for creative days and good vibes."
-    },
-    {
-      "id": "lemon-wookie",
-      "name": "Lemon Wookie",
-      "brand": "Dutch Touch Genetics",
-      "origin": "dtg",
-      "tier": "premium",
-      "status": "in-stock",
-      "featured": true,
-      "availableOnline": true,
-      "price": "$25 eighths · $110 ounces",
-      "type": "Hybrid",
-      "thc": "26.24% THC",
-      "budImage": "../assets/img/strains/lemon-wookie-bud.jpg",
-      "artImage": "../assets/img/strains/lemon-wookie-deli-art.jpg",
-      "genetics": "Lemon G × Wookie",
-      "terpenes": [
-        "Myrcene",
-        "Cymene",
-        "Linalool"
-      ],
-      "aroma": "Sharp lemon with diesel funk.",
-      "awards": [
-        "2nd Place — Best in Grass 2025"
-      ],
-      "description": "A bright, aromatic Dutch Touch Genetics hybrid and current Premium Deli drop."
     },
     {
       "id": "sky-lotus",
@@ -433,10 +459,10 @@
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
       "tier": "infused",
-      "status": "in-stock",
+      "status": "archive",
       "featured": false,
-      "availableOnline": true,
-      "price": "Current Deli selection",
+      "availableOnline": false,
+      "price": "Not currently on deli",
       "type": "Bubble Hash Infused Flower",
       "thc": "28.72% THC",
       "budImage": "https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bubblehash-art.jpg",
@@ -449,7 +475,7 @@
       ],
       "aroma": "A terpene-rich, full-spectrum profile.",
       "awards": [],
-      "description": "Bubble hash infused flower currently available at the Dutch Deli."
+      "description": "Archived bubble hash infused Dutch Touch Genetics flower."
     },
     {
       "id": "white-lightning",
@@ -500,52 +526,6 @@
       "description": "A current Core Deli selection from Dutch Touch Genetics."
     },
     {
-      "id": "glacier",
-      "name": "Glacier",
-      "brand": "Glacier",
-      "origin": "guest",
-      "tier": "limited",
-      "status": "in-stock",
-      "featured": false,
-      "availableOnline": true,
-      "price": "See live menu",
-      "type": "Guest Grower Feature",
-      "thc": "",
-      "budImage": "",
-      "artImage": "",
-      "genetics": "Curated brand feature",
-      "terpenes": [],
-      "aroma": "Ask the Green Labs team about current Glacier selections.",
-      "awards": [],
-      "description": "A current curated guest-grower Deli feature. Individual availability rotates."
-    },
-    {
-      "id": "mr-clean",
-      "name": "Mr. Clean",
-      "brand": "Dutch Touch Genetics",
-      "origin": "dtg",
-      "tier": "premium",
-      "status": "in-stock",
-      "featured": false,
-      "availableOnline": false,
-      "price": "Current Deli selection",
-      "type": "Sativa",
-      "thc": "28.88% THC",
-      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-bud.jpg",
-      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/mr-clean-art.jpg",
-      "genetics": "Lime Skunk × The Cube",
-      "terpenes": [
-        "Terpinolene 0.282%",
-        "Eucalyptol 0.276%",
-        "Myrcene 0.173%"
-      ],
-      "aroma": "Citrus, sour, earthy, and skunky.",
-      "awards": [
-        "1st Place Sativa — High Times Cannabis Cup"
-      ],
-      "description": "An award-winning Dutch Touch Genetics favorite."
-    },
-    {
       "id": "death-by-funk",
       "name": "Death By Funk",
       "brand": "Dutch Touch Genetics",
@@ -576,11 +556,11 @@
       "name": "Space Hippy",
       "brand": "Dutch Touch Genetics",
       "origin": "dtg",
-      "tier": "core",
-      "status": "archive",
+      "tier": "premium",
+      "status": "in-stock",
       "featured": false,
       "availableOnline": false,
-      "price": "Not currently on deli",
+      "price": "Current Deli selection",
       "type": "Hybrid",
       "thc": "25.87% THC",
       "budImage": "https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bud.jpg",
@@ -592,7 +572,7 @@
         "2nd Place Nug Run Sugar Solvent",
         "3rd Place Disposable"
       ],
-      "description": "A Cannabis Cup double-winner in the Dutch Touch Genetics archive."
+      "description": "A Cannabis Cup double-winner and Dutch Touch Genetics hybrid flower."
     }
   ]
 }
