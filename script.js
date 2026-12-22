@@ -919,6 +919,182 @@ const deliTierData = {
 };
 
 const deliStrainData = {
+  "orange-kush-cake": {
+    "name": "Orange Kush Cake",
+    "comingSoon": true,
+    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "seedSource": "Ethos Genetics",
+    "type": "Hybrid",
+    "thc": "25.27% THC",
+    "budImage": "https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-bud.jpg",
+    "artImage": "https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-art.jpg",
+    "genetics": "Wedding Cake × Jilly Bean × Sour Tangie × Roze Zkittlez × OG Eddy Lepp",
+    "terpenes": [
+      {
+        "name": "β-Caryophyllene",
+        "percent": "0.323%",
+        "mg": "3.23 mg/g"
+      },
+      {
+        "name": "p-Cymene",
+        "percent": "0.252%",
+        "mg": "2.52 mg/g"
+      },
+      {
+        "name": "α-Humulene",
+        "percent": "0.101%",
+        "mg": "1.01 mg/g"
+      },
+      {
+        "name": "β-Myrcene",
+        "percent": "0.098%",
+        "mg": "0.98 mg/g"
+      }
+    ],
+    "about": "Orange Kush Cake — Dutch Touch Genetics. PuEr Lab batch results: 25.27% total THC. Compliance tests passed."
+  },
+
+  "lavender-jack": {
+    "name": "Lavender Jack",
+    "comingSoon": true,
+    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "seedSource": "Not provided",
+    "type": "Flower",
+    "thc": "25.21% THC",
+    "budImage": "",
+    "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lavender-jack-art.jpg",
+    "genetics": "Not provided",
+    "terpenes": [
+      {
+        "name": "α-Pinene",
+        "percent": "0.215%",
+        "mg": "2.15 mg/g"
+      },
+      {
+        "name": "β-Myrcene",
+        "percent": "0.201%",
+        "mg": "2.01 mg/g"
+      },
+      {
+        "name": "β-Pinene",
+        "percent": "0.133%",
+        "mg": "1.33 mg/g"
+      },
+      {
+        "name": "Terpinolene",
+        "percent": "0.125%",
+        "mg": "1.25 mg/g"
+      }
+    ],
+    "about": "Lavender Jack — Dutch Touch Genetics. PuEr Lab batch results: 25.21% total THC. Compliance tests passed."
+  },
+
+  "agent-orange": {
+    "name": "Agent Orange",
+    "comingSoon": true,
+    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "seedSource": "Subcool's The Dank",
+    "type": "Hybrid",
+    "thc": "26.31% THC",
+    "budImage": "https://dutchtouchgenetics.com/assets/img/strains/agent-orange-bud.jpg",
+    "artImage": "https://dutchtouchgenetics.com/assets/img/strains/agent-orange-art.jpg",
+    "genetics": "Orange Velvet × Jack the Ripper",
+    "terpenes": [
+      {
+        "name": "β-Myrcene",
+        "percent": "0.667%",
+        "mg": "6.67 mg/g"
+      },
+      {
+        "name": "β-Caryophyllene",
+        "percent": "0.133%",
+        "mg": "1.33 mg/g"
+      },
+      {
+        "name": "α-Pinene",
+        "percent": "0.072%",
+        "mg": "0.72 mg/g"
+      },
+      {
+        "name": "β-Pinene",
+        "percent": "0.059%",
+        "mg": "0.59 mg/g"
+      }
+    ],
+    "about": "Agent Orange — Dutch Touch Genetics. PuEr Lab batch results: 26.31% total THC. Compliance tests passed."
+  },
+
+  "black-triangle-1": {
+    "name": "Black Triangle #1",
+    "comingSoon": true,
+    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "seedSource": "Not provided",
+    "type": "Flower",
+    "thc": "25.95% THC",
+    "budImage": "",
+    "artImage": "https://dutchtouchgenetics.com/assets/img/strains/black-triangle-%231-art.jpg",
+    "genetics": "Not provided",
+    "terpenes": [
+      {
+        "name": "β-Myrcene",
+        "percent": "0.162%",
+        "mg": "1.62 mg/g"
+      },
+      {
+        "name": "p-Cymene",
+        "percent": "0.144%",
+        "mg": "1.44 mg/g"
+      },
+      {
+        "name": "β-Caryophyllene",
+        "percent": "0.127%",
+        "mg": "1.27 mg/g"
+      },
+      {
+        "name": "Linalool",
+        "percent": "0.059%",
+        "mg": "0.59 mg/g"
+      }
+    ],
+    "about": "Black Triangle #1 — Dutch Touch Genetics. PuEr Lab batch results: 25.95% total THC. Compliance tests passed."
+  },
+
+  "lilac-diesel": {
+    "name": "Lilac Diesel",
+    "tier": "premium",
+    "comingSoon": true,
+    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "seedSource": "Ethos Genetics",
+    "type": "Sativa • 3rd Place Winner",
+    "thc": "28.24% THC",
+    "budImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg",
+    "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg",
+    "genetics": "Silver Lemon Haze × Forbidden Fruit × NYC Cherry Pie × Citral Glue",
+    "terpenes": [
+      {
+        "name": "β-Caryophyllene",
+        "percent": "0.508%",
+        "mg": "5.08 mg/g"
+      },
+      {
+        "name": "Eucalyptol",
+        "percent": "0.370%",
+        "mg": "3.70 mg/g"
+      },
+      {
+        "name": "Terpinolene",
+        "percent": "0.244%",
+        "mg": "2.44 mg/g"
+      },
+      {
+        "name": "β-Myrcene",
+        "percent": "0.243%",
+        "mg": "2.43 mg/g"
+      }
+    ],
+    "about": "Lilac Diesel — Dutch Touch Genetics. PuEr Lab batch results: 28.24% total THC. Compliance tests passed. 3rd Place Sativa — High Times Cannabis Cup."
+  },
+
   "9lb-hammer": {
     name: "9lb Hammer",
     tier: "core",
@@ -1045,22 +1221,6 @@ const deliStrainData = {
     about: "A Bodhi Seeds hybrid with pine, lemon and sweet berry aromas, and a potent, balanced character."
   },
 
-  "lilac-diesel": {
-    name: "Lilac Diesel",
-    tier: "premium",
-    seedSource: "Ethos Genetics",
-    type: "Sativa • 3rd Place Winner",
-    thc: "25.35% THC",
-    budImage: "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg",
-    artImage: "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg",
-    genetics: "Silver Lemon Haze × Forbidden Fruit × NYC Cherry Pie × Citral Glue",
-    terpenes: [
-      { name: "Terpinolene", percent: "0.836%", mg: "8.36 mg/g" },
-      { name: "β-Caryophyllene", percent: "0.622%", mg: "6.22 mg/g" },
-      { name: "Nerolidol", percent: "0.389%", mg: "3.89 mg/g" }
-    ],
-    about: "🏆 High Times Cannabis Cup 3rd Place Sativa. Big buds have a complex terpene profile, including notes of citrus, sweet berries, earthy pine, and chem. Lilac Diesel is a great afternoon strain for a lackadaisical adventure."
-  },
 
      "afghani-2": {
     name: "Afghani #3",
@@ -2024,6 +2184,11 @@ function initCuratedBrandDeli() {
 
     // Keep the newest DTG drops at the very front of the deli on every page load.
     const newDropOrder = [
+      "orange-kush-cake",
+      "lavender-jack",
+      "agent-orange",
+      "black-triangle-1",
+      "lilac-diesel",
       "mr-clean",
       "astro-taffy",
       "face-off-1",
@@ -2037,7 +2202,6 @@ function initCuratedBrandDeli() {
       "electric-hashplant-2",
       "clusterfunk",
       "sin-city-grapes",
-      "lilac-diesel",
       "white-lightning",
       "palpatine",
       "lazy-lightning",
@@ -2395,7 +2559,7 @@ function openDeliModal(strainId) {
   const tierBadge = document.getElementById("deliModalTier");
   if (availability) {
     availability.hidden = !upcoming;
-    availability.textContent = upcoming ? "Coming Saturday, October 24 — Not yet available to shop" : "";
+    availability.textContent = upcoming ? (strain.availabilityNote || "Coming Soon — Not yet available to shop") : "";
   }
   if (pricingSection) pricingSection.style.display = upcoming ? "none" : "";
   if (shopLink) shopLink.style.display = upcoming ? "none" : "";
