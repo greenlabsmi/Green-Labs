@@ -1,5 +1,5 @@
 {
-  "updatedAt": "December 11, 2026",
+  "updatedAt": "December 22, 2026",
   "shopUrl": "https://shop.greenlabsmi.com",
   "tiers": {
     "premium": {
@@ -20,6 +20,138 @@
     }
   },
   "strains": [
+    {
+      "id": "orange-kush-cake",
+      "name": "Orange Kush Cake",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "Tier pending",
+      "status": "coming-soon",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Availability and pricing pending",
+      "type": "Hybrid",
+      "thc": "25.27% THC",
+      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-bud.jpg",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-art.jpg",
+      "genetics": "Wedding Cake × Jilly Bean × Sour Tangie × Roze Zkittlez × OG Eddy Lepp",
+      "terpenes": [
+        "β-Caryophyllene 0.323%",
+        "p-Cymene 0.252%",
+        "α-Humulene 0.101%",
+        "β-Myrcene 0.098%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "Orange Kush Cake — Dutch Touch Genetics. PuEr Lab batch results: 25.27% total THC. Compliance tests passed.",
+      "seedSource": "Ethos Genetics"
+    },
+    {
+      "id": "lavender-jack",
+      "name": "Lavender Jack",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "Tier pending",
+      "status": "coming-soon",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Availability and pricing pending",
+      "type": "Flower",
+      "thc": "25.21% THC",
+      "budImage": "",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lavender-jack-art.jpg",
+      "genetics": "",
+      "terpenes": [
+        "α-Pinene 0.215%",
+        "β-Myrcene 0.201%",
+        "β-Pinene 0.133%",
+        "Terpinolene 0.125%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "Lavender Jack — Dutch Touch Genetics. PuEr Lab batch results: 25.21% total THC. Compliance tests passed.",
+      "seedSource": "Not provided"
+    },
+    {
+      "id": "agent-orange",
+      "name": "Agent Orange",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "Tier pending",
+      "status": "coming-soon",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Availability and pricing pending",
+      "type": "Hybrid",
+      "thc": "26.31% THC",
+      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/agent-orange-bud.jpg",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/agent-orange-art.jpg",
+      "genetics": "Orange Velvet × Jack the Ripper",
+      "terpenes": [
+        "β-Myrcene 0.667%",
+        "β-Caryophyllene 0.133%",
+        "α-Pinene 0.072%",
+        "β-Pinene 0.059%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "Agent Orange — Dutch Touch Genetics. PuEr Lab batch results: 26.31% total THC. Compliance tests passed.",
+      "seedSource": "Subcool's The Dank"
+    },
+    {
+      "id": "black-triangle-1",
+      "name": "Black Triangle #1",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "Tier pending",
+      "status": "coming-soon",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Availability and pricing pending",
+      "type": "Flower",
+      "thc": "25.95% THC",
+      "budImage": "",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/black-triangle-%231-art.jpg",
+      "genetics": "",
+      "terpenes": [
+        "β-Myrcene 0.162%",
+        "p-Cymene 0.144%",
+        "β-Caryophyllene 0.127%",
+        "Linalool 0.059%"
+      ],
+      "aroma": "",
+      "awards": [],
+      "description": "Black Triangle #1 — Dutch Touch Genetics. PuEr Lab batch results: 25.95% total THC. Compliance tests passed.",
+      "seedSource": "Not provided"
+    },
+    {
+      "id": "lilac-diesel",
+      "name": "Lilac Diesel",
+      "brand": "Dutch Touch Genetics",
+      "origin": "dtg",
+      "tier": "premium",
+      "status": "coming-soon",
+      "featured": false,
+      "availableOnline": false,
+      "price": "Availability and pricing pending",
+      "type": "Sativa",
+      "thc": "28.24% THC",
+      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg",
+      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg",
+      "genetics": "Silver Lemon Haze × Forbidden Fruit × NYC Cherry Pie × Citral Glue",
+      "terpenes": [
+        "β-Caryophyllene 0.508%",
+        "Eucalyptol 0.370%",
+        "Terpinolene 0.244%",
+        "β-Myrcene 0.243%"
+      ],
+      "aroma": "Citrus, sweet berries, earthy pine, and chem.",
+      "awards": [
+        "3rd Place Sativa — High Times Cannabis Cup"
+      ],
+      "description": "Lilac Diesel — Dutch Touch Genetics. PuEr Lab batch results: 28.24% total THC. Compliance tests passed. 3rd Place Sativa — High Times Cannabis Cup.",
+      "seedSource": "Ethos Genetics"
+    },
     {
       "id": "9lb-hammer",
       "name": "9lb Hammer",
@@ -412,32 +544,6 @@
         "1st Place Sativa — High Times Cannabis Cup"
       ],
       "description": "An award-winning Dutch Touch Genetics favorite."
-    },
-    {
-      "id": "lilac-diesel",
-      "name": "Lilac Diesel",
-      "brand": "Dutch Touch Genetics",
-      "origin": "dtg",
-      "tier": "premium",
-      "status": "archive",
-      "featured": false,
-      "availableOnline": false,
-      "price": "Not currently on deli",
-      "type": "Sativa",
-      "thc": "25.35% THC",
-      "budImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg",
-      "artImage": "https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg",
-      "genetics": "Silver Lemon Haze × Forbidden Fruit × NYC Cherry Pie × Citral Glue",
-      "terpenes": [
-        "Terpinolene",
-        "Caryophyllene",
-        "Nerolidol"
-      ],
-      "aroma": "Citrus, sweet berries, earthy pine, and chem.",
-      "awards": [
-        "3rd Place Sativa — High Times Cannabis Cup"
-      ],
-      "description": "A decorated Dutch Touch Genetics archive selection."
     },
     {
       "id": "death-by-funk",
