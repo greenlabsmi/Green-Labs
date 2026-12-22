@@ -383,9 +383,6 @@
     Indica
   </button>
 
-  <button class="deli-filter" data-filter="curated" type="button">
-    Curated Brands
-  </button>
 </div>
 
     <div class="deli-carousel-wrap reveal">
@@ -400,56 +397,70 @@
 </button>
       
       <div id="deliCarousel" class="strain-grid deli-carousel">
-        <!-- December 22 tested DTG batch profiles -->
-        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Orange Kush Cake, coming soon" onclick="openDeliModal('orange-kush-cake')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('orange-kush-cake')}">
+        <!-- Award winners first, then December 22 new drops -->
+        <div class="deli-card-wrapper is-new" data-category="sativa" aria-label="Lilac Diesel, available now" onclick="openDeliModal('lilac-diesel')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lilac-diesel')}">
           <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-bud.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">COMING SOON</span>
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg');"></div>
+            <div style="position:absolute;top:12px;left:12px;z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:4px;pointer-events:none;"><span style="padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;">AWARD WINNER</span><span style="padding:5px 9px;border-radius:999px;background:#D6A34A;color:#111;font-size:10px;font-weight:900;letter-spacing:.06em;">NEW DROP</span></div>
           </div>
-          <div class="deli-card__label"><h3>Orange Kush Cake</h3><p class="deli-card__genetics">Hybrid • 25.27% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="flower" aria-label="Lavender Jack, coming soon" onclick="openDeliModal('lavender-jack')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lavender-jack')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lavender-jack-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lavender-jack-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">COMING SOON</span>
-          </div>
-          <div class="deli-card__label"><h3>Lavender Jack</h3><p class="deli-card__genetics">Flower • 25.21% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Agent Orange, coming soon" onclick="openDeliModal('agent-orange')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('agent-orange')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/agent-orange-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/agent-orange-bud.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">COMING SOON</span>
-          </div>
-          <div class="deli-card__label"><h3>Agent Orange</h3><p class="deli-card__genetics">Hybrid • 26.31% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="flower" aria-label="Black Triangle #1, coming soon" onclick="openDeliModal('black-triangle-1')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('black-triangle-1')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/black-triangle-%231-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/black-triangle-%231-art.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">COMING SOON</span>
-          </div>
-          <div class="deli-card__label"><h3>Black Triangle #1</h3><p class="deli-card__genetics">Flower • 25.95% THC</p></div>
-        </div>
-        <div class="deli-card-wrapper is-new" data-category="sativa" aria-label="Lilac Diesel, coming soon" onclick="openDeliModal('lilac-diesel')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lilac-diesel')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-art-2.jpg');"></div>
-            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lilac-diesel-bud.jpg');"></div>
-            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">COMING SOON</span>
-          </div>
-          <div class="deli-card__label"><h3>Lilac Diesel</h3><p class="deli-card__genetics">Sativa • 28.24% THC</p></div>
+          <div class="deli-card__label"><h3>Lilac Diesel</h3><p class="deli-card__genetics">Premium Tier • 28.24% THC</p></div>
         </div>
 
-        <!-- Fresh DTG flower arrivals: featured first in the deli carousel -->
         <div class="deli-card-wrapper is-new" data-category="sativa" aria-label="Mr. Clean, available now" onclick="openDeliModal('mr-clean')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('mr-clean')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/mr-clean-bud.jpg');"></div>
             <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/mr-clean-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">AWARD WINNER</span>
           </div>
           <div class="deli-card__label"><h3>Mr. Clean</h3><p class="deli-card__genetics">Premium Tier • 28.88% THC</p></div>
         </div>
+
+        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Lemon Wookie, available now" onclick="openDeliModal('lemon-wookie')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lemon-wookie')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('assets/img/strains/lemon-wookie-bud.jpg'); background-size:cover;"></div>
+            <div class="deli-card__back" style="background-image:url('assets/img/strains/lemon-wookie-deli-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">AWARD WINNER</span>
+          </div>
+          <div class="deli-card__label"><h3>Lemon Wookie</h3><p class="deli-card__genetics">Premium Tier • 26.24% THC</p></div>
+        </div>
+
+        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Orange Kush Cake, available now" onclick="openDeliModal('orange-kush-cake')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('orange-kush-cake')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-bud.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/orange-kush-cake-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
+          </div>
+          <div class="deli-card__label"><h3>Orange Kush Cake</h3><p class="deli-card__genetics">Core Tier • 25.27% THC</p></div>
+        </div>
+
+        <div class="deli-card-wrapper is-new" data-category="flower" aria-label="Lavender Jack, available now" onclick="openDeliModal('lavender-jack')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lavender-jack')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lavender-jack-art.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/lavender-jack-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
+          </div>
+          <div class="deli-card__label"><h3>Lavender Jack</h3><p class="deli-card__genetics">Core Tier • 25.21% THC</p></div>
+        </div>
+
+        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Agent Orange, available now" onclick="openDeliModal('agent-orange')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('agent-orange')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/agent-orange-bud.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/agent-orange-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
+          </div>
+          <div class="deli-card__label"><h3>Agent Orange</h3><p class="deli-card__genetics">Core Tier • 26.31% THC</p></div>
+        </div>
+
+        <div class="deli-card-wrapper is-new" data-category="flower" aria-label="Black Triangle #1, available now" onclick="openDeliModal('black-triangle-1')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('black-triangle-1')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/black-triangle-%231-art.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/black-triangle-%231-art.jpg');"></div>
+            <span style="position:absolute;top:12px;left:12px;z-index:3;padding:7px 11px;border-radius:999px;background:#D6A34A;color:#111;font-size:11px;font-weight:900;letter-spacing:.06em;pointer-events:none;">NEW DROP</span>
+          </div>
+          <div class="deli-card__label"><h3>Black Triangle #1</h3><p class="deli-card__genetics">Core Tier • 25.95% THC</p></div>
+        </div>
+
         <div class="deli-card-wrapper is-new" data-category="sativa" aria-label="Astro Taffy, available now" onclick="openDeliModal('astro-taffy')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('astro-taffy')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/astro-taffy-art.jpg');"></div>
@@ -457,6 +468,7 @@
           </div>
           <div class="deli-card__label"><h3>Astro Taffy</h3><p class="deli-card__genetics">Core Tier • 25.33% THC</p></div>
         </div>
+
         <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Face Off #1, available now" onclick="openDeliModal('face-off-1')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('face-off-1')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/face-off-og-bud.jpg');"></div>
@@ -464,6 +476,7 @@
           </div>
           <div class="deli-card__label"><h3>Face Off #1</h3><p class="deli-card__genetics">Core Tier • 28.77% THC</p></div>
         </div>
+
         <div class="deli-card-wrapper is-new" data-category="indica" aria-label="9lb Hammer, available now" onclick="openDeliModal('9lb-hammer')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('9lb-hammer')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/9LB-Hammer-art.jpg');"></div>
@@ -472,13 +485,6 @@
           <div class="deli-card__label"><h3>9lb Hammer</h3><p class="deli-card__genetics">Core Tier • 25.59% THC</p></div>
         </div>
 
-        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Lemon Wookie, available now" onclick="openDeliModal('lemon-wookie')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('lemon-wookie')}">
-          <div class="deli-card" style="position:relative;">
-            <div class="deli-card__front" style="background-image:url('assets/img/strains/lemon-wookie-bud.jpg'); background-size:cover;"></div>
-            <div class="deli-card__back" style="background-image:url('assets/img/strains/lemon-wookie-deli-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label"><h3>Lemon Wookie</h3><p class="deli-card__genetics">Premium Tier • 26.24% THC</p></div>
-        </div>
         <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Sky Lotus, available now" onclick="openDeliModal('sky-lotus')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('sky-lotus')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/sky-lotus-art.jpg');"></div>
@@ -486,6 +492,7 @@
           </div>
           <div class="deli-card__label"><h3>Sky Lotus</h3><p class="deli-card__genetics">Premium Tier • 26.30% THC</p></div>
         </div>
+
         <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Hash D #16, available now" onclick="openDeliModal('hash-d')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('hash-d')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/hash-d-bud.jpg');"></div>
@@ -493,6 +500,7 @@
           </div>
           <div class="deli-card__label"><h3>Hash D #16</h3><p class="deli-card__genetics">Core Tier • 26.50% THC</p></div>
         </div>
+
         <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Angelica, available now" onclick="openDeliModal('angelica')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('angelica')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/angelica.png');"></div>
@@ -500,6 +508,7 @@
           </div>
           <div class="deli-card__label"><h3>Angelica</h3><p class="deli-card__genetics">Core Tier • 25.74% THC</p></div>
         </div>
+
         <div class="deli-card-wrapper is-new" data-category="indica" aria-label="Afghani #3, available now" onclick="openDeliModal('afghani-2')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('afghani-2')}">
           <div class="deli-card" style="position:relative;">
             <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/afghani-2-bud.jpg');"></div>
@@ -516,25 +525,6 @@
           </div>
           <div class="deli-card__label"><h3>Grape Pie</h3><p class="deli-card__genetics">Core Tier • 26.89% THC</p></div>
         </div>
-        
-        
-        
-
-        <!-- Fresh DTG flower arrivals — now in stock -->
-
-
-        
-
-        <div class="deli-card-wrapper is-new" data-category="sativa" onclick="openDeliModal('banana-split')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/banana-split-bud.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/banana-split-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Banana Split</h3>
-            <p class="deli-card__genetics">Sativa • 25.33% THC</p>
-          </div>
-        </div>
 
         <div class="deli-card-wrapper is-new" data-category="hybrid" onclick="openDeliModal('sour-chem-banger')">
           <div class="deli-card">
@@ -546,37 +536,6 @@
             <p class="deli-card__genetics">Hybrid • 25.6% THC</p>
           </div>
         </div>
-
-
-        <div class="deli-card-wrapper is-new" data-category="indica" onclick="openDeliModal('mule-fuel')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/mule-fuel-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/mule-fuel-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Mule Fuel</h3>
-            <p class="deli-card__genetics">Indica • 25.30% THC</p>
-          </div>
-        </div>
-
-
-        <div class="deli-card-wrapper is-new" data-category="hybrid" onclick="openDeliModal('space-hippy-bubblehash')">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bubblehash-art.jpg');"></div>
-            <div class="deli-card__back" style="background-image: url('https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bubblehash-art.jpg');"></div>
-          </div>
-          <div class="deli-card__label">
-            <h3>Space Hippy</h3>
-            <p class="deli-card__genetics">Bubble Hash Infused • 28.72% THC</p>
-          </div>
-        </div>
-
-
-
-
-
-
-
 
         <div class="deli-card-wrapper is-new" data-category="indica" onclick="openDeliModal('white-lightning')">
           <div class="deli-card">
@@ -598,6 +557,14 @@
             <h3>Palpatine</h3>
             <p class="deli-card__genetics">Indica Dominant • 25.63% THC</p>
           </div>
+        </div>
+
+        <div class="deli-card-wrapper is-new" data-category="hybrid" aria-label="Space Hippy, available now" onclick="openDeliModal('space-hippy')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDeliModal('space-hippy')}">
+          <div class="deli-card" style="position:relative;">
+            <div class="deli-card__front" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/space-hippy-bud.jpg');"></div>
+            <div class="deli-card__back" style="background-image:url('https://dutchtouchgenetics.com/assets/img/strains/space-hippy-art.jpg');"></div>
+          </div>
+          <div class="deli-card__label"><h3>Space Hippy</h3><p class="deli-card__genetics">Premium Tier • 25.87% THC</p></div>
         </div>
 
         
@@ -626,16 +593,6 @@
         <!-- ===== CURATED BRANDS ===== -->
 
         
-        <!-- Glacier: one carousel card opens the strain artwork + THC module -->
-        <div class="deli-card-wrapper curated-brand-card" data-category="curated" aria-label="Glacier deli flower">
-          <div class="deli-card">
-            <div class="deli-card__front" style="background:linear-gradient(145deg,#dceefa,#a4cdeb);border:1px solid rgba(105,174,231,.45);display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;text-align:center;">
-              <div style="color:#164168;font-family:Georgia,serif;font-size:clamp(26px,3vw,40px);font-weight:900;letter-spacing:.07em;">GLACIER</div>
-            </div>
-            <div class="deli-card__back" style="background:linear-gradient(145deg,#dceefa,#a4cdeb);"></div>
-          </div>
-          <div class="deli-card__label"><h3 data-curated-brand="glacier">Glacier</h3><p class="deli-card__genetics">Deli Flower • Tap to Explore</p></div>
-        </div>
 
         <!-- LightSky Farms: one carousel card opens the strain artwork + THC module -->
         
@@ -1237,7 +1194,7 @@
 </footer>
 
 <script src="deli-board.js?v=2"></script>
-<script src="script.js?v=374"></script>
+<script src="script.js?v=375"></script>
 <script src="assets/js/site-navigation.js?v=1"></script>
 
 <div id="terpModalWrapper" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px); z-index:999999;">
