@@ -921,8 +921,7 @@ const deliTierData = {
 const deliStrainData = {
   "orange-kush-cake": {
     "name": "Orange Kush Cake",
-    "comingSoon": true,
-    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "tier": "core",
     "seedSource": "Ethos Genetics",
     "type": "Hybrid",
     "thc": "25.27% THC",
@@ -956,8 +955,7 @@ const deliStrainData = {
 
   "lavender-jack": {
     "name": "Lavender Jack",
-    "comingSoon": true,
-    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "tier": "core",
     "seedSource": "Not provided",
     "type": "Flower",
     "thc": "25.21% THC",
@@ -991,8 +989,7 @@ const deliStrainData = {
 
   "agent-orange": {
     "name": "Agent Orange",
-    "comingSoon": true,
-    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "tier": "core",
     "seedSource": "Subcool's The Dank",
     "type": "Hybrid",
     "thc": "26.31% THC",
@@ -1026,8 +1023,7 @@ const deliStrainData = {
 
   "black-triangle-1": {
     "name": "Black Triangle #1",
-    "comingSoon": true,
-    "availabilityNote": "New batch tested — deli availability not yet confirmed",
+    "tier": "core",
     "seedSource": "Not provided",
     "type": "Flower",
     "thc": "25.95% THC",
@@ -1062,8 +1058,6 @@ const deliStrainData = {
   "lilac-diesel": {
     "name": "Lilac Diesel",
     "tier": "premium",
-    "comingSoon": true,
-    "availabilityNote": "New batch tested — deli availability not yet confirmed",
     "seedSource": "Ethos Genetics",
     "type": "Sativa • 3rd Place Winner",
     "thc": "28.24% THC",
@@ -1370,7 +1364,7 @@ const deliStrainData = {
 
   "space-hippy": {
     name: "Space Hippy",
-    tier: "core",
+    tier: "premium",
     seedSource: "Dutch Touch Genetics",
     type: "Hybrid",
     thc: "25.87% THC",
@@ -1581,43 +1575,6 @@ const curatedBrandData = {
     ]
   ]
 },
-  glacier: {
-    name: "Glacier",
-    shortName: "Glacier",
-    eyebrow: "Curated Partner • Deli Flower",
-    accent: "#69AEE7",
-    accentSoft: "rgba(105,174,231,.18)",
-    tileBackground: "radial-gradient(circle at 50% 22%, rgba(255,255,255,.98), rgba(226,241,252,.96) 42%, rgba(160,205,238,.90) 100%), linear-gradient(155deg, #f8fcff 0%, #dceefa 55%, #a4cdeb 100%)",
-    logoImage: "./assets/img/brands/glacier/glacier-logo.png",
-    intro: "Fresh Glacier flower, hand-picked for the Dutch Deli.",
-    strains: [
-      {
-        name: "Tagalongz",
-        image: "./assets/img/brands/glacier/tagalongz.png"
-      },
-      {
-        name: "Blueberry Muffin",
-        image: "./assets/img/brands/glacier/blueberrymuffin.png"
-      },
-      {
-        name: "Blast Chiller",
-        image: "./assets/img/brands/glacier/blastchiller.png"
-      },
-      {
-        name: "Apple Tartz",
-        image: "./assets/img/brands/glacier/apple-tartz.png"
-      },
-      {
-        name: "Maui Wowie 2.0",
-        image: "./assets/img/brands/glacier/mauiwowie.png"
-      },
-      {
-        name: "Super Boof",
-        image: "./assets/img/brands/glacier/super-boof.png"
-      },
-      { name: "Funk by Mars" }
-    ]
-  },
 
   lightskyFarms: {
     name: "LightSky Farms",
@@ -2184,28 +2141,25 @@ function initCuratedBrandDeli() {
 
     // Keep the newest DTG drops at the very front of the deli on every page load.
     const newDropOrder = [
+      "lilac-diesel",
+      "mr-clean",
+      "lemon-wookie",
       "orange-kush-cake",
       "lavender-jack",
       "agent-orange",
       "black-triangle-1",
-      "lilac-diesel",
-      "mr-clean",
       "astro-taffy",
       "face-off-1",
       "9lb-hammer",
-      "lemon-wookie",
       "sky-lotus",
       "hash-d",
       "angelica",
       "afghani-2",
       "grape-pie",
-      "electric-hashplant-2",
-      "clusterfunk",
-      "sin-city-grapes",
+      "sour-chem-banger",
       "white-lightning",
       "palpatine",
-      "lazy-lightning",
-      "space-hippy-bubblehash"
+      "space-hippy"
     ];
 
     [...newDropOrder].reverse().forEach(strainId => {
