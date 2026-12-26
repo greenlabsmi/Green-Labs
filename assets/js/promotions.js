@@ -17,9 +17,9 @@
     default: {
       enabled: true,
       banner: {
-        headline: "WEEKEND DEALS · GREEN LABS",
-        products: "NEW FLOWER DROPS · DUTCH DAYLIGHT · DTG SHAKE",
-        offer: "EXPLORE CURRENT DEALS"
+        headline: "🏆 AWARD-WINNING FLOWER",
+        products: "MR. CLEAN • LEMON WOOKIE • LILAC DIESEL",
+        offer: "NOW AVAILABLE AT THE DUTCH DELI"
       },
       popup: {
         id: "current-canva-deals-2026-12-26",
