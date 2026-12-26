@@ -106,15 +106,14 @@
         {
           "title": "Flower & Deli Specials",
           "items": [
-            "New Redemption Flower Drop Today!",
             "DTG Indoor Shake — $25/oz or 2/$40",
             "Dutch Daylight — $40/oz or 2/$60",
-            "Palpatine — $12/3.5g or $70/oz",
-            "Cresco Flower — $12/3.5g or $70/oz",
-            "Grape Pie — $90/oz (Brand New Strain)",
+            "White Lightning — $12/3.5g or $70/oz",
+            "Black Triangle — $15/3.5g or $90/oz (New Strain)",
+            "Orange Kush Cake & Agent Orange — Back in stock!",
             "Glacier Deli Tagalongz — $20/3.5g or $100/oz (50/50 Hybrid)",
             "Mr. Clean & Lemon Wookie — $110/oz",
-            "Limited Edition Petrol Parfait"
+            "Limited Edition Petrol Parfait — Check availability"
           ]
         }
       ]
@@ -127,7 +126,7 @@
           "title": "Drinks",
           "items": [
             "THC Drinks — Back in stock!",
-            "Tonic 100mg THC Drinks — 50% off through Christmas"
+            "Tonic 100mg THC Drinks — 50% off"
           ]
         }
       ]
@@ -140,20 +139,18 @@
           "title": "Gummies, Chocolates & Edibles",
           "items": [
             "Dutch Touch Genetics RSO Gummies — 50% off",
-            "Flow Chocolate and Gummies — 30% off",
-            "Edible Mystery Bag — $35 (In-store only)",
-            "Gelato x Tyson 200mg THC Cone — $5 each",
-            "Jungle Juice Gummies — 10/$35",
-            "Choice Gummies — 5/$18",
-            "Smokies Fruit Based Gummies — $8 or 3/$20",
+            "Smokies 200mg Fruit Gummies — 50% off",
+            "Flow Chocolate & Gummies — 30% off",
+            "Gelato Ice Cream Cones — 30% off",
+            "Edible Mystery Bag — $35",
+            "Choice Gummies — $4 each or 5/$18",
             "Monster Blasternaut — $4 each",
             "Monster THC Only Gummies — $5 each",
-            "Monster 1:1:1:1 (THC/CBD/CBG/CBN) — $10",
+            "Monster 1:1:1:1 (THC/CBD/CBG/CBN) — $10 each",
             "Monster Sleep — $10 each",
-            "All Edible Gem Products — Buy 1, Get 1 through Christmas",
+            "Edible Gem Gummies — Buy 1, Get 1 Free",
             "Pixil 200mg THC Nerdz — 2/$25",
-            "Mojo Chocolates — $13 each or 3/$30",
-            "Gelato THC Ice Cream Cones — $15 or 3/$30"
+            "Mojo Chocolates — $13 each or 3/$30"
           ]
         }
       ]
@@ -165,10 +162,10 @@
         {
           "title": "Infused Pre-Rolls",
           "items": [
-            "Grip 1g Infused Pre-Rolls — $4 each",
+            "Kaos 1g Infused Pre-Rolls — $4 each (60% off)",
             "Blazr 1g Live Resin Pre-Rolls — $5 each",
-            "Glacier Infused — $6 or 5/$25",
-            "Fire Styxx — $6 or 10/$55",
+            "Glacier Infused — $6 each or 5/$25",
+            "Fire Styxx — $6 each or 10/$55",
             "Harbor Farms Resin Infused — $10 each"
           ]
         },
@@ -176,27 +173,23 @@
           "title": "Infused Packs",
           "items": [
             "Divvy 2-Pack Infused Pre-Rolls — $5 each",
+            "Kaos 2-Pack Infused Pre-Rolls — $7.50 each (50% off)",
             "Jungle Juice Kief Coated 5-Pack — $20 each",
-            "Baby Jeeter 5-Pack — $30 each",
-            "Swisher 1g — $10",
-            "Swisher 2-Pack — $15",
-            "Swisher 5-Pack — $25 (Get free 1g)"
+            "Swisher Blunts — 30% off ($7 for 1g)"
           ]
         },
         {
           "title": "Non-Infused Pre-Rolls",
           "items": [
-            "Pre-Roll Mystery Bag — $20 (In-store only)",
             "Dutch Daylight 1g — $2.50 each or 10/$15 or 28/$30",
             "Party Favor 1g Pre-Rolls — $4 each or 10/$35",
             "Franklin Field 1g Pre-Rolls — $4 each or 10/$35",
             "Harbor Farms Willie Kush Cake — $6 each",
-            "Doghouse 1g Premium Pre-Rolls — $10 each or buy 2, get 1 free",
-            "Dutch Touch Genetics 1g Pre-Rolls — $10 each or 3/$25 or 7/$50 or 14/$85 (Lemon Wookie won 2nd place)",
-            "OnlyZip 7-Pack (2g) Pre-Rolls — $15 (50% off)",
+            "Doghouse 1g Premium Pre-Rolls — $10 each or Buy 2, Get 1 Free",
+            "Dutch Touch Genetics 1g Pre-Rolls — $10 each or 3/$25 or 7/$50 or 14/$85 (Lemon Wookie 2nd Place)",
             "OnlyZip 28-Pack Pre-Rolls — $32 each (20% off)",
             "DTG 25-Pack Full Bud Pre-Rolls — $110 each",
-            "DTG 25-Pack (0.5g) Pre-Rolls — $60 each"
+            "DTG 25-Pack (0.5g) Pre-Rolls — $60"
           ]
         }
       ]
@@ -208,10 +201,11 @@
         {
           "title": "Vape Cartridges",
           "items": [
+            "Rove Pods — 50% off",
             "Play & Party Favor — $5 each or 10/$45",
             "Daily Dose Carts — $6 each or 10/$55",
+            "Glacier 1g Resin Cart — $6 each",
             "Redbud Full Spec — 3/$25",
-            "Redemption 1g Live Resin Cart — $15 each or 4/$50",
             "Hash House Cart — $15 each",
             "Five Star Nug Run Cart — $20 each",
             "Cresco 1g Live Resin Cart — $30 each",
@@ -221,13 +215,14 @@
         {
           "title": "Disposable Vapes",
           "items": [
+            "DTG Rosin Disposable — $25 each",
             "All DTG 1g Disposables — $20 each or 3/$45",
             "All DTG 2g Disposables — $30 each",
             "Party Favor 3g Disposable — $30 each",
             "Glacier 1g Live Resin Disposable — $12",
-            "Jeeter 1g Live Resin Disposable — $25",
-            "Jeeter 2g Disposable — $30",
-            "Franklin Fields 3g Resin Disposable — $45"
+            "Redemption 1g Resin Disposable — $15",
+            "Crude Boys 2g Disposable — $15",
+            "Drip 3g Disposable — $20"
           ]
         }
       ]
@@ -247,17 +242,17 @@
             "Clusterfunk Batter 3.5g — $50",
             "Cap Junkie Big Baller Jar — $75",
             "Old Widow Big Baller Jar — $75",
-            "Clusterfunk Big Baller Jar — $100",
-            "Mr Clean Big Baller Jar — $110"
+            "Mr. Clean Big Baller Jar — $110"
           ]
         },
         {
           "title": "Rosin Concentrates",
           "items": [
+            "710 Labs Rosin — Back in stock!",
             "Dutch Touch Hash D 14g Rosin — $100",
             "Dutch Touch 3.5g Rosin — $50",
             "Dutch Touch 1g Rosin — $20 each",
-            "Death By Funk and Redbud Deli Rosin — Great prices on deli rosin"
+            "New Deli Rosin Options — Redbud Roots"
           ]
         }
       ]
@@ -269,8 +264,7 @@
         {
           "title": "Dutch Touch Genetics Brick Hash",
           "items": [
-            "DTG Brick Hash 1g — $20",
-            "DTG Bubble Hash 7g — $150"
+            "DTG Brick Hash 1g — $20"
           ]
         }
       ]
@@ -282,8 +276,8 @@
         {
           "title": "Apparel",
           "items": [
-            "Hoodies — $25 (Limited sizes, while supplies last)",
-            "T-Shirts — $15 (Limited sizes, while supplies last)",
+            "Hoodies — $40",
+            "T-Shirts — $20",
             "#KeepItDutch Beanie — $25",
             "Green Labs Beanie — $18"
           ]
@@ -291,7 +285,7 @@
         {
           "title": "Accessories",
           "items": [
-            "DTG 4pc Metal Grinder — $10"
+            "DTG 4-Piece Metal Grinder — $10"
           ]
         }
       ]
