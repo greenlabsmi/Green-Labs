@@ -1477,13 +1477,13 @@ REUSABLE WEEKLY PROMOTION POPUP CSS
 <script defer src="assets/js/birthday-takeover.js?v=1"></script>
 
 <!-- WEEKLY PROMOTION ENGINE -->
-<script src="assets/js/promotions.js?v=32"></script>
+<script src="assets/js/promotions.js?v=33"></script>
 
 <script src="assets/js/harvest-theme.js?v=1"></script>
 <script>
 (() => {
   const now = Date.now();
-  const end = Date.parse("2026-12-26T00:00:00-05:00");
+  const end = Date.parse("2027-02-01T00:00:00-05:00");
   if (now < Date.parse("2026-12-12T00:00:00-05:00") || now >= end) return;
 
   const style = document.createElement("style");
@@ -1541,7 +1541,12 @@ REUSABLE WEEKLY PROMOTION POPUP CSS
     flake.style.animationDelay = -Math.random() * duration + "s";
     snow.append(flake);
   }
-  setTimeout(() => { snow.remove(); lights.remove(); style.remove(); }, end - now);
+  const winterExpiryCheck = setInterval(() => {
+    if (Date.now() >= end) {
+      snow.remove(); lights.remove(); style.remove();
+      clearInterval(winterExpiryCheck);
+    }
+  }, 60 * 60 * 1000);
 })();
 </script>
 </body>
