@@ -5,12 +5,12 @@
   const MANUAL_CAMPAIGN = null;
 
   const BRAND_HERO = {
-    image: "assets/img/lemon-wookie-dutch-deli-hero.jpg",
+    image: "assets/img/rosin-deli-hero.jpg",
     fallback: "assets/img/dutch-deli-oct.jpg",
     position: "center",
     size: "contain",
-    href: "#deli",
-    ariaLabel: "Lemon Wookie is now at the Dutch Deli. Premium flower from Dutch Touch Genetics."
+    href: "https://shop.greenlabsmi.com",
+    ariaLabel: "Explore Green Labs Rosin Deli, weighed to order."
   };
 
   const PROMOTIONS = {
@@ -149,28 +149,43 @@ const WEEKLY_SCHEDULE = {}; // Weekly campaigns remain off unless confirmed by t
       return;
     }
 
-    // Only current offers and existing verified artwork; never revive archived Christmas slides.
-    const slides = [firstSlide, {
-      image: "assets/img/strains/orange-kush-cake-art.jpg",
-      size: "contain",
-      href: "#deli",
-      ariaLabel: "Orange Kush Cake is back in stock at Green Labs."
-    }, {
-      image: "assets/img/mrclean-new-hero.jpg",
-      size: "contain",
-      href: "#deli",
-      ariaLabel: "Mr. Clean, award-winning Dutch Touch Genetics flower."
-    }, {
-      image: "assets/img/dutch-deli-clean-hero.jpg",
-      size: "contain",
-      href: "#deals",
-      ariaLabel: "Explore today's Green Labs flower and deli specials."
-    }];
+    // Date-aware carousel: seasonal/weekly promotions automatically retire on Detroit time.
+    const shop = "https://shop.greenlabsmi.com";
+    const slideCatalog = [
+      firstSlide,
+      {
+        image: "assets/img/50%25-DTG-RSO-Gummies-hero.jpg",
+        size: "contain",
+        href: shop,
+        ariaLabel: "Dutch Touch Genetics gummies and RSO: 50 percent off through December 31, 2026.",
+        active: () => localStamp() <= 202612312359
+      },
+      {
+        image: "assets/img/dutch-daylight-hero.jpg",
+        size: "contain",
+        href: shop,
+        ariaLabel: "Shop Dutch Daylight ounces at Green Labs."
+      },
+      {
+        image: "assets/img/dutch-deli-oct.jpg",
+        size: "contain",
+        href: "#deli",
+        ariaLabel: "Explore the Green Labs Dutch Deli flower selection."
+      },
+      {
+        image: "assets/img/kshn-tues-sat-hero.jpg",
+        size: "contain",
+        href: shop,
+        ariaLabel: "Explore KSHN specials at Green Labs, on Tuesdays and Saturdays.",
+        active: () => [2, 6].includes(weekday())
+      }
+    ];
+    const availableSlides = () => slideCatalog.filter(slide => !slide.active || slide.active());
     const carousel = controls.parentElement;
     const toggle = document.getElementById("promoHeroToggle");
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let playing = !motion.matches;
-    let current = 0;
+    let current = firstSlide;
     let timer;
 
     const heroImage = document.getElementById("promoHeroImage");
@@ -188,11 +203,12 @@ const WEEKLY_SCHEDULE = {}; // Weekly campaigns remain off unless confirmed by t
     }
     heroImage.append(outgoing);
     const nextArtwork = new Image();
-    nextArtwork.src = slides[1].image;
+    nextArtwork.src = slideCatalog[1].image;
     let transition;
 
     function showSlide(index) {
-      const next = (index + slides.length) % slides.length;
+      const slides = availableSlides();
+      const next = slides[(index + slides.length) % slides.length];
       transition?.cancel();
       outgoing.hidden = true;
 
@@ -213,15 +229,23 @@ const WEEKLY_SCHEDULE = {}; // Weekly campaigns remain off unless confirmed by t
       }
 
       current = next;
-      updateHero(slides[current]);
+      updateHero(current);
+    }
+
+    function advanceSlide(delta) {
+      const slides = availableSlides();
+      const index = slides.indexOf(current);
+      showSlide((index < 0 ? 0 : index) + delta);
     }
 
     function scheduleRotation() {
       window.clearInterval(timer);
+      // A sale can expire or the weekday can change while the page remains open.
+      if (!availableSlides().includes(current)) showSlide(0);
       toggle.textContent = playing ? "Ⅱ" : "▶";
       toggle.setAttribute("aria-label", playing ? "Pause slideshow" : "Play slideshow");
       if (playing && !document.hidden && !carousel.matches(":hover, :focus-within")) {
-        timer = window.setInterval(() => showSlide(current + 1), 7000);
+        timer = window.setInterval(() => advanceSlide(1), 7000);
       }
     }
 
@@ -231,7 +255,7 @@ const WEEKLY_SCHEDULE = {}; // Weekly campaigns remain off unless confirmed by t
       if (button === toggle) {
         playing = !playing;
       } else {
-        showSlide(current + Number(button.dataset.direction));
+        advanceSlide(Number(button.dataset.direction));
       }
       scheduleRotation();
     });
