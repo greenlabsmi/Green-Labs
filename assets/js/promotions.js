@@ -17,25 +17,25 @@
     default: {
       enabled: true,
       banner: {
-        headline: "THE DUTCH DELI · WEIGHED FRESH",
-        products: "AWARD-WINNING DUTCH TOUCH GENETICS",
-        offer: "EXPLORE TODAY'S TOP DEALS"
+        headline: "WEEKEND DEALS · GREEN LABS",
+        products: "NEW FLOWER DROPS · DUTCH DAYLIGHT · DTG SHAKE",
+        offer: "EXPLORE CURRENT DEALS"
       },
       popup: {
-        id: "flower-of-life-exclusive-drop",
+        id: "current-canva-deals-2026-12-26",
         enabled: true,
         frequency: "daily",
         delay: 8000,
-        type: "image",
-        tabText: "FLOWER OF LIFE DROP",
-        image: "assets/img/flower-of-life-popup.jpg",
-        alt: "Flower of Life: Purple Haze and Detroit Runtz. 3.5g flower $30, half ounce flower $85, 1g pre-roll $10, five-pack $20.",
+        type: "deals",
+        tabText: "TODAY'S TOP DEALS",
+        headline: "Today's Top Deals",
+        subhead: "GREEN LABS · TAX NOT INCLUDED",
         href: "#deals",
-        ariaLabel: "View the Flower of Life exclusive drop and Green Labs deals"
+        ariaLabel: "View the current Green Labs specials from the updated deal sheet"
       }
     },
     batchWednesday: {
-      enabled: true,
+      enabled: false,
       banner: {
         headline: "BATCH WEDNESDAY",
         products: "BATCH SIGNATURE 4G — $45 or 2/$80",
@@ -60,7 +60,7 @@
       }
     },
     thirstyThursday: {
-      enabled: true,
+      enabled: false,
       banner: {
         headline: "THIRSTY THURSDAY",
         products: "THC DRINKS",
@@ -87,7 +87,7 @@
   };
 
   
-const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
+const WEEKLY_SCHEDULE = {}; // Weekly campaigns remain off unless confirmed by the current deal sheet.
   const dateParts = () => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit", weekday: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date()).filter(p => p.type !== "literal").map(p => [p.type, p.value]));
   const weekday = () => ({Sunday:0, Monday:1, Tuesday:2, Wednesday:3, Thursday:4, Friday:5, Saturday:6})[dateParts().weekday];
   const localStamp = () => { const p = dateParts(); return Number(`${p.year}${p.month}${p.day}${p.hour}${p.minute}`); };
@@ -141,7 +141,6 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       image.style.backgroundPosition = hero.position || "center"; image.style.backgroundSize = hero.size || "cover"; image.style.backgroundRepeat = "no-repeat"; image.setAttribute("aria-label", hero.ariaLabel || "Green Labs Deli hero");
     }
   }
-  const christmasActive = stamp => stamp >= 202612120000 && stamp < 202612240000;
 
   function initHeroCarousel(firstSlide) {
     const controls = document.getElementById("promoHeroControls");
@@ -150,40 +149,23 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
       return;
     }
 
+    // Only current offers and existing verified artwork; never revive archived Christmas slides.
     const slides = [firstSlide, {
-      image: "assets/img/redemption-hero.jpg",
+      image: "assets/img/strains/orange-kush-cake-art.jpg",
       size: "contain",
-      href: "dutch-deli/",
-      ariaLabel: "Redemption flower at the Dutch Deli."
+      href: "#deli",
+      ariaLabel: "Orange Kush Cake is back in stock at Green Labs."
     }, {
-      image: "assets/img/doghouse-farms-limited-deli-drop.webp",
-      size: "cover",
-      href: "#deli",
-      ariaLabel: "Doghouse Farms limited deli drop. Gratiot Gold and Petrol Parfait exclusive flower, while supplies last."
-}, {
-      image: "assets/img/first-class-funk-deli-hero.webp",
+      image: "assets/img/mrclean-new-hero.jpg",
       size: "contain",
       href: "#deli",
-      ariaLabel: "Franklin Fields First Class Funk is now at the Dutch Deli."
-}, {
-      image: "assets/img/dutch-deli-oct.jpg",
+      ariaLabel: "Mr. Clean, award-winning Dutch Touch Genetics flower."
+    }, {
+      image: "assets/img/dutch-deli-clean-hero.jpg",
       size: "contain",
-      href: "#deli",
-      ariaLabel: "Explore the Dutch Deli flower selection at Green Labs"
+      href: "#deals",
+      ariaLabel: "Explore today's Green Labs flower and deli specials."
     }];
-    if (christmasActive(localStamp())) {
-      slides.unshift({
-        image: "assets/img/christmas-social-hero.jpg",
-        size: "contain",
-        href: "/12-days-of-christmas/",
-        ariaLabel: "Green Labs 12 Days of Christmas giveaway. December 12–23, 2026. View daily prizes and entry details."
-      }, {
-        image: "assets/img/christmas-bundles-hero.jpg",
-        size: "contain",
-        href: "#deals",
-        ariaLabel: "Green Labs Christmas bundles. View today's deals."
-      });
-    }
     const carousel = controls.parentElement;
     const toggle = document.getElementById("promoHeroToggle");
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -295,51 +277,34 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
   function initPopupControls() { const wrap = document.getElementById("weeklyPromoPopup"), link = document.getElementById("weeklyPromoLink"); if (!wrap) return; wrap.querySelector(".weekly-promo__tab")?.addEventListener("click", () => wrap.classList.contains("is-open") ? closePopup() : expandPopup()); wrap.querySelectorAll("[data-close-weekly-promo]").forEach(el => el.addEventListener("click", closePopup)); link?.addEventListener("click", closePopup); document.addEventListener("keydown", e => { if (e.key === "Escape" && !wrap.hidden) closePopup(); }); }
   function showPopup(popup, name) { if (!popup || popup.enabled === false) return; const wrap = document.getElementById("weeklyPromoPopup"); if (!wrap) return; wrap.hidden = false; wrap.classList.remove("is-open"); wrap.classList.add("is-collapsed"); }
 
-  const BLACK_FRIDAY_HERO = {
-    ...BRAND_HERO,
-    image: "assets/img/dutch-deli-oct.jpg",
-    ariaLabel: "Green Labs Dutch Deli flower selection"
-  };
-
-  const DELI_DROP = "SKY LOTUS & HASH D #16 NOW AVAILABLE";
-
-  async function showBlackFridayDeals(name) {
-    const popup = {
-      id: "black-friday-weekend-2026",
-      type: "deals",
-      tabText: "SEE TOP DEALS",
-      headline: "Today's Top Deals",
-      href: "#deals",
-      ariaLabel: "View all Green Labs deals",
-      items: []
-    };
-
+  // The floating deal box uses the exact live deals.json entries synced from Canva.
+  // No duplicated prices or old Black Friday/Christmas promos.
+  async function showCurrentDeals(name) {
+    const campaignPopup = PROMOTIONS.default.popup;
     try {
       const response = await fetch("./deals.json", { cache: "no-store" });
       if (!response.ok) throw new Error(`Deals request failed (${response.status})`);
       const { deals } = await response.json();
       const allItems = deals.flatMap(({ groups = [] }) => groups.flatMap(({ items = [] }) => items));
       const featured = [
-        "Hash D — $10/oz",
-        "DTG Indoor Shake — $25/oz",
-        "269 1g Full Flower Pre-Rolls — $1 each",
-        "Choice Gummies — $4 each or 5/$18",
-        "Mix & Match Carts — 5/$35",
-        "True North One Hitters — 10/$35",
-        "Redbud Roots Full Spectrum — $10 or 3/$25"
+        "DTG Indoor Shake",
+        "Dutch Daylight",
+        "Black Triangle",
+        "Rove Pods",
+        "Edible Gem Gummies",
+        "Tonic 100mg THC Drinks"
       ];
-      popup.items = featured.map(label => allItems.find(item => item.startsWith(label))).filter(Boolean);
-      if (localStamp() >= 202611300000 && localStamp() < 202612010000) {
-        popup.headline = "CYBER MONDAY TOP DEALS";
-        popup.items.unshift("20% OFF ONLINE ORDERS — CYBER MONDAY ONLY!");
-      }
+      const items = featured.map(label => allItems.find(item => item.startsWith(label))).filter(Boolean);
+      if (!items.length) throw new Error("No current featured deals found");
+      const popup = { ...campaignPopup, items };
+      window.GreenLabsPromotion.popup = popup;
+      updatePopup(popup);
+      showPopup(popup, name);
     } catch (error) {
-      console.warn("[Green Labs Promotions] Unable to load featured deals", error);
+      console.warn("[Green Labs Promotions] Current deal popup unavailable", error);
+      const wrap = document.getElementById("weeklyPromoPopup");
+      if (wrap) wrap.hidden = true;
     }
-
-    window.GreenLabsPromotion.popup = popup;
-    updatePopup(popup);
-    showPopup(popup, name);
   }
 
   function init() {
@@ -348,26 +313,13 @@ const WEEKLY_SCHEDULE = { 3: "batchWednesday", 4: "thirstyThursday" };
 
     const name = activeName();
     const campaign = PROMOTIONS[name] || PROMOTIONS.default;
-    const now = localStamp();
-    const blackFridayWeekend = now >= 202611280000 && now < 202612010000;
-    const cyberMonday = now >= 202611300000 && now < 202612010000;
-    const popup = null;
-
-    window.GreenLabsPromotion = { name, campaign, popup, promotions: PROMOTIONS };
-    updateBanner(christmasActive(now) && document.getElementById("promoHeroImage") ? {
-      headline: "12 DAYS OF CHRISTMAS",
-      products: "DECEMBER 12–23",
-      offer: "NIGHTLY DRAWINGS AT 9 PM ET • 21+"
-    } : {
-      headline: "LEMON WOOKIE",
-      products: "NOW BACK ON DELI!",
-      offer: "PREMIUM FLOWER • WHILE SUPPLIES LAST"
-    });
+    window.GreenLabsPromotion = { name, campaign, popup: null, promotions: PROMOTIONS };
+    updateBanner(campaign.banner || PROMOTIONS.default.banner);
     if (!document.getElementById("promoHeroImage") && !document.getElementById("weeklyPromoPopup")) return;
     updateBrandHeroCopy();
-    initHeroCarousel(blackFridayWeekend ? BLACK_FRIDAY_HERO : campaign.hero || BRAND_HERO);
+    initHeroCarousel(campaign.hero || BRAND_HERO);
     initPopupControls();
-    showBlackFridayDeals(name);
+    showCurrentDeals(name);
   }
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", init, {once:true}) : init();
 })();
